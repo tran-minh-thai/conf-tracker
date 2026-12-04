@@ -11,6 +11,7 @@ things a researcher needs when choosing where to submit:
 from __future__ import annotations
 
 import io
+import re
 import zipfile
 from datetime import datetime, timedelta
 from pathlib import PurePosixPath
@@ -195,6 +196,7 @@ def build_editions(conf_docs, rate_docs, now: datetime):
                 editions.append(est)
                 stats["estimated"] += 1
 
+    _resolve_estimate_clashes(editions)
     stats["unknown_tz"] = sorted(stats["unknown_tz"])
     return editions, stats
 
@@ -226,5 +228,39 @@ def _estimate(item, parsed, rates, now):
         "place": "TBD",
     }
     slug = "".join(ch for ch in str(item.get("title", "")).lower() if ch.isalnum())
-    conf["id"] = f"{slug}{target_year % 100:02d}-est"
-    return _edition_record(item, conf, projected, rates, "estimated", estimated_from=base_year)
+    yy = f"{target_year % 100:02d}"
+    conf["id"] = f"{slug}{yy}-est"
+    record = _edition_record(item, conf, projected, rates, "estimated", estimated_from=base_year)
+    # Kept until build_editions has checked for clashes: two series can share a title
+    # (ACM FSE and IACR FSE are both "FSE"), but ccfddl gives them different ids.
+    record["_clash"] = {"slug": slug, "yy": yy, "prefix": re.sub(r"\d+$", "", str(base_conf.get("id", ""))),
+                        "sub": str(item.get("sub", "")).lower()}
+    return record
+
+
+def _resolve_estimate_clashes(editions):
+    """Give clashing estimate ids a distinct form, leaving every other id unchanged.
+
+    Estimate ids come from the title, so two series with the same title get the same id
+    once both are estimated. Within a clash, a series whose ccfddl id prefix differs from
+    its title slug switches to that prefix ("iacr-fse28-est"); the series whose prefix
+    matches the title keeps its id, so saved plans that point to it still work. If that
+    is not enough, the ccfddl category is appended.
+    """
+    groups = {}
+    for e in editions:
+        if "_clash" in e:
+            groups.setdefault(e["id"], []).append(e)
+    for members in groups.values():
+        if len(members) > 1:
+            for e in members:
+                c = e["_clash"]
+                if c["prefix"] and c["prefix"] != c["slug"]:
+                    e["id"] = f"{c['prefix']}{c['yy']}-est"
+    counts = {}
+    for e in editions:
+        counts[e["id"]] = counts.get(e["id"], 0) + 1
+    for e in editions:
+        c = e.pop("_clash", None)
+        if c and counts[e["id"]] > 1 and c["sub"]:
+            e["id"] = f"{e['id']}-{c['sub']}"

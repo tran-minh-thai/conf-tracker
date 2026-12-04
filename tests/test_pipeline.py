@@ -106,6 +106,37 @@ def test_unknown_timezone_is_flagged_on_edition():
     assert e["tz_known"] is False and e["mode"] == "online"
 
 
+def _closed_series(title, sub, conf_id):
+    return {"title": title, "description": f"{title} {sub}", "sub": sub, "rank": {"ccf": "B"},
+            "confs": [{"year": 2026, "id": conf_id, "link": "", "timezone": "UTC", "date": "TBD",
+                       "place": "TBD", "timeline": [{"deadline": "2026-03-01 23:59:59"}]}]}
+
+
+def _estimate_ids(series):
+    confs, rates = ccfddl.read_zip(make_zip(series, []))
+    eds, _ = ccfddl.build_editions(confs, rates, NOW)
+    assert not any("_clash" in e for e in eds)  # the helper key never reaches the output
+    return sorted(e["id"] for e in eds if e["status"] == "estimated")
+
+
+def test_estimates_of_two_series_with_one_title_get_distinct_ids():
+    # ccfddl lists ACM FSE (sub SE, ids fse..) and Fast Software Encryption (sub SC, ids iacr-fse..)
+    # under the same title; the series whose ids match the title keeps the usual estimate id.
+    series = [_closed_series("FSE", "SE", "fse26"), _closed_series("FSE", "SC", "iacr-fse26"),
+              _closed_series("ESTC", "AI", "estc26")]
+    assert _estimate_ids(series) == ["estc27-est", "fse27-est", "iacr-fse27-est"]
+
+
+def test_clash_falls_back_to_the_category_when_ids_do_not_differ():
+    series = [_closed_series("FSE", "SE", "fse26"), _closed_series("FSE", "SC", "fse26")]
+    assert _estimate_ids(series) == ["fse27-est-sc", "fse27-est-se"]
+
+
+def test_estimate_ids_without_a_clash_are_unchanged():
+    # A ccfddl id prefix that differs from the title ("nips" for NeurIPS) changes nothing on its own.
+    assert _estimate_ids([_closed_series("NeurIPS", "AI", "nips26")]) == ["neurips27-est"]
+
+
 def test_merge_wikicfp_dedup_inherit_and_replace():
     eds, _ = editions()
     w_dup = {**wiki_row("KDDX 2027", "Knowledge Discovery Example"), }
