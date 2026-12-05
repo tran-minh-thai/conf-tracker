@@ -230,6 +230,15 @@
 "publisher": "Springer Science and Business Media LLC",
 "doi": "10.1007/s10506-023-09380-9"
 },
+"aim": {
+"title": "AI Magazine",
+"issn": [
+"0738-4602",
+"2371-9621"
+],
+"publisher": "Wiley",
+"doi": "10.1002/aaai.12213"
+},
 "aiopen": {
 "title": "AI Open",
 "issn": [
@@ -4034,6 +4043,15 @@
 "publisher": "World Scientific Pub Co Pte Ltd",
 "doi": "10.1142/S1793351X25420061"
 },
+"ijscn": {
+"title": "International Journal of Satellite Communications and Networking",
+"issn": [
+"1542-0973",
+"1542-0981"
+],
+"publisher": "Wiley",
+"doi": "10.1002/sat.1538"
+},
 "ijseke": {
 "title": "International Journal of Software Engineering and Knowledge Engineering",
 "issn": [
@@ -4762,6 +4780,15 @@
 ],
 "publisher": "Oxford University Press (OUP)",
 "doi": "10.1093/jamia/ocaf022"
+},
+"jamris": {
+"title": "Journal of Automation, Mobile Robotics and Intelligent Systems",
+"issn": [
+"1897-8649",
+"2080-2145"
+],
+"publisher": "PIAP - Industrial Research Institute for Automation and Measurements",
+"doi": "10.14313/jamris-2025-018"
 },
 "jap": {
 "title": "Journal of Applied Probability",
