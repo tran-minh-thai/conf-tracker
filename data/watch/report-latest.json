@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-11-30T10:53:36+00:00",
+ "checked_at": "2026-12-07T10:50:48+00:00",
  "pages": 15,
  "changed": [
   {
@@ -71,60 +71,36 @@
    ]
   },
   {
-   "series": "rev-ecit",
-   "acronym": "REV-ECIT",
-   "url": "https://rev-ecit.vn/",
-   "title": "Trang chủ | Hội nghị Quốc gia lần thứ 29 về Điện tử, Truyền thông và Công nghệ Thông tin",
+   "series": "iciit",
+   "acronym": "ICIIT",
+   "url": "https://www.iciit.org/",
+   "title": "ICIIT2027丨Intelligent Information Technology",
    "first_seen": false,
    "dates": [
     {
-     "date": "2026-10-15",
+     "date": "2026-12-20",
      "label": "paper",
-     "evidence": "chiến lược-Kiến tạo tương lai số Việt Nam CÁC MỐC THỜI GIAN: Hạn nộp: 15/10/2026 - Hạn thông báo kết quả: 20/1"
+     "evidence": "March 04-07, 2027 Venue Ho Chi Minh City, Vietnam Submission Deadline Dec. 20, 2026 (Full Paper) With our great p"
     },
     {
-     "date": "2026-11-20",
-     "label": "notification",
-     "evidence": "t Nam CÁC MỐC THỜI GIAN: Hạn nộp: 15/10/2026 - Hạn thông báo kết quả: 20/11/2026 - Hạn nộp bản in: 26/11/2026"
-    },
-    {
-     "date": "2026-11-26",
+     "date": "2024-05-15",
      "label": "paper",
-     "evidence": "nộp: 15/10/2026 - Hạn thông báo kết quả: 20/11/2026 - Hạn nộp bản in: 26/11/2026 - Ngày diễn ra Hội nghị: 19/1"
+     "evidence": "2024 papers have been indexed by Ei Compendex and Scopus . ( Click ) 15/05/2024 news! Official website of ICI"
     },
     {
-     "date": "2026-12-19",
-     "label": "event",
-     "evidence": "quả: 20/11/2026 - Hạn nộp bản in: 26/11/2026 - Ngày diễn ra Hội nghị: 19/12/2026 - Nộp bài TẠI ĐÂY! LÀM CHỦ CÔ"
-    },
-    {
-     "date": "2026-12-06",
+     "date": "2024-03-01",
      "label": "paper",
-     "evidence": "khoản Vietcombank, cú pháp chuyển tiền và thời hạn nộp phí trước ngày 06/12/2026. Báo chí đưa tin về Hội nghi"
-    }
-   ]
-  },
-  {
-   "series": "ismsi",
-   "acronym": "ISMSI",
-   "url": "https://ismsi.org/",
-   "title": "ISMSI 2027",
-   "first_seen": false,
-   "dates": [
-    {
-     "date": "2027-01-05",
-     "label": "paper",
-     "evidence": "brary | Ei Compendex and Scopus . Important Dates Submission Deadline January 5, 2027 Acceptance Notification Febru"
+     "evidence": "te of ICIIT 2025 is onlined and paper submission is opened. ( Click ) 01/03/2024 news! ICIIT 2024 has been hel"
     },
     {
-     "date": "2027-02-05",
-     "label": "notification",
-     "evidence": "ant Dates Submission Deadline January 5, 2027 Acceptance Notification February 5, 2027 Registration Deadline Februar"
+     "date": "2023-08-31",
+     "label": "proceedings",
+     "evidence": "n the ACM Conference Proceedings (ISBN: 979-8-4007-1671-3). ( Click ) 31/08/2023 news! ICIIT 2023 papers have"
     },
     {
-     "date": "2027-02-20",
+     "date": "2023-07-13",
      "label": "paper",
-     "evidence": ", 2027 Acceptance Notification February 5, 2027 Registration Deadline February 20, 2027 Conference Dates April 23-25,"
+     "evidence": "ews! ICIIT 2023 papers have been indexed by Ei Compendex and Scopus . 13/07/2023 news! ICIIT 2023 papers have"
     }
    ]
   },
@@ -156,24 +132,9 @@
      "evidence": "posters session About Proceedings Deadlines Venue EAI RAIDS 2027 10 – 12 March 2027 Danang city, Vietnam We are c"
     },
     {
-     "date": "2026-12-11",
-     "label": "paper",
-     "evidence": "I RAIDS 2027 Deadlines Important dates Full Paper Submission deadline 11 December 2026 Submission open Notification"
-    },
-    {
-     "date": "2027-01-11",
-     "label": "paper",
-     "evidence": "ssion deadline 11 December 2026 Submission open Notification deadline 11 January 2027 Camera-ready deadline 10 Febr"
-    },
-    {
-     "date": "2027-02-10",
-     "label": "paper",
-     "evidence": "sion open Notification deadline 11 January 2027 Camera-ready deadline 10 February 2027 Poster Track Full Paper Submi"
-    },
-    {
      "date": "2024-07-10",
      "label": "paper",
-     "evidence": "deadline 10 February 2027 Poster Track Full Paper Submission deadline 10th July 2024 Submission closed Notificatio"
+     "evidence": "deadline 16 February 2027 Poster Track Full Paper Submission deadline 10th July 2024 Submission closed Notificatio"
     },
     {
      "date": "2024-08-01",
@@ -184,45 +145,6 @@
      "date": "2024-08-20",
      "label": "paper",
      "evidence": "on closed Notification deadline 1st August 2024 Camera-ready deadline 20th August 2024 Late Track Full Paper Submiss"
-    }
-   ]
-  },
-  {
-   "series": "icetai",
-   "acronym": "ICETAI",
-   "url": "https://icetai.neu.edu.vn/2027/important-dates",
-   "title": "Important Dates — ICETAI 2027",
-   "first_seen": false,
-   "dates": [
-    {
-     "date": "2027-08-27",
-     "label": "registration",
-     "evidence": "tion Registration Sign in ICETAI 2026 → Important Dates ICETAI 2027 — 27 August 2027, Da Nang, Vietnam Timeline 1"
-    },
-    {
-     "date": "2027-04-30",
-     "label": "paper",
-     "evidence": "27 August 2027, Da Nang, Vietnam Timeline 1 Paper Submission Deadline 30 April 2027 2 Notification of Acceptance"
-    },
-    {
-     "date": "2027-06-30",
-     "label": "notification",
-     "evidence": "Paper Submission Deadline 30 April 2027 2 Notification of Acceptance 30 June 2027 3 Early Registration Deadline"
-    },
-    {
-     "date": "2027-07-30",
-     "label": "paper",
-     "evidence": "Notification of Acceptance 30 June 2027 3 Early Registration Deadline 30 July 2027 4 Registration Deadline 15 Au"
-    },
-    {
-     "date": "2027-08-15",
-     "label": "paper",
-     "evidence": "27 3 Early Registration Deadline 30 July 2027 4 Registration Deadline 15 August 2027 5 Conference Date 27 August 2"
-    },
-    {
-     "date": "2027-08-27",
-     "label": "event",
-     "evidence": "30 July 2027 4 Registration Deadline 15 August 2027 5 Conference Date 27 August 2027 Da Nang, Vietnam ICETAI 2027"
     }
    ]
   }
