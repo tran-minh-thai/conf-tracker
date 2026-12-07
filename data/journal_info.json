@@ -1,13 +1,13 @@
 {
-"built": "2026-11-30T14:55:40+00:00",
+"built": "2026-12-07T14:43:36+00:00",
 "counts": {
 "diamond": 47,
 "hand_checked": 4,
-"hybrid": 597,
-"open": 271,
-"subscription": 153,
-"total": 1089,
-"unknown": 68
+"hybrid": 596,
+"open": 274,
+"subscription": 152,
+"total": 1093,
+"unknown": 71
 },
 "journals": {
 "4or": {
@@ -22,7 +22,7 @@
 "citedness_2y": 1.75,
 "country": "DE",
 "diamond": false,
-"h_index": 59,
+"h_index": 60,
 "hybrid_year": 7,
 "in_doaj": false,
 "issn": [
@@ -75,10 +75,10 @@
 }
 ],
 "apc_source": "doaj",
-"citedness_2y": 7.38,
+"citedness_2y": 7.46,
 "country": "US",
 "diamond": false,
-"h_index": 105,
+"h_index": 106,
 "hybrid_year": 0,
 "in_doaj": true,
 "issn": [
@@ -92,17 +92,17 @@
 "access": "subscription",
 "apc": [],
 "apc_source": null,
-"citedness_2y": 3.06,
+"citedness_2y": 3.16,
 "country": "IN",
 "diamond": false,
 "h_index": 18,
-"hybrid_year": 3,
+"hybrid_year": 2,
 "in_doaj": false,
 "issn": [
 "2582-9793"
 ],
 "openalex": "S4210238872",
-"works_year": 75
+"works_year": 74
 },
 "aam": {
 "access": "hybrid",
@@ -113,10 +113,10 @@
 }
 ],
 "apc_source": "openalex",
-"citedness_2y": 1.49,
+"citedness_2y": 1.48,
 "country": "US",
 "diamond": false,
-"h_index": 93,
+"h_index": 94,
 "hybrid_year": 19,
 "in_doaj": false,
 "issn": [
@@ -135,7 +135,7 @@
 }
 ],
 "apc_source": "openalex",
-"citedness_2y": 5.03,
+"citedness_2y": 5.04,
 "country": "NL",
 "diamond": false,
 "h_index": 103,
@@ -174,17 +174,17 @@
 }
 ],
 "apc_source": "doaj",
-"citedness_2y": 8.49,
+"citedness_2y": 8.53,
 "country": "US",
 "diamond": false,
-"h_index": 435,
+"h_index": 440,
 "hybrid_year": 0,
 "in_doaj": true,
 "issn": [
 "2169-3536"
 ],
 "openalex": "S2485537415",
-"works_year": 13253
+"works_year": 13254
 },
 "accs": {
 "access": "subscription",
@@ -207,17 +207,17 @@
 "access": "hybrid",
 "apc": [],
 "apc_source": null,
-"citedness_2y": 3.22,
+"citedness_2y": 3.35,
 "country": "DE",
 "diamond": false,
 "h_index": 69,
-"hybrid_year": 41,
+"hybrid_year": 40,
 "in_doaj": false,
 "issn": [
 "1869-0327"
 ],
 "openalex": "S187139995",
-"works_year": 182
+"works_year": 177
 },
 "acisc": {
 "access": "open",
@@ -236,10 +236,10 @@
 }
 ],
 "apc_source": "doaj",
-"citedness_2y": 9.01,
+"citedness_2y": 9.31,
 "country": "GB",
 "diamond": false,
-"h_index": 49,
+"h_index": 50,
 "hybrid_year": 0,
 "in_doaj": true,
 "issn": [
@@ -247,13 +247,13 @@
 "1687-9732"
 ],
 "openalex": "S30680879",
-"works_year": 72
+"works_year": 71
 },
 "acmjcss": {
 "access": "hybrid",
 "apc": [],
 "apc_source": null,
-"citedness_2y": 4.54,
+"citedness_2y": 4.52,
 "country": "US",
 "diamond": false,
 "h_index": 16,
@@ -263,7 +263,7 @@
 "2834-5533"
 ],
 "openalex": "S4387291547",
-"works_year": 35
+"works_year": 36
 },
 "adac": {
 "access": "hybrid",
@@ -274,7 +274,7 @@
 }
 ],
 "apc_source": "openalex",
-"citedness_2y": 3.24,
+"citedness_2y": 3.22,
 "country": "DE",
 "diamond": false,
 "h_index": 59,
@@ -291,17 +291,17 @@
 "access": "open",
 "apc": [],
 "apc_source": null,
-"citedness_2y": 0.55,
+"citedness_2y": 0.63,
 "country": "SI",
 "diamond": false,
-"h_index": 12,
+"h_index": 13,
 "hybrid_year": 0,
 "in_doaj": false,
 "issn": [
 "2590-9770"
 ],
 "openalex": "S4210222050",
-"works_year": 42
+"works_year": 39
 },
 "adb": {
 "access": "hybrid",
@@ -334,7 +334,7 @@
 }
 ],
 "apc_source": "openalex",
-"citedness_2y": 3.7,
+"citedness_2y": 3.69,
 "country": "NL",
 "diamond": false,
 "h_index": 92,
@@ -356,10 +356,10 @@
 }
 ],
 "apc_source": "openalex",
-"citedness_2y": 8.08,
+"citedness_2y": 8.1,
 "country": "NL",
 "diamond": false,
-"h_index": 142,
+"h_index": 143,
 "hybrid_year": 44,
 "in_doaj": false,
 "issn": [
@@ -378,10 +378,10 @@
 }
 ],
 "apc_source": "openalex",
-"citedness_2y": 3.9,
+"citedness_2y": 3.91,
 "country": "FR",
 "diamond": false,
-"h_index": 67,
+"h_index": 68,
 "hybrid_year": 3,
 "in_doaj": false,
 "issn": [
@@ -400,10 +400,10 @@
 }
 ],
 "apc_source": "openalex",
-"citedness_2y": 14.35,
+"citedness_2y": 14.38,
 "country": "GB",
 "diamond": false,
-"h_index": 165,
+"h_index": 166,
 "hybrid_year": 99,
 "in_doaj": false,
 "issn": [
@@ -411,7 +411,7 @@
 "1873-5320"
 ],
 "openalex": "S112141509",
-"works_year": 1034
+"works_year": 1035
 },
 "aeog": {
 "access": "open",
@@ -422,7 +422,7 @@
 }
 ],
 "apc_source": "doaj",
-"citedness_2y": 10.04,
+"citedness_2y": 10.06,
 "country": "NL",
 "diamond": false,
 "h_index": 192,
@@ -445,10 +445,10 @@
 }
 ],
 "apc_source": "openalex",
-"citedness_2y": 7.27,
+"citedness_2y": 7.3,
 "country": "GB",
 "diamond": false,
-"h_index": 130,
+"h_index": 131,
 "hybrid_year": 18,
 "in_doaj": false,
 "issn": [
@@ -489,10 +489,10 @@
 }
 ],
 "apc_source": "doaj",
-"citedness_2y": 6.73,
+"citedness_2y": 6.83,
 "country": "GB",
 "diamond": false,
-"h_index": 62,
+"h_index": 63,
 "hybrid_year": 0,
 "in_doaj": true,
 "issn": [
@@ -513,7 +513,7 @@
 }
 ],
 "apc_source": "openalex",
-"citedness_2y": 7.39,
+"citedness_2y": 7.4,
 "country": "NL",
 "diamond": false,
 "h_index": 320,
@@ -530,7 +530,7 @@
 "access": "unknown",
 "apc": [],
 "apc_source": null,
-"citedness_2y": 2.21,
+"citedness_2y": 2.25,
 "country": "NL",
 "diamond": false,
 "h_index": 56,
@@ -552,10 +552,10 @@
 }
 ],
 "apc_source": "openalex",
-"citedness_2y": 19.26,
+"citedness_2y": 19.46,
 "country": "NL",
 "diamond": false,
-"h_index": 109,
+"h_index": 110,
 "hybrid_year": 84,
 "in_doaj": false,
 "issn": [
@@ -574,10 +574,10 @@
 }
 ],
 "apc_source": "openalex",
-"citedness_2y": 12.93,
+"citedness_2y": 13.03,
 "country": "CH",
 "diamond": false,
-"h_index": 91,
+"h_index": 92,
 "hybrid_year": 138,
 "in_doaj": false,
 "issn": [
@@ -596,7 +596,7 @@
 }
 ],
 "apc_source": "openalex",
-"citedness_2y": 11.27,
+"citedness_2y": 11.37,
 "country": "NL",
 "diamond": false,
 "h_index": 84,
@@ -609,6 +609,28 @@
 "openalex": "S96609033",
 "works_year": 60
 },
+"aim": {
+"access": "hybrid",
+"apc": [
+{
+"amount": 2400,
+"currency": "USD"
+}
+],
+"apc_source": "openalex",
+"citedness_2y": 7.51,
+"country": "US",
+"diamond": false,
+"h_index": 130,
+"hybrid_year": 50,
+"in_doaj": false,
+"issn": [
+"0738-4602",
+"2371-9621"
+],
+"openalex": "S163019073",
+"works_year": 54
+},
 "aiopen": {
 "access": "open",
 "apc": [
@@ -618,7 +640,7 @@
 }
 ],
 "apc_source": "doaj",
-"citedness_2y": 22.02,
+"citedness_2y": 22.48,
 "country": "CN",
 "diamond": false,
 "h_index": 40,
@@ -634,15 +656,15 @@
 "access": "hybrid",
 "apc": [
 {
-"amount": 3190,
+"amount": 3390,
 "currency": "USD"
 }
 ],
 "apc_source": "openalex",
-"citedness_2y": 35.06,
+"citedness_2y": 35.27,
 "country": "GB",
 "diamond": false,
-"h_index": 238,
+"h_index": 240,
 "hybrid_year": 402,
 "in_doaj": false,
 "issn": [
@@ -661,7 +683,7 @@
 }
 ],
 "apc_source": "openalex",
-"citedness_2y": 9.79,
+"citedness_2y": 10.4,
 "country": "GB",
 "diamond": false,
 "h_index": 128,
@@ -678,7 +700,7 @@
 "access": "open",
 "apc": [],
 "apc_source": null,
-"citedness_2y": 5.14,
+"citedness_2y": 6.31,
 "country": "US",
 "diamond": false,
 "h_index": 44,
@@ -688,7 +710,7 @@
 "1944-3900"
 ],
 "openalex": "S4210193050",
-"works_year": 24
+"works_year": 20
 },
 "aisy": {
 "access": "open",
@@ -707,7 +729,7 @@
 }
 ],
 "apc_source": "doaj",
-"citedness_2y": 7.77,
+"citedness_2y": 7.98,
 "country": "DE",
 "diamond": false,
 "h_index": 101,
@@ -717,7 +739,7 @@
 "2640-4567"
 ],
 "openalex": "S4210212817",
-"works_year": 461
+"works_year": 450
 },
 "ajc": {
 "access": "unknown",
@@ -737,7 +759,7 @@
 "access": "open",
 "apc": [],
 "apc_source": "doaj",
-"citedness_2y": 4.09,
+"citedness_2y": 4.11,
 "country": "AU",
 "diamond": true,
 "h_index": 63,
@@ -764,10 +786,10 @@
 }
 ],
 "apc_source": "doaj",
-"citedness_2y": 1.49,
+"citedness_2y": 1.5,
 "country": "US",
 "diamond": false,
-"h_index": 29,
+"h_index": 28,
 "hybrid_year": 0,
 "in_doaj": true,
 "issn": [
@@ -786,10 +808,10 @@
 }
 ],
 "apc_source": "openalex",
-"citedness_2y": 2.01,
+"citedness_2y": 2.02,
 "country": "US",
 "diamond": false,
-"h_index": 142,
+"h_index": 143,
 "hybrid_year": 39,
 "in_doaj": false,
 "issn": [
@@ -808,7 +830,7 @@
 }
 ],
 "apc_source": "doaj",
-"citedness_2y": 5.47,
+"citedness_2y": 5.5,
 "country": "CH",
 "diamond": false,
 "h_index": 91,
@@ -829,7 +851,7 @@
 }
 ],
 "apc_source": "openalex",
-"citedness_2y": 1.49,
+"citedness_2y": 1.5,
 "country": "DE",
 "diamond": false,
 "h_index": 38,
@@ -873,10 +895,10 @@
 }
 ],
 "apc_source": "openalex",
-"citedness_2y": 3.49,
+"citedness_2y": 3.5,
 "country": "US",
 "diamond": false,
-"h_index": 214,
+"h_index": 215,
 "hybrid_year": 58,
 "in_doaj": false,
 "issn": [
@@ -916,10 +938,10 @@
 }
 ],
 "apc_source": "doaj",
-"citedness_2y": 2.54,
+"citedness_2y": 2.55,
 "country": "PL",
 "diamond": false,
-"h_index": 66,
+"h_index": 65,
 "hybrid_year": 0,
 "in_doaj": true,
 "issn": [
@@ -990,18 +1012,18 @@
 }
 ],
 "apc_source": "openalex",
-"citedness_2y": 6.09,
+"citedness_2y": 6.15,
 "country": "NL",
 "diamond": false,
-"h_index": 211,
-"hybrid_year": 165,
+"h_index": 212,
+"hybrid_year": 168,
 "in_doaj": false,
 "issn": [
 "0254-5330",
 "1572-9338"
 ],
 "openalex": "S57667410",
-"works_year": 532
+"works_year": 536
 },
 "ans": {
 "access": "open",
@@ -1020,7 +1042,7 @@
 }
 ],
 "apc_source": "doaj",
-"citedness_2y": 3.55,
+"citedness_2y": 3.53,
 "country": "CH",
 "diamond": false,
 "h_index": 53,
@@ -1041,10 +1063,10 @@
 }
 ],
 "apc_source": "openalex",
-"citedness_2y": 1.3,
+"citedness_2y": 1.29,
 "country": "NL",
 "diamond": false,
-"h_index": 98,
+"h_index": 99,
 "hybrid_year": 34,
 "in_doaj": false,
 "issn": [
@@ -1063,7 +1085,7 @@
 }
 ],
 "apc_source": "openalex",
-"citedness_2y": 4.8,
+"citedness_2y": 4.83,
 "country": "NL",
 "diamond": false,
 "h_index": 142,
@@ -1074,13 +1096,13 @@
 "1573-7497"
 ],
 "openalex": "S74726891",
-"works_year": 908
+"works_year": 909
 },
 "apjor": {
 "access": "subscription",
 "apc": [],
 "apc_source": null,
-"citedness_2y": 1.49,
+"citedness_2y": 1.5,
 "country": "SG",
 "diamond": false,
 "h_index": 44,
@@ -1102,7 +1124,7 @@
 }
 ],
 "apc_source": "openalex",
-"citedness_2y": 2.85,
+"citedness_2y": 2.86,
 "country": "US",
 "diamond": false,
 "h_index": 139,
@@ -1119,11 +1141,11 @@
 "access": "hybrid",
 "apc": [],
 "apc_source": null,
-"citedness_2y": 2.6,
+"citedness_2y": 2.62,
 "country": "NL",
 "diamond": false,
 "h_index": 98,
-"hybrid_year": 40,
+"hybrid_year": 41,
 "in_doaj": false,
 "issn": [
 "0169-1864",
@@ -1141,10 +1163,10 @@
 }
 ],
 "apc_source": "openalex",
-"citedness_2y": 19.74,
+"citedness_2y": 19.85,
 "country": "GB",
 "diamond": false,
-"h_index": 149,
+"h_index": 151,
 "hybrid_year": 23,
 "in_doaj": false,
 "issn": [
@@ -1155,10 +1177,10 @@
 "works_year": 43
 },
 "arcras": {
-"access": "hybrid",
+"access": "unknown",
 "apc": [],
 "apc_source": null,
-"citedness_2y": 23.61,
+"citedness_2y": 24.4,
 "country": "US",
 "diamond": false,
 "h_index": 72,
@@ -1168,7 +1190,7 @@
 "2573-5144"
 ],
 "openalex": "S4210191328",
-"works_year": 20
+"works_year": 19
 },
 "arobots": {
 "access": "hybrid",
@@ -1179,10 +1201,10 @@
 }
 ],
 "apc_source": "openalex",
-"citedness_2y": 11.12,
+"citedness_2y": 11.17,
 "country": "NL",
 "diamond": false,
-"h_index": 170,
+"h_index": 171,
 "hybrid_year": 23,
 "in_doaj": false,
 "issn": [
@@ -1201,7 +1223,7 @@
 }
 ],
 "apc_source": "doaj",
-"citedness_2y": 11.59,
+"citedness_2y": 11.47,
 "country": "US",
 "diamond": false,
 "h_index": 60,
@@ -1217,10 +1239,10 @@
 "access": "hybrid",
 "apc": [],
 "apc_source": null,
-"citedness_2y": 0.47,
+"citedness_2y": 0.51,
 "country": "CA",
 "diamond": false,
-"h_index": 40,
+"h_index": 41,
 "hybrid_year": 43,
 "in_doaj": false,
 "issn": [
@@ -1228,16 +1250,16 @@
 "2817-5204"
 ],
 "openalex": "S73158690",
-"works_year": 47
+"works_year": 43
 },
 "arsmc": {
 "access": "open",
 "apc": [],
 "apc_source": "doaj",
-"citedness_2y": 0.91,
+"citedness_2y": 1.02,
 "country": "SI",
 "diamond": true,
-"h_index": 33,
+"h_index": 34,
 "hybrid_year": 0,
 "in_doaj": true,
 "issn": [
@@ -1245,7 +1267,7 @@
 "1855-3974"
 ],
 "openalex": "S61442588",
-"works_year": 57
+"works_year": 52
 },
 "artmed": {
 "access": "hybrid",
@@ -1256,7 +1278,7 @@
 }
 ],
 "apc_source": "openalex",
-"citedness_2y": 12.59,
+"citedness_2y": 12.55,
 "country": "NL",
 "diamond": false,
 "h_index": 166,
@@ -1278,10 +1300,10 @@
 }
 ],
 "apc_source": "openalex",
-"citedness_2y": 10.32,
+"citedness_2y": 10.4,
 "country": "NL",
 "diamond": false,
-"h_index": 253,
+"h_index": 254,
 "hybrid_year": 145,
 "in_doaj": false,
 "issn": [
@@ -1300,7 +1322,7 @@
 }
 ],
 "apc_source": "openalex",
-"citedness_2y": 3.3,
+"citedness_2y": 3.32,
 "country": "NL",
 "diamond": false,
 "h_index": 56,
@@ -1322,7 +1344,7 @@
 }
 ],
 "apc_source": "openalex",
-"citedness_2y": 8.43,
+"citedness_2y": 8.5,
 "country": "NL",
 "diamond": false,
 "h_index": 75,
@@ -1333,13 +1355,13 @@
 "1573-7535"
 ],
 "openalex": "S4210177399",
-"works_year": 99
+"works_year": 100
 },
 "aslib": {
 "access": "subscription",
 "apc": [],
 "apc_source": null,
-"citedness_2y": 6.08,
+"citedness_2y": 6.09,
 "country": "GB",
 "diamond": false,
 "h_index": 87,
@@ -1363,7 +1385,7 @@
 }
 ],
 "apc_source": "openalex",
-"citedness_2y": 1.37,
+"citedness_2y": 1.38,
 "country": "DE",
 "diamond": false,
 "h_index": 46,
@@ -1423,7 +1445,7 @@
 }
 ],
 "apc_source": "doaj",
-"citedness_2y": 2.19,
+"citedness_2y": 2.2,
 "country": "CH",
 "diamond": false,
 "h_index": 57,
@@ -1439,7 +1461,7 @@
 "access": "subscription",
 "apc": [],
 "apc_source": null,
-"citedness_2y": 2.5,
+"citedness_2y": 2.52,
 "country": "PL",
 "diamond": false,
 "h_index": 23,
@@ -1456,17 +1478,17 @@
 "access": "unknown",
 "apc": [],
 "apc_source": null,
-"citedness_2y": 0.03,
+"citedness_2y": 0.0,
 "country": null,
 "diamond": false,
 "h_index": 1,
-"hybrid_year": 19,
+"hybrid_year": 15,
 "in_doaj": false,
 "issn": [
 "3072-2926"
 ],
 "openalex": "S7407053757",
-"works_year": 19
+"works_year": 15
 },
 "bcra": {
 "access": "open",
@@ -1477,7 +1499,7 @@
 }
 ],
 "apc_source": "openalex",
-"citedness_2y": 14.16,
+"citedness_2y": 14.32,
 "country": "GB",
 "diamond": false,
 "h_index": 49,
@@ -1488,7 +1510,7 @@
 "2666-9536"
 ],
 "openalex": "S4210227578",
-"works_year": 154
+"works_year": 155
 },
 "bdcc": {
 "access": "open",
@@ -1499,7 +1521,7 @@
 }
 ],
 "apc_source": "doaj",
-"citedness_2y": 14.04,
+"citedness_2y": 14.12,
 "country": "CH",
 "diamond": false,
 "h_index": 85,
@@ -1520,10 +1542,10 @@
 }
 ],
 "apc_source": "openalex",
-"citedness_2y": 6.2,
+"citedness_2y": 6.22,
 "country": "US",
 "diamond": false,
-"h_index": 60,
+"h_index": 61,
 "hybrid_year": 20,
 "in_doaj": false,
 "issn": [
@@ -1537,10 +1559,10 @@
 "access": "hybrid",
 "apc": [],
 "apc_source": null,
-"citedness_2y": 7.62,
+"citedness_2y": 7.73,
 "country": "GB",
 "diamond": false,
-"h_index": 164,
+"h_index": 166,
 "hybrid_year": 100,
 "in_doaj": false,
 "issn": [
@@ -1559,10 +1581,10 @@
 }
 ],
 "apc_source": "doaj",
-"citedness_2y": 9.24,
+"citedness_2y": 9.26,
 "country": "GB",
 "diamond": false,
-"h_index": 221,
+"h_index": 223,
 "hybrid_year": 0,
 "in_doaj": true,
 "issn": [
@@ -1593,7 +1615,7 @@
 "access": "open",
 "apc": [],
 "apc_source": "doaj",
-"citedness_2y": 11.68,
+"citedness_2y": 11.75,
 "country": "CN",
 "diamond": true,
 "h_index": 61,
@@ -1615,10 +1637,10 @@
 }
 ],
 "apc_source": "doaj",
-"citedness_2y": 13.63,
+"citedness_2y": 13.7,
 "country": "GB",
 "diamond": false,
-"h_index": 128,
+"h_index": 129,
 "hybrid_year": 0,
 "in_doaj": true,
 "issn": [
@@ -1644,7 +1666,7 @@
 }
 ],
 "apc_source": "doaj",
-"citedness_2y": 13.59,
+"citedness_2y": 13.68,
 "country": "GB",
 "diamond": false,
 "h_index": 61,
@@ -1665,7 +1687,7 @@
 }
 ],
 "apc_source": "doaj",
-"citedness_2y": 3.59,
+"citedness_2y": 3.6,
 "country": "GB",
 "diamond": false,
 "h_index": 115,
@@ -1686,10 +1708,10 @@
 }
 ],
 "apc_source": "doaj",
-"citedness_2y": 7.57,
+"citedness_2y": 7.6,
 "country": "GB",
 "diamond": false,
-"h_index": 594,
+"h_index": 596,
 "hybrid_year": 0,
 "in_doaj": true,
 "issn": [
@@ -1730,7 +1752,7 @@
 }
 ],
 "apc_source": "openalex",
-"citedness_2y": 20.04,
+"citedness_2y": 20.19,
 "country": "DE",
 "diamond": false,
 "h_index": 122,
@@ -1752,10 +1774,10 @@
 }
 ],
 "apc_source": "openalex",
-"citedness_2y": 25.89,
+"citedness_2y": 27.28,
 "country": "GB",
 "diamond": false,
-"h_index": 227,
+"h_index": 228,
 "hybrid_year": 52,
 "in_doaj": false,
 "issn": [
@@ -1763,7 +1785,7 @@
 "1467-8535"
 ],
 "openalex": "S110346167",
-"works_year": 111
+"works_year": 105
 },
 "bjmc": {
 "access": "open",
@@ -1774,7 +1796,7 @@
 }
 ],
 "apc_source": "doaj",
-"citedness_2y": 1.51,
+"citedness_2y": 1.67,
 "country": "LV",
 "diamond": false,
 "h_index": 23,
@@ -1785,7 +1807,7 @@
 "2255-8950"
 ],
 "openalex": "S4210204244",
-"works_year": 54
+"works_year": 50
 },
 "bmcbi": {
 "access": "open",
@@ -1804,7 +1826,7 @@
 }
 ],
 "apc_source": "doaj",
-"citedness_2y": 6.96,
+"citedness_2y": 6.98,
 "country": "GB",
 "diamond": false,
 "h_index": 330,
@@ -1833,10 +1855,10 @@
 }
 ],
 "apc_source": "doaj",
-"citedness_2y": 6.51,
+"citedness_2y": 6.54,
 "country": "GB",
 "diamond": false,
-"h_index": 83,
+"h_index": 85,
 "hybrid_year": 0,
 "in_doaj": true,
 "issn": [
@@ -1849,10 +1871,10 @@
 "access": "hybrid",
 "apc": [],
 "apc_source": null,
-"citedness_2y": 10.41,
+"citedness_2y": 10.43,
 "country": "GB",
 "diamond": false,
-"h_index": 165,
+"h_index": 166,
 "hybrid_year": 13,
 "in_doaj": false,
 "issn": [
@@ -1866,7 +1888,7 @@
 "access": "subscription",
 "apc": [],
 "apc_source": null,
-"citedness_2y": 2.03,
+"citedness_2y": 2.06,
 "country": "US",
 "diamond": false,
 "h_index": 87,
@@ -1896,7 +1918,7 @@
 }
 ],
 "apc_source": "doaj",
-"citedness_2y": 17.33,
+"citedness_2y": 17.36,
 "country": "DE",
 "diamond": false,
 "h_index": 55,
@@ -1918,10 +1940,10 @@
 }
 ],
 "apc_source": "openalex",
-"citedness_2y": 0.7,
+"citedness_2y": 0.69,
 "country": "US",
 "diamond": false,
-"h_index": 64,
+"h_index": 65,
 "hybrid_year": 20,
 "in_doaj": false,
 "issn": [
@@ -1940,10 +1962,10 @@
 }
 ],
 "apc_source": "openalex",
-"citedness_2y": 8.87,
+"citedness_2y": 8.88,
 "country": "GB",
 "diamond": false,
-"h_index": 168,
+"h_index": 169,
 "hybrid_year": 189,
 "in_doaj": false,
 "issn": [
@@ -1951,7 +1973,7 @@
 "1746-8108"
 ],
 "openalex": "S8427965",
-"works_year": 1745
+"works_year": 1746
 },
 "caaitrit": {
 "access": "open",
@@ -1970,10 +1992,10 @@
 }
 ],
 "apc_source": "doaj",
-"citedness_2y": 7.53,
+"citedness_2y": 7.87,
 "country": "US",
 "diamond": false,
-"h_index": 67,
+"h_index": 68,
 "hybrid_year": 0,
 "in_doaj": true,
 "issn": [
@@ -1981,7 +2003,7 @@
 "2468-6557"
 ],
 "openalex": "S2898415742",
-"works_year": 110
+"works_year": 105
 },
 "cacie": {
 "access": "hybrid",
@@ -1992,10 +2014,10 @@
 }
 ],
 "apc_source": "openalex",
-"citedness_2y": 7.88,
+"citedness_2y": 8.61,
 "country": "GB",
 "diamond": false,
-"h_index": 145,
+"h_index": 146,
 "hybrid_year": 333,
 "in_doaj": false,
 "issn": [
@@ -2003,16 +2025,16 @@
 "1467-8667"
 ],
 "openalex": "S206927758",
-"works_year": 363
+"works_year": 333
 },
 "cacm": {
 "access": "hybrid",
 "apc": [],
 "apc_source": null,
-"citedness_2y": 5.35,
+"citedness_2y": 5.39,
 "country": "US",
 "diamond": false,
-"h_index": 481,
+"h_index": 483,
 "hybrid_year": 62,
 "in_doaj": false,
 "issn": [
@@ -2031,7 +2053,7 @@
 }
 ],
 "apc_source": "openalex",
-"citedness_2y": 3.48,
+"citedness_2y": 3.5,
 "country": "GB",
 "diamond": false,
 "h_index": 164,
@@ -2053,10 +2075,10 @@
 }
 ],
 "apc_source": "doaj",
-"citedness_2y": 67.42,
+"citedness_2y": 67.97,
 "country": "GB",
 "diamond": false,
-"h_index": 155,
+"h_index": 157,
 "hybrid_year": 0,
 "in_doaj": true,
 "issn": [
@@ -2074,7 +2096,7 @@
 }
 ],
 "apc_source": "openalex",
-"citedness_2y": 6.15,
+"citedness_2y": 6.54,
 "country": "US",
 "diamond": false,
 "h_index": 79,
@@ -2085,7 +2107,7 @@
 "1099-0542"
 ],
 "openalex": "S159433931",
-"works_year": 145
+"works_year": 139
 },
 "cagd": {
 "access": "hybrid",
@@ -2096,10 +2118,10 @@
 }
 ],
 "apc_source": "openalex",
-"citedness_2y": 2.16,
+"citedness_2y": 2.17,
 "country": "NL",
 "diamond": false,
-"h_index": 112,
+"h_index": 113,
 "hybrid_year": 10,
 "in_doaj": false,
 "issn": [
@@ -2113,7 +2135,7 @@
 "access": "open",
 "apc": [],
 "apc_source": null,
-"citedness_2y": 1.75,
+"citedness_2y": 1.76,
 "country": "SK",
 "diamond": false,
 "h_index": 22,
@@ -2130,7 +2152,7 @@
 "access": "hybrid",
 "apc": [],
 "apc_source": null,
-"citedness_2y": 5.16,
+"citedness_2y": 5.2,
 "country": "US",
 "diamond": false,
 "h_index": 128,
@@ -2140,7 +2162,7 @@
 "1529-3181"
 ],
 "openalex": "S4210239688",
-"works_year": 115
+"works_year": 116
 },
 "cal": {
 "access": "hybrid",
@@ -2151,7 +2173,7 @@
 }
 ],
 "apc_source": "openalex",
-"citedness_2y": 3.75,
+"citedness_2y": 3.76,
 "country": "US",
 "diamond": false,
 "h_index": 56,
@@ -2219,10 +2241,10 @@
 }
 ],
 "apc_source": "openalex",
-"citedness_2y": 9.81,
+"citedness_2y": 9.82,
 "country": "GB",
 "diamond": false,
-"h_index": 223,
+"h_index": 226,
 "hybrid_year": 134,
 "in_doaj": false,
 "issn": [
@@ -2241,10 +2263,10 @@
 }
 ],
 "apc_source": "openalex",
-"citedness_2y": 4.21,
+"citedness_2y": 4.22,
 "country": "DE",
 "diamond": false,
-"h_index": 95,
+"h_index": 96,
 "hybrid_year": 144,
 "in_doaj": false,
 "issn": [
@@ -2258,7 +2280,7 @@
 "access": "unknown",
 "apc": [],
 "apc_source": null,
-"citedness_2y": 1.08,
+"citedness_2y": 1.04,
 "country": "CA",
 "diamond": false,
 "h_index": 77,
@@ -2275,7 +2297,7 @@
 "access": "subscription",
 "apc": [],
 "apc_source": null,
-"citedness_2y": 6.15,
+"citedness_2y": 6.2,
 "country": "US",
 "diamond": false,
 "h_index": 65,
@@ -2297,27 +2319,27 @@
 }
 ],
 "apc_source": "openalex",
-"citedness_2y": 9.79,
+"citedness_2y": 9.82,
 "country": "GB",
 "diamond": false,
-"h_index": 208,
-"hybrid_year": 607,
+"h_index": 209,
+"hybrid_year": 606,
 "in_doaj": false,
 "issn": [
 "0010-4825",
 "1879-0534"
 ],
 "openalex": "S44278595",
-"works_year": 1591
+"works_year": 1589
 },
 "cbsn": {
 "access": "subscription",
 "apc": [],
 "apc_source": null,
-"citedness_2y": 5.64,
+"citedness_2y": 5.68,
 "country": "US",
 "diamond": false,
-"h_index": 186,
+"h_index": 187,
 "hybrid_year": 4,
 "in_doaj": false,
 "issn": [
@@ -2336,7 +2358,7 @@
 }
 ],
 "apc_source": "openalex",
-"citedness_2y": 1.61,
+"citedness_2y": 1.62,
 "country": "US",
 "diamond": false,
 "h_index": 37,
@@ -2358,7 +2380,7 @@
 }
 ],
 "apc_source": "openalex",
-"citedness_2y": 6.17,
+"citedness_2y": 6.19,
 "country": "NL",
 "diamond": false,
 "h_index": 217,
@@ -2402,7 +2424,7 @@
 }
 ],
 "apc_source": "openalex",
-"citedness_2y": 3.12,
+"citedness_2y": 3.14,
 "country": "SG",
 "diamond": false,
 "h_index": 26,
@@ -2432,7 +2454,7 @@
 }
 ],
 "apc_source": "doaj",
-"citedness_2y": 3.82,
+"citedness_2y": 4.42,
 "country": "US",
 "diamond": false,
 "h_index": 21,
@@ -2442,7 +2464,7 @@
 "2517-7567"
 ],
 "openalex": "S4210220299",
-"works_year": 5
+"works_year": 4
 },
 "ce": {
 "access": "hybrid",
@@ -2453,10 +2475,10 @@
 }
 ],
 "apc_source": "openalex",
-"citedness_2y": 22.65,
+"citedness_2y": 22.93,
 "country": "US",
 "diamond": false,
-"h_index": 393,
+"h_index": 396,
 "hybrid_year": 77,
 "in_doaj": false,
 "issn": [
@@ -2475,10 +2497,10 @@
 }
 ],
 "apc_source": "openalex",
-"citedness_2y": 12.9,
+"citedness_2y": 12.93,
 "country": "NL",
 "diamond": false,
-"h_index": 250,
+"h_index": 252,
 "hybrid_year": 277,
 "in_doaj": false,
 "issn": [
@@ -2497,10 +2519,10 @@
 }
 ],
 "apc_source": "openalex",
-"citedness_2y": 8.64,
+"citedness_2y": 8.69,
 "country": "GB",
 "diamond": false,
-"h_index": 142,
+"h_index": 143,
 "hybrid_year": 55,
 "in_doaj": false,
 "issn": [
@@ -2519,7 +2541,7 @@
 }
 ],
 "apc_source": "doaj",
-"citedness_2y": 3.16,
+"citedness_2y": 3.22,
 "country": "PL",
 "diamond": false,
 "h_index": 32,
@@ -2540,10 +2562,10 @@
 }
 ],
 "apc_source": "openalex",
-"citedness_2y": 4.01,
+"citedness_2y": 4.19,
 "country": "DE",
 "diamond": false,
-"h_index": 62,
+"h_index": 63,
 "hybrid_year": 24,
 "in_doaj": false,
 "issn": [
@@ -2560,7 +2582,7 @@
 "citedness_2y": 1.82,
 "country": "US",
 "diamond": false,
-"h_index": 75,
+"h_index": 76,
 "hybrid_year": 3,
 "in_doaj": false,
 "issn": [
@@ -2579,7 +2601,7 @@
 }
 ],
 "apc_source": "doaj",
-"citedness_2y": 14.25,
+"citedness_2y": 14.36,
 "country": null,
 "diamond": false,
 "h_index": 34,
@@ -2625,7 +2647,7 @@
 "citedness_2y": 1.47,
 "country": "US",
 "diamond": false,
-"h_index": 174,
+"h_index": 175,
 "hybrid_year": 12,
 "in_doaj": false,
 "issn": [
@@ -2644,10 +2666,10 @@
 }
 ],
 "apc_source": "openalex",
-"citedness_2y": 4.2,
+"citedness_2y": 4.33,
 "country": "NL",
 "diamond": false,
-"h_index": 190,
+"h_index": 191,
 "hybrid_year": 156,
 "in_doaj": false,
 "issn": [
@@ -2655,7 +2677,7 @@
 "1467-8659"
 ],
 "openalex": "S67831204",
-"works_year": 313
+"works_year": 307
 },
 "chb": {
 "access": "hybrid",
@@ -2666,10 +2688,10 @@
 }
 ],
 "apc_source": "openalex",
-"citedness_2y": 16.8,
+"citedness_2y": 16.88,
 "country": "NL",
 "diamond": false,
-"h_index": 429,
+"h_index": 431,
 "hybrid_year": 114,
 "in_doaj": false,
 "issn": [
@@ -2688,10 +2710,10 @@
 }
 ],
 "apc_source": "doaj",
-"citedness_2y": 24.56,
+"citedness_2y": 24.84,
 "country": null,
 "diamond": false,
-"h_index": 49,
+"h_index": 50,
 "hybrid_year": 0,
 "in_doaj": true,
 "issn": [
@@ -2709,10 +2731,10 @@
 }
 ],
 "apc_source": "openalex",
-"citedness_2y": 9.44,
+"citedness_2y": 9.51,
 "country": "CN",
 "diamond": false,
-"h_index": 117,
+"h_index": 118,
 "hybrid_year": 11,
 "in_doaj": false,
 "issn": [
@@ -2731,10 +2753,10 @@
 }
 ],
 "apc_source": "openalex",
-"citedness_2y": 2.49,
+"citedness_2y": 2.67,
 "country": "GB",
 "diamond": false,
-"h_index": 95,
+"h_index": 96,
 "hybrid_year": 10,
 "in_doaj": false,
 "issn": [
@@ -2742,13 +2764,13 @@
 "1467-8640"
 ],
 "openalex": "S56561474",
-"works_year": 159
+"works_year": 152
 },
 "cic": {
 "access": "hybrid",
 "apc": [],
 "apc_source": null,
-"citedness_2y": 3.05,
+"citedness_2y": 3.12,
 "country": null,
 "diamond": false,
 "h_index": 18,
@@ -2769,10 +2791,10 @@
 }
 ],
 "apc_source": "openalex",
-"citedness_2y": 14.28,
+"citedness_2y": 14.27,
 "country": "NL",
 "diamond": false,
-"h_index": 192,
+"h_index": 193,
 "hybrid_year": 32,
 "in_doaj": false,
 "issn": [
@@ -2786,7 +2808,7 @@
 "access": "subscription",
 "apc": [],
 "apc_source": null,
-"citedness_2y": 2.76,
+"citedness_2y": 2.77,
 "country": "US",
 "diamond": false,
 "h_index": 95,
@@ -2811,7 +2833,7 @@
 "citedness_2y": 1.02,
 "country": "GB",
 "diamond": false,
-"h_index": 129,
+"h_index": 130,
 "hybrid_year": 26,
 "in_doaj": false,
 "issn": [
@@ -2819,7 +2841,7 @@
 "1687-5273"
 ],
 "openalex": "S72372694",
-"works_year": 27
+"works_year": 26
 },
 "cis": {
 "access": "unknown",
@@ -2849,7 +2871,7 @@
 }
 ],
 "apc_source": "openalex",
-"citedness_2y": 2.52,
+"citedness_2y": 2.53,
 "country": "GB",
 "diamond": false,
 "h_index": 143,
@@ -2871,7 +2893,7 @@
 }
 ],
 "apc_source": "openalex",
-"citedness_2y": 2.72,
+"citedness_2y": 2.74,
 "country": "US",
 "diamond": false,
 "h_index": 86,
@@ -2888,7 +2910,7 @@
 "access": "open",
 "apc": [],
 "apc_source": "doaj",
-"citedness_2y": 1.16,
+"citedness_2y": 1.39,
 "country": "CL",
 "diamond": true,
 "h_index": 26,
@@ -2898,16 +2920,16 @@
 "0717-5000"
 ],
 "openalex": "S164249298",
-"works_year": 68
+"works_year": 62
 },
 "clsr": {
 "access": "hybrid",
 "apc": [],
 "apc_source": null,
-"citedness_2y": 12.13,
+"citedness_2y": 12.21,
 "country": null,
 "diamond": false,
-"h_index": 111,
+"h_index": 112,
 "hybrid_year": 63,
 "in_doaj": false,
 "issn": [
@@ -2926,7 +2948,7 @@
 }
 ],
 "apc_source": "openalex",
-"citedness_2y": 9.36,
+"citedness_2y": 9.4,
 "country": "NL",
 "diamond": false,
 "h_index": 120,
@@ -2948,10 +2970,10 @@
 }
 ],
 "apc_source": "openalex",
-"citedness_2y": 5.46,
+"citedness_2y": 5.47,
 "country": "US",
 "diamond": false,
-"h_index": 362,
+"h_index": 363,
 "hybrid_year": 3,
 "in_doaj": false,
 "issn": [
@@ -2970,7 +2992,7 @@
 }
 ],
 "apc_source": "openalex",
-"citedness_2y": 2.96,
+"citedness_2y": 2.98,
 "country": "GB",
 "diamond": false,
 "h_index": 198,
@@ -2992,7 +3014,7 @@
 }
 ],
 "apc_source": "openalex",
-"citedness_2y": 1.5,
+"citedness_2y": 1.48,
 "country": "DE",
 "diamond": false,
 "h_index": 47,
@@ -3026,7 +3048,7 @@
 }
 ],
 "apc_source": "doaj",
-"citedness_2y": 5.25,
+"citedness_2y": 5.26,
 "country": "GB",
 "diamond": false,
 "h_index": 42,
@@ -3043,10 +3065,10 @@
 "access": "open",
 "apc": [],
 "apc_source": null,
-"citedness_2y": 5.11,
+"citedness_2y": 5.13,
 "country": "US",
 "diamond": false,
-"h_index": 92,
+"h_index": 93,
 "hybrid_year": 0,
 "in_doaj": false,
 "issn": [
@@ -3065,10 +3087,10 @@
 }
 ],
 "apc_source": "openalex",
-"citedness_2y": 7.88,
+"citedness_2y": 7.94,
 "country": "US",
 "diamond": false,
-"h_index": 128,
+"h_index": 129,
 "hybrid_year": 38,
 "in_doaj": false,
 "issn": [
@@ -3097,7 +3119,7 @@
 }
 ],
 "apc_source": "doaj",
-"citedness_2y": 2.15,
+"citedness_2y": 2.31,
 "country": "US",
 "diamond": false,
 "h_index": 18,
@@ -3107,7 +3129,7 @@
 "2577-7408"
 ],
 "openalex": "S4210240678",
-"works_year": 10
+"works_year": 9
 },
 "cmpb": {
 "access": "hybrid",
@@ -3118,7 +3140,7 @@
 }
 ],
 "apc_source": "openalex",
-"citedness_2y": 7.94,
+"citedness_2y": 7.95,
 "country": "NL",
 "diamond": false,
 "h_index": 199,
@@ -3140,10 +3162,10 @@
 }
 ],
 "apc_source": "openalex",
-"citedness_2y": 2.75,
+"citedness_2y": 2.76,
 "country": "DE",
 "diamond": false,
-"h_index": 60,
+"h_index": 61,
 "hybrid_year": 12,
 "in_doaj": false,
 "issn": [
@@ -3165,7 +3187,7 @@
 "citedness_2y": 7.53,
 "country": "NL",
 "diamond": false,
-"h_index": 211,
+"h_index": 212,
 "hybrid_year": 131,
 "in_doaj": false,
 "issn": [
@@ -3206,7 +3228,7 @@
 }
 ],
 "apc_source": "openalex",
-"citedness_2y": 3.87,
+"citedness_2y": 3.88,
 "country": "US",
 "diamond": false,
 "h_index": 120,
@@ -3228,7 +3250,7 @@
 }
 ],
 "apc_source": "openalex",
-"citedness_2y": 12.72,
+"citedness_2y": 12.73,
 "country": "US",
 "diamond": false,
 "h_index": 100,
@@ -3250,7 +3272,7 @@
 }
 ],
 "apc_source": "openalex",
-"citedness_2y": 3.87,
+"citedness_2y": 4.22,
 "country": "US",
 "diamond": false,
 "h_index": 256,
@@ -3261,7 +3283,7 @@
 "1551-6709"
 ],
 "openalex": "S78735424",
-"works_year": 151
+"works_year": 138
 },
 "cogsr": {
 "access": "hybrid",
@@ -3272,10 +3294,10 @@
 }
 ],
 "apc_source": "openalex",
-"citedness_2y": 4.78,
+"citedness_2y": 4.82,
 "country": "NL",
 "diamond": false,
-"h_index": 97,
+"h_index": 98,
 "hybrid_year": 24,
 "in_doaj": false,
 "issn": [
@@ -3289,7 +3311,7 @@
 "access": "open",
 "apc": [],
 "apc_source": "doaj",
-"citedness_2y": 33.46,
+"citedness_2y": 33.62,
 "country": "US",
 "diamond": true,
 "h_index": 156,
@@ -3331,7 +3353,7 @@
 "citedness_2y": 1.5,
 "country": "US",
 "diamond": true,
-"h_index": 81,
+"h_index": 82,
 "hybrid_year": 0,
 "in_doaj": true,
 "issn": [
@@ -3345,7 +3367,7 @@
 "access": "open",
 "apc": [],
 "apc_source": "doaj",
-"citedness_2y": 2.99,
+"citedness_2y": 3.0,
 "country": "US",
 "diamond": true,
 "h_index": 18,
@@ -3366,10 +3388,10 @@
 }
 ],
 "apc_source": "openalex",
-"citedness_2y": 6.49,
+"citedness_2y": 6.59,
 "country": "GB",
 "diamond": false,
-"h_index": 172,
+"h_index": 173,
 "hybrid_year": 67,
 "in_doaj": false,
 "issn": [
@@ -3405,7 +3427,7 @@
 "access": "subscription",
 "apc": [],
 "apc_source": null,
-"citedness_2y": 1.45,
+"citedness_2y": 1.52,
 "country": null,
 "diamond": false,
 "h_index": 42,
@@ -3435,7 +3457,7 @@
 }
 ],
 "apc_source": "doaj",
-"citedness_2y": 6.86,
+"citedness_2y": 6.89,
 "country": null,
 "diamond": false,
 "h_index": 102,
@@ -3476,7 +3498,7 @@
 "1099-0526"
 ],
 "openalex": "S207319443",
-"works_year": 85
+"works_year": 84
 },
 "compnet": {
 "access": "hybrid",
@@ -3487,10 +3509,10 @@
 }
 ],
 "apc_source": "openalex",
-"citedness_2y": 2.5,
+"citedness_2y": 2.52,
 "country": "GB",
 "diamond": false,
-"h_index": 50,
+"h_index": 51,
 "hybrid_year": 12,
 "in_doaj": false,
 "issn": [
@@ -3509,10 +3531,10 @@
 }
 ],
 "apc_source": "openalex",
-"citedness_2y": 13.04,
+"citedness_2y": 13.1,
 "country": "NL",
 "diamond": false,
-"h_index": 206,
+"h_index": 207,
 "hybrid_year": 119,
 "in_doaj": false,
 "issn": [
@@ -3523,10 +3545,10 @@
 "works_year": 400
 },
 "compsys": {
-"access": "subscription",
+"access": "unknown",
 "apc": [],
 "apc_source": null,
-"citedness_2y": 1.12,
+"citedness_2y": 1.4,
 "country": "US",
 "diamond": false,
 "h_index": 58,
@@ -3536,7 +3558,7 @@
 "0891-2513"
 ],
 "openalex": "S102748110",
-"works_year": 20
+"works_year": 16
 },
 "computability": {
 "access": "unknown",
@@ -3569,7 +3591,7 @@
 }
 ],
 "apc_source": "doaj",
-"citedness_2y": 4.77,
+"citedness_2y": 4.78,
 "country": "CH",
 "diamond": false,
 "h_index": 54,
@@ -3590,7 +3612,7 @@
 }
 ],
 "apc_source": "openalex",
-"citedness_2y": 1.64,
+"citedness_2y": 1.66,
 "country": "US",
 "diamond": false,
 "h_index": 302,
@@ -3612,10 +3634,10 @@
 }
 ],
 "apc_source": "doaj",
-"citedness_2y": 12.93,
+"citedness_2y": 13.04,
 "country": "CH",
 "diamond": false,
-"h_index": 95,
+"h_index": 96,
 "hybrid_year": 0,
 "in_doaj": true,
 "issn": [
@@ -3633,10 +3655,10 @@
 }
 ],
 "apc_source": "openalex",
-"citedness_2y": 6.27,
+"citedness_2y": 6.29,
 "country": "AT",
 "diamond": false,
-"h_index": 118,
+"h_index": 119,
 "hybrid_year": 28,
 "in_doaj": false,
 "issn": [
@@ -3655,7 +3677,7 @@
 }
 ],
 "apc_source": "doaj",
-"citedness_2y": 1.96,
+"citedness_2y": 1.94,
 "country": "RS",
 "diamond": false,
 "h_index": 47,
@@ -3677,10 +3699,10 @@
 }
 ],
 "apc_source": "openalex",
-"citedness_2y": 62.61,
+"citedness_2y": 62.77,
 "country": "US",
 "diamond": false,
-"h_index": 380,
+"h_index": 382,
 "hybrid_year": 19,
 "in_doaj": false,
 "issn": [
@@ -3699,7 +3721,7 @@
 }
 ],
 "apc_source": "openalex",
-"citedness_2y": 3.08,
+"citedness_2y": 3.3,
 "country": "GB",
 "diamond": false,
 "h_index": 106,
@@ -3710,7 +3732,7 @@
 "1532-0634"
 ],
 "openalex": "S11065456",
-"works_year": 575
+"works_year": 564
 },
 "connection": {
 "access": "open",
@@ -3721,7 +3743,7 @@
 }
 ],
 "apc_source": "doaj",
-"citedness_2y": 4.75,
+"citedness_2y": 4.79,
 "country": "GB",
 "diamond": false,
 "h_index": 82,
@@ -3743,10 +3765,10 @@
 }
 ],
 "apc_source": "openalex",
-"citedness_2y": 6.0,
+"citedness_2y": 6.03,
 "country": "GB",
 "diamond": false,
-"h_index": 247,
+"h_index": 249,
 "hybrid_year": 93,
 "in_doaj": false,
 "issn": [
@@ -3754,7 +3776,7 @@
 "1873-765X"
 ],
 "openalex": "S173256270",
-"works_year": 327
+"works_year": 328
 },
 "cp": {
 "access": "hybrid",
@@ -3787,7 +3809,7 @@
 }
 ],
 "apc_source": "openalex",
-"citedness_2y": 1.75,
+"citedness_2y": 1.74,
 "country": "GB",
 "diamond": false,
 "h_index": 85,
@@ -3809,10 +3831,10 @@
 }
 ],
 "apc_source": "openalex",
-"citedness_2y": 4.93,
+"citedness_2y": 4.92,
 "country": "NL",
 "diamond": false,
-"h_index": 329,
+"h_index": 330,
 "hybrid_year": 180,
 "in_doaj": false,
 "issn": [
@@ -3844,7 +3866,7 @@
 "access": "open",
 "apc": [],
 "apc_source": "doaj",
-"citedness_2y": 1.91,
+"citedness_2y": 2.08,
 "country": "US",
 "diamond": true,
 "h_index": 97,
@@ -3855,7 +3877,7 @@
 "2150-6701"
 ],
 "openalex": "S100920005",
-"works_year": 55
+"works_year": 51
 },
 "crossroads": {
 "access": "hybrid",
@@ -3883,10 +3905,10 @@
 }
 ],
 "apc_source": "doaj",
-"citedness_2y": 6.04,
+"citedness_2y": 6.07,
 "country": "CH",
 "diamond": false,
-"h_index": 41,
+"h_index": 42,
 "hybrid_year": 0,
 "in_doaj": true,
 "issn": [
@@ -3904,10 +3926,10 @@
 }
 ],
 "apc_source": "openalex",
-"citedness_2y": 9.62,
+"citedness_2y": 9.64,
 "country": "CH",
 "diamond": false,
-"h_index": 39,
+"h_index": 40,
 "hybrid_year": 22,
 "in_doaj": false,
 "issn": [
@@ -3926,10 +3948,10 @@
 }
 ],
 "apc_source": "openalex",
-"citedness_2y": 2.25,
+"citedness_2y": 2.26,
 "country": "NL",
 "diamond": false,
-"h_index": 192,
+"h_index": 193,
 "hybrid_year": 50,
 "in_doaj": false,
 "issn": [
@@ -3948,7 +3970,7 @@
 }
 ],
 "apc_source": "openalex",
-"citedness_2y": 1.64,
+"citedness_2y": 1.66,
 "country": null,
 "diamond": false,
 "h_index": 103,
@@ -3970,10 +3992,10 @@
 }
 ],
 "apc_source": "openalex",
-"citedness_2y": 8.85,
+"citedness_2y": 8.81,
 "country": "NL",
 "diamond": false,
-"h_index": 107,
+"h_index": 108,
 "hybrid_year": 27,
 "in_doaj": false,
 "issn": [
@@ -3992,10 +4014,10 @@
 }
 ],
 "apc_source": "openalex",
-"citedness_2y": 5.91,
+"citedness_2y": 5.96,
 "country": "US",
 "diamond": false,
-"h_index": 127,
+"h_index": 128,
 "hybrid_year": 29,
 "in_doaj": false,
 "issn": [
@@ -4014,10 +4036,10 @@
 }
 ],
 "apc_source": "openalex",
-"citedness_2y": 4.6,
+"citedness_2y": 4.62,
 "country": "US",
 "diamond": false,
-"h_index": 68,
+"h_index": 69,
 "hybrid_year": 9,
 "in_doaj": false,
 "issn": [
@@ -4031,10 +4053,10 @@
 "access": "open",
 "apc": [],
 "apc_source": "doaj",
-"citedness_2y": 3.5,
+"citedness_2y": 3.52,
 "country": "CN",
 "diamond": true,
-"h_index": 25,
+"h_index": 26,
 "hybrid_year": 0,
 "in_doaj": true,
 "issn": [
@@ -4053,7 +4075,7 @@
 }
 ],
 "apc_source": "openalex",
-"citedness_2y": 31.11,
+"citedness_2y": 31.23,
 "country": "NL",
 "diamond": false,
 "h_index": 136,
@@ -4073,8 +4095,8 @@
 "citedness_2y": 1.19,
 "country": "US",
 "diamond": false,
-"h_index": 97,
-"hybrid_year": 16,
+"h_index": 99,
+"hybrid_year": 17,
 "in_doaj": false,
 "issn": [
 "0361-0918",
@@ -4087,7 +4109,7 @@
 "access": "open",
 "apc": [],
 "apc_source": null,
-"citedness_2y": 3.23,
+"citedness_2y": 3.24,
 "country": "GB",
 "diamond": false,
 "h_index": 52,
@@ -4109,10 +4131,10 @@
 }
 ],
 "apc_source": "openalex",
-"citedness_2y": 3.51,
+"citedness_2y": 3.5,
 "country": "US",
 "diamond": false,
-"h_index": 84,
+"h_index": 85,
 "hybrid_year": 9,
 "in_doaj": false,
 "issn": [
@@ -4131,10 +4153,10 @@
 }
 ],
 "apc_source": "openalex",
-"citedness_2y": 1.9,
+"citedness_2y": 1.92,
 "country": "DE",
 "diamond": false,
-"h_index": 76,
+"h_index": 77,
 "hybrid_year": 30,
 "in_doaj": false,
 "issn": [
@@ -4142,16 +4164,16 @@
 "1613-9658"
 ],
 "openalex": "S8500805",
-"works_year": 109
+"works_year": 110
 },
 "csur": {
 "access": "hybrid",
 "apc": [],
 "apc_source": null,
-"citedness_2y": 57.51,
+"citedness_2y": 57.79,
 "country": "US",
 "diamond": false,
-"h_index": 404,
+"h_index": 407,
 "hybrid_year": 211,
 "in_doaj": false,
 "issn": [
@@ -4191,7 +4213,7 @@
 }
 ],
 "apc_source": "openalex",
-"citedness_2y": 5.22,
+"citedness_2y": 5.26,
 "country": "GB",
 "diamond": false,
 "h_index": 84,
@@ -4213,7 +4235,7 @@
 }
 ],
 "apc_source": "openalex",
-"citedness_2y": 5.25,
+"citedness_2y": 5.23,
 "country": "US",
 "diamond": false,
 "h_index": 190,
@@ -4230,7 +4252,7 @@
 "access": "open",
 "apc": [],
 "apc_source": "doaj",
-"citedness_2y": 11.91,
+"citedness_2y": 11.93,
 "country": "CN",
 "diamond": true,
 "h_index": 50,
@@ -4260,7 +4282,7 @@
 }
 ],
 "apc_source": "doaj",
-"citedness_2y": 10.12,
+"citedness_2y": 10.17,
 "country": "SG",
 "diamond": false,
 "h_index": 56,
@@ -4281,10 +4303,10 @@
 }
 ],
 "apc_source": "doaj",
-"citedness_2y": 9.42,
+"citedness_2y": 9.23,
 "country": "GB",
 "diamond": false,
-"h_index": 54,
+"h_index": 55,
 "hybrid_year": 0,
 "in_doaj": true,
 "issn": [
@@ -4298,7 +4320,7 @@
 "access": "subscription",
 "apc": [],
 "apc_source": null,
-"citedness_2y": 1.26,
+"citedness_2y": 1.28,
 "country": "MX",
 "diamond": false,
 "h_index": 34,
@@ -4320,10 +4342,10 @@
 }
 ],
 "apc_source": "openalex",
-"citedness_2y": 4.98,
+"citedness_2y": 5.04,
 "country": "NL",
 "diamond": false,
-"h_index": 48,
+"h_index": 49,
 "hybrid_year": 44,
 "in_doaj": false,
 "issn": [
@@ -4349,10 +4371,10 @@
 }
 ],
 "apc_source": "doaj",
-"citedness_2y": 21.74,
+"citedness_2y": 21.86,
 "country": "CH",
 "diamond": false,
-"h_index": 56,
+"h_index": 57,
 "hybrid_year": 0,
 "in_doaj": true,
 "issn": [
@@ -4381,7 +4403,7 @@
 "1872-6771"
 ],
 "openalex": "S171741597",
-"works_year": 607
+"works_year": 608
 },
 "dase": {
 "access": "open",
@@ -4400,7 +4422,7 @@
 }
 ],
 "apc_source": "doaj",
-"citedness_2y": 6.78,
+"citedness_2y": 6.83,
 "country": "DE",
 "diamond": false,
 "h_index": 46,
@@ -4422,7 +4444,7 @@
 }
 ],
 "apc_source": "doaj",
-"citedness_2y": 4.88,
+"citedness_2y": 4.89,
 "country": "CH",
 "diamond": false,
 "h_index": 72,
@@ -4443,7 +4465,7 @@
 }
 ],
 "apc_source": "openalex",
-"citedness_2y": 9.79,
+"citedness_2y": 9.88,
 "country": "NL",
 "diamond": false,
 "h_index": 157,
@@ -4465,7 +4487,7 @@
 }
 ],
 "apc_source": "doaj",
-"citedness_2y": 2.97,
+"citedness_2y": 3.0,
 "country": "GB",
 "diamond": false,
 "h_index": 55,
@@ -4475,7 +4497,7 @@
 "1683-1470"
 ],
 "openalex": "S62969111",
-"works_year": 36
+"works_year": 37
 },
 "dbsk": {
 "access": "hybrid",
@@ -4486,7 +4508,7 @@
 }
 ],
 "apc_source": "openalex",
-"citedness_2y": 2.48,
+"citedness_2y": 2.5,
 "country": null,
 "diamond": false,
 "h_index": 27,
@@ -4503,10 +4525,10 @@
 "access": "open",
 "apc": [],
 "apc_source": "doaj",
-"citedness_2y": 6.6,
+"citedness_2y": 6.63,
 "country": "NL",
 "diamond": true,
-"h_index": 89,
+"h_index": 90,
 "hybrid_year": 0,
 "in_doaj": true,
 "issn": [
@@ -4528,7 +4550,7 @@
 "citedness_2y": 1.78,
 "country": "US",
 "diamond": false,
-"h_index": 96,
+"h_index": 98,
 "hybrid_year": 57,
 "in_doaj": false,
 "issn": [
@@ -4550,7 +4572,7 @@
 "citedness_2y": 1.72,
 "country": "US",
 "diamond": false,
-"h_index": 127,
+"h_index": 126,
 "hybrid_year": 54,
 "in_doaj": false,
 "issn": [
@@ -4569,7 +4591,7 @@
 }
 ],
 "apc_source": "openalex",
-"citedness_2y": 1.87,
+"citedness_2y": 1.86,
 "country": "US",
 "diamond": false,
 "h_index": 44,
@@ -4586,7 +4608,7 @@
 "access": "hybrid",
 "apc": [],
 "apc_source": null,
-"citedness_2y": 7.77,
+"citedness_2y": 7.74,
 "country": "US",
 "diamond": false,
 "h_index": 36,
@@ -4608,7 +4630,7 @@
 }
 ],
 "apc_source": "openalex",
-"citedness_2y": 5.42,
+"citedness_2y": 5.46,
 "country": "GB",
 "diamond": false,
 "h_index": 50,
@@ -4642,10 +4664,10 @@
 }
 ],
 "apc_source": "doaj",
-"citedness_2y": 6.93,
+"citedness_2y": 6.97,
 "country": "GB",
 "diamond": false,
-"h_index": 96,
+"h_index": 97,
 "hybrid_year": 0,
 "in_doaj": true,
 "issn": [
@@ -4664,10 +4686,10 @@
 }
 ],
 "apc_source": "doaj",
-"citedness_2y": 11.75,
+"citedness_2y": 11.94,
 "country": "CH",
 "diamond": false,
-"h_index": 37,
+"h_index": 38,
 "hybrid_year": 0,
 "in_doaj": true,
 "issn": [
@@ -4685,18 +4707,18 @@
 }
 ],
 "apc_source": "openalex",
-"citedness_2y": 7.83,
+"citedness_2y": 7.73,
 "country": "NL",
 "diamond": false,
-"h_index": 33,
-"hybrid_year": 58,
+"h_index": 34,
+"hybrid_year": 57,
 "in_doaj": false,
 "issn": [
 "2731-4650",
 "2731-4669"
 ],
 "openalex": "S4210180585",
-"works_year": 86
+"works_year": 85
 },
 "dim": {
 "access": "open",
@@ -4707,7 +4729,7 @@
 }
 ],
 "apc_source": "doaj",
-"citedness_2y": 18.39,
+"citedness_2y": 18.35,
 "country": "PL",
 "diamond": false,
 "h_index": 35,
@@ -4723,7 +4745,7 @@
 "access": "open",
 "apc": [],
 "apc_source": null,
-"citedness_2y": 7.73,
+"citedness_2y": 7.76,
 "country": "US",
 "diamond": false,
 "h_index": 43,
@@ -4734,7 +4756,7 @@
 "2641-435X"
 ],
 "openalex": "S4210186383",
-"works_year": 127
+"works_year": 128
 },
 "diot": {
 "access": "open",
@@ -4753,7 +4775,7 @@
 }
 ],
 "apc_source": "doaj",
-"citedness_2y": 15.19,
+"citedness_2y": 15.24,
 "country": "CH",
 "diamond": false,
 "h_index": 42,
@@ -4777,7 +4799,7 @@
 "citedness_2y": 5.12,
 "country": "NL",
 "diamond": false,
-"h_index": 92,
+"h_index": 93,
 "hybrid_year": 17,
 "in_doaj": false,
 "issn": [
@@ -4791,7 +4813,7 @@
 "access": "hybrid",
 "apc": [],
 "apc_source": null,
-"citedness_2y": 4.85,
+"citedness_2y": 4.89,
 "country": "US",
 "diamond": false,
 "h_index": 19,
@@ -4813,7 +4835,7 @@
 }
 ],
 "apc_source": "openalex",
-"citedness_2y": 6.57,
+"citedness_2y": 6.59,
 "country": "NL",
 "diamond": false,
 "h_index": 119,
@@ -4908,10 +4930,10 @@
 }
 ],
 "apc_source": "openalex",
-"citedness_2y": 2.84,
+"citedness_2y": 3.3,
 "country": "US",
 "diamond": false,
-"h_index": 199,
+"h_index": 200,
 "hybrid_year": 10,
 "in_doaj": false,
 "issn": [
@@ -4919,7 +4941,7 @@
 "1540-5915"
 ],
 "openalex": "S177792750",
-"works_year": 37
+"works_year": 32
 },
 "dsp": {
 "access": "hybrid",
@@ -4952,10 +4974,10 @@
 }
 ],
 "apc_source": "openalex",
-"citedness_2y": 11.2,
+"citedness_2y": 11.21,
 "country": "NL",
 "diamond": false,
-"h_index": 261,
+"h_index": 263,
 "hybrid_year": 23,
 "in_doaj": false,
 "issn": [
@@ -4969,7 +4991,7 @@
 "access": "subscription",
 "apc": [],
 "apc_source": null,
-"citedness_2y": 1.4,
+"citedness_2y": 1.41,
 "country": "US",
 "diamond": false,
 "h_index": 52,
@@ -4986,7 +5008,7 @@
 "access": "open",
 "apc": [],
 "apc_source": null,
-"citedness_2y": 7.2,
+"citedness_2y": 7.24,
 "country": "US",
 "diamond": false,
 "h_index": 35,
@@ -5031,10 +5053,10 @@
 }
 ],
 "apc_source": "openalex",
-"citedness_2y": 12.07,
+"citedness_2y": 12.12,
 "country": "GB",
 "diamond": false,
-"h_index": 204,
+"h_index": 205,
 "hybrid_year": 336,
 "in_doaj": false,
 "issn": [
@@ -5042,7 +5064,7 @@
 "1873-6769"
 ],
 "openalex": "S900972176",
-"works_year": 3168
+"works_year": 3169
 },
 "eait": {
 "access": "hybrid",
@@ -5053,10 +5075,10 @@
 }
 ],
 "apc_source": "openalex",
-"citedness_2y": 16.58,
+"citedness_2y": 16.73,
 "country": "CH",
 "diamond": false,
-"h_index": 212,
+"h_index": 213,
 "hybrid_year": 191,
 "in_doaj": false,
 "issn": [
@@ -5080,6 +5102,20 @@
 "openalex": null,
 "works_year": null
 },
+"eceasst": {
+"access": "unknown",
+"apc": [],
+"apc_source": null,
+"citedness_2y": null,
+"country": null,
+"diamond": false,
+"h_index": null,
+"hybrid_year": null,
+"in_doaj": false,
+"issn": [],
+"openalex": null,
+"works_year": null
+},
 "ecoi": {
 "access": "open",
 "apc": [
@@ -5089,10 +5125,10 @@
 }
 ],
 "apc_source": "doaj",
-"citedness_2y": 11.04,
+"citedness_2y": 11.07,
 "country": "NL",
 "diamond": false,
-"h_index": 127,
+"h_index": 128,
 "hybrid_year": 0,
 "in_doaj": true,
 "issn": [
@@ -5111,10 +5147,10 @@
 }
 ],
 "apc_source": "openalex",
-"citedness_2y": 8.36,
+"citedness_2y": 8.35,
 "country": "NL",
 "diamond": false,
-"h_index": 97,
+"h_index": 98,
 "hybrid_year": 22,
 "in_doaj": false,
 "issn": [
@@ -5133,10 +5169,10 @@
 }
 ],
 "apc_source": "openalex",
-"citedness_2y": 9.72,
+"citedness_2y": 10.1,
 "country": "NL",
 "diamond": false,
-"h_index": 149,
+"h_index": 150,
 "hybrid_year": 9,
 "in_doaj": false,
 "issn": [
@@ -5150,10 +5186,10 @@
 "access": "open",
 "apc": [],
 "apc_source": null,
-"citedness_2y": 2.0,
+"citedness_2y": 2.05,
 "country": "HU",
 "diamond": false,
-"h_index": 23,
+"h_index": 24,
 "hybrid_year": 0,
 "in_doaj": false,
 "issn": [
@@ -5172,7 +5208,7 @@
 }
 ],
 "apc_source": "openalex",
-"citedness_2y": 1.88,
+"citedness_2y": 1.93,
 "country": "NL",
 "diamond": false,
 "h_index": 39,
@@ -5228,7 +5264,7 @@
 "access": "hybrid",
 "apc": [],
 "apc_source": null,
-"citedness_2y": 7.4,
+"citedness_2y": 7.44,
 "country": "GB",
 "diamond": false,
 "h_index": 84,
@@ -5258,7 +5294,7 @@
 }
 ],
 "apc_source": "doaj",
-"citedness_2y": 5.46,
+"citedness_2y": 5.5,
 "country": "EG",
 "diamond": false,
 "h_index": 51,
@@ -5289,10 +5325,10 @@
 }
 ],
 "apc_source": "doaj",
-"citedness_2y": 3.76,
+"citedness_2y": 3.77,
 "country": "EG",
 "diamond": false,
-"h_index": 124,
+"h_index": 125,
 "hybrid_year": 0,
 "in_doaj": true,
 "issn": [
@@ -5379,7 +5415,7 @@
 }
 ],
 "apc_source": "doaj",
-"citedness_2y": 1.02,
+"citedness_2y": 1.03,
 "country": "ID",
 "diamond": false,
 "h_index": 21,
@@ -5395,7 +5431,7 @@
 "access": "hybrid",
 "apc": [],
 "apc_source": null,
-"citedness_2y": 14.32,
+"citedness_2y": 14.21,
 "country": "GB",
 "diamond": false,
 "h_index": 192,
@@ -5417,17 +5453,17 @@
 }
 ],
 "apc_source": "openalex",
-"citedness_2y": 3.25,
+"citedness_2y": 3.67,
 "country": "HK",
 "diamond": false,
-"h_index": 86,
+"h_index": 87,
 "hybrid_year": 9,
 "in_doaj": false,
 "issn": [
 "1681-4835"
 ],
 "openalex": "S2764662733",
-"works_year": 59
+"works_year": 54
 },
 "ejisec": {
 "access": "open",
@@ -5477,10 +5513,10 @@
 }
 ],
 "apc_source": "doaj",
-"citedness_2y": 4.55,
+"citedness_2y": 4.6,
 "country": "DE",
 "diamond": false,
-"h_index": 72,
+"h_index": 73,
 "hybrid_year": 0,
 "in_doaj": true,
 "issn": [
@@ -5513,7 +5549,7 @@
 }
 ],
 "apc_source": "openalex",
-"citedness_2y": 4.38,
+"citedness_2y": 4.43,
 "country": "DE",
 "diamond": false,
 "h_index": 50,
@@ -5543,7 +5579,7 @@
 }
 ],
 "apc_source": "doaj",
-"citedness_2y": 3.9,
+"citedness_2y": 3.92,
 "country": "EG",
 "diamond": false,
 "h_index": 100,
@@ -5560,10 +5596,10 @@
 "access": "subscription",
 "apc": [],
 "apc_source": null,
-"citedness_2y": 5.25,
+"citedness_2y": 5.31,
 "country": "GB",
 "diamond": false,
-"h_index": 84,
+"h_index": 85,
 "hybrid_year": 1,
 "in_doaj": false,
 "issn": [
@@ -5582,10 +5618,10 @@
 }
 ],
 "apc_source": "openalex",
-"citedness_2y": 18.06,
+"citedness_2y": 18.27,
 "country": "GB",
 "diamond": false,
-"h_index": 124,
+"h_index": 125,
 "hybrid_year": 68,
 "in_doaj": false,
 "issn": [
@@ -5599,7 +5635,7 @@
 "access": "open",
 "apc": [],
 "apc_source": "doaj",
-"citedness_2y": 3.45,
+"citedness_2y": 3.48,
 "country": "TR",
 "diamond": true,
 "h_index": 54,
@@ -5616,7 +5652,7 @@
 "access": "hybrid",
 "apc": [],
 "apc_source": null,
-"citedness_2y": 1.42,
+"citedness_2y": 1.4,
 "country": "US",
 "diamond": false,
 "h_index": 68,
@@ -5646,10 +5682,10 @@
 }
 ],
 "apc_source": "doaj",
-"citedness_2y": 8.33,
+"citedness_2y": 8.36,
 "country": "CH",
 "diamond": false,
-"h_index": 50,
+"h_index": 51,
 "hybrid_year": 0,
 "in_doaj": true,
 "issn": [
@@ -5667,7 +5703,7 @@
 }
 ],
 "apc_source": "openalex",
-"citedness_2y": 5.78,
+"citedness_2y": 5.81,
 "country": "NL",
 "diamond": false,
 "h_index": 66,
@@ -5678,7 +5714,7 @@
 "1875-953X"
 ],
 "openalex": "S185496201",
-"works_year": 145
+"works_year": 146
 },
 "entropy": {
 "access": "open",
@@ -5689,10 +5725,10 @@
 }
 ],
 "apc_source": "doaj",
-"citedness_2y": 3.62,
+"citedness_2y": 3.63,
 "country": "CH",
 "diamond": false,
-"h_index": 160,
+"h_index": 161,
 "hybrid_year": 0,
 "in_doaj": true,
 "issn": [
@@ -5710,10 +5746,10 @@
 }
 ],
 "apc_source": "openalex",
-"citedness_2y": 6.56,
+"citedness_2y": 6.62,
 "country": "GB",
 "diamond": false,
-"h_index": 233,
+"h_index": 235,
 "hybrid_year": 177,
 "in_doaj": false,
 "issn": [
@@ -5732,18 +5768,18 @@
 }
 ],
 "apc_source": "openalex",
-"citedness_2y": 8.78,
+"citedness_2y": 8.79,
 "country": "NL",
 "diamond": false,
-"h_index": 440,
-"hybrid_year": 247,
+"h_index": 443,
+"hybrid_year": 249,
 "in_doaj": false,
 "issn": [
 "0377-2217",
 "1872-6860"
 ],
 "openalex": "S103321696",
-"works_year": 578
+"works_year": 580
 },
 "ep": {
 "access": "open",
@@ -5752,7 +5788,7 @@
 "citedness_2y": 1.17,
 "country": "US",
 "diamond": true,
-"h_index": 37,
+"h_index": 36,
 "hybrid_year": 0,
 "in_doaj": true,
 "issn": [
@@ -5778,7 +5814,7 @@
 }
 ],
 "apc_source": "doaj",
-"citedness_2y": 6.54,
+"citedness_2y": 6.59,
 "country": "DE",
 "diamond": false,
 "h_index": 79,
@@ -5799,10 +5835,10 @@
 }
 ],
 "apc_source": "openalex",
-"citedness_2y": 5.77,
+"citedness_2y": 5.99,
 "country": "GB",
 "diamond": false,
-"h_index": 90,
+"h_index": 91,
 "hybrid_year": 62,
 "in_doaj": false,
 "issn": [
@@ -5810,7 +5846,7 @@
 "1468-0394"
 ],
 "openalex": "S72232612",
-"works_year": 223
+"works_year": 213
 },
 "ese": {
 "access": "hybrid",
@@ -5821,7 +5857,7 @@
 }
 ],
 "apc_source": "openalex",
-"citedness_2y": 7.57,
+"citedness_2y": 7.58,
 "country": "NL",
 "diamond": false,
 "h_index": 147,
@@ -5843,10 +5879,10 @@
 }
 ],
 "apc_source": "openalex",
-"citedness_2y": 5.51,
+"citedness_2y": 5.54,
 "country": "DE",
 "diamond": false,
-"h_index": 66,
+"h_index": 67,
 "hybrid_year": 65,
 "in_doaj": false,
 "issn": [
@@ -5865,10 +5901,10 @@
 }
 ],
 "apc_source": "openalex",
-"citedness_2y": 2.62,
+"citedness_2y": 2.64,
 "country": "US",
 "diamond": false,
-"h_index": 46,
+"h_index": 47,
 "hybrid_year": 8,
 "in_doaj": false,
 "issn": [
@@ -5887,7 +5923,7 @@
 }
 ],
 "apc_source": "openalex",
-"citedness_2y": 4.32,
+"citedness_2y": 4.33,
 "country": "US",
 "diamond": false,
 "h_index": 88,
@@ -5909,10 +5945,10 @@
 }
 ],
 "apc_source": "openalex",
-"citedness_2y": 13.26,
+"citedness_2y": 13.27,
 "country": "GB",
 "diamond": false,
-"h_index": 391,
+"h_index": 393,
 "hybrid_year": 422,
 "in_doaj": false,
 "issn": [
@@ -5920,7 +5956,7 @@
 "1873-6793"
 ],
 "openalex": "S13144211",
-"works_year": 4166
+"works_year": 4170
 },
 "et": {
 "access": "hybrid",
@@ -5953,7 +5989,7 @@
 }
 ],
 "apc_source": "openalex",
-"citedness_2y": 12.36,
+"citedness_2y": 12.39,
 "country": "NL",
 "diamond": false,
 "h_index": 124,
@@ -5975,7 +6011,7 @@
 }
 ],
 "apc_source": "openalex",
-"citedness_2y": 3.8,
+"citedness_2y": 4.05,
 "country": null,
 "diamond": false,
 "h_index": 87,
@@ -5986,7 +6022,7 @@
 "2161-5748"
 ],
 "openalex": "S4306425600",
-"works_year": 294
+"works_year": 284
 },
 "evi": {
 "access": "hybrid",
@@ -5997,10 +6033,10 @@
 }
 ],
 "apc_source": "openalex",
-"citedness_2y": 7.43,
+"citedness_2y": 7.46,
 "country": "DE",
 "diamond": false,
-"h_index": 66,
+"h_index": 67,
 "hybrid_year": 13,
 "in_doaj": false,
 "issn": [
@@ -6041,7 +6077,7 @@
 }
 ],
 "apc_source": "doaj",
-"citedness_2y": 2.18,
+"citedness_2y": 2.19,
 "country": "BE",
 "diamond": false,
 "h_index": 25,
@@ -6062,10 +6098,10 @@
 }
 ],
 "apc_source": "openalex",
-"citedness_2y": 4.97,
+"citedness_2y": 4.96,
 "country": "GB",
 "diamond": false,
-"h_index": 113,
+"h_index": 114,
 "hybrid_year": 52,
 "in_doaj": false,
 "issn": [
@@ -6084,10 +6120,10 @@
 }
 ],
 "apc_source": "openalex",
-"citedness_2y": 3.04,
+"citedness_2y": 3.07,
 "country": "US",
 "diamond": false,
-"h_index": 162,
+"h_index": 163,
 "hybrid_year": 3,
 "in_doaj": false,
 "issn": [
@@ -6106,7 +6142,7 @@
 }
 ],
 "apc_source": "doaj",
-"citedness_2y": 3.2,
+"citedness_2y": 3.19,
 "country": "CH",
 "diamond": false,
 "h_index": 44,
@@ -6127,7 +6163,7 @@
 }
 ],
 "apc_source": "doaj",
-"citedness_2y": 5.1,
+"citedness_2y": 5.13,
 "country": "CH",
 "diamond": false,
 "h_index": 37,
@@ -6148,7 +6184,7 @@
 }
 ],
 "apc_source": "doaj",
-"citedness_2y": 8.01,
+"citedness_2y": 8.67,
 "country": "CH",
 "diamond": false,
 "h_index": 47,
@@ -6169,10 +6205,10 @@
 }
 ],
 "apc_source": "doaj",
-"citedness_2y": 6.82,
+"citedness_2y": 6.86,
 "country": "CH",
 "diamond": false,
-"h_index": 67,
+"h_index": 68,
 "hybrid_year": 0,
 "in_doaj": true,
 "issn": [
@@ -6190,10 +6226,10 @@
 }
 ],
 "apc_source": "openalex",
-"citedness_2y": 12.72,
+"citedness_2y": 12.79,
 "country": "CN",
 "diamond": false,
-"h_index": 70,
+"h_index": 71,
 "hybrid_year": 26,
 "in_doaj": false,
 "issn": [
@@ -6212,7 +6248,7 @@
 }
 ],
 "apc_source": "doaj",
-"citedness_2y": 9.36,
+"citedness_2y": 9.44,
 "country": "CH",
 "diamond": false,
 "h_index": 68,
@@ -6233,7 +6269,7 @@
 }
 ],
 "apc_source": "doaj",
-"citedness_2y": 8.86,
+"citedness_2y": 8.9,
 "country": "CH",
 "diamond": false,
 "h_index": 81,
@@ -6254,7 +6290,7 @@
 }
 ],
 "apc_source": "openalex",
-"citedness_2y": 1.77,
+"citedness_2y": 1.76,
 "country": "US",
 "diamond": false,
 "h_index": 73,
@@ -6276,10 +6312,10 @@
 }
 ],
 "apc_source": "openalex",
-"citedness_2y": 9.52,
+"citedness_2y": 9.57,
 "country": "NL",
 "diamond": false,
-"h_index": 237,
+"h_index": 238,
 "hybrid_year": 155,
 "in_doaj": false,
 "issn": [
@@ -6298,7 +6334,7 @@
 }
 ],
 "apc_source": "doaj",
-"citedness_2y": 11.26,
+"citedness_2y": 11.33,
 "country": "CH",
 "diamond": false,
 "h_index": 130,
@@ -6319,7 +6355,7 @@
 }
 ],
 "apc_source": "doaj",
-"citedness_2y": 4.98,
+"citedness_2y": 4.99,
 "country": "CH",
 "diamond": false,
 "h_index": 114,
@@ -6340,7 +6376,7 @@
 }
 ],
 "apc_source": "doaj",
-"citedness_2y": 4.27,
+"citedness_2y": 4.32,
 "country": "CH",
 "diamond": false,
 "h_index": 117,
@@ -6361,7 +6397,7 @@
 }
 ],
 "apc_source": "doaj",
-"citedness_2y": 5.06,
+"citedness_2y": 5.09,
 "country": "CH",
 "diamond": false,
 "h_index": 84,
@@ -6382,10 +6418,10 @@
 }
 ],
 "apc_source": "doaj",
-"citedness_2y": 5.62,
+"citedness_2y": 5.65,
 "country": "CH",
 "diamond": false,
-"h_index": 113,
+"h_index": 114,
 "hybrid_year": 0,
 "in_doaj": true,
 "issn": [
@@ -6398,10 +6434,10 @@
 "access": "open",
 "apc": [],
 "apc_source": null,
-"citedness_2y": 7.12,
+"citedness_2y": 7.25,
 "country": "DK",
 "diamond": false,
-"h_index": 139,
+"h_index": 140,
 "hybrid_year": 0,
 "in_doaj": false,
 "issn": [
@@ -6434,10 +6470,10 @@
 }
 ],
 "apc_source": "openalex",
-"citedness_2y": 6.21,
+"citedness_2y": 6.19,
 "country": "US",
 "diamond": false,
-"h_index": 103,
+"h_index": 105,
 "hybrid_year": 21,
 "in_doaj": false,
 "issn": [
@@ -6456,10 +6492,10 @@
 }
 ],
 "apc_source": "doaj",
-"citedness_2y": 13.74,
+"citedness_2y": 13.8,
 "country": "CH",
 "diamond": false,
-"h_index": 113,
+"h_index": 114,
 "hybrid_year": 0,
 "in_doaj": true,
 "issn": [
@@ -6477,10 +6513,10 @@
 }
 ],
 "apc_source": "doaj",
-"citedness_2y": 5.15,
+"citedness_2y": 5.17,
 "country": "CH",
 "diamond": false,
-"h_index": 30,
+"h_index": 31,
 "hybrid_year": 0,
 "in_doaj": true,
 "issn": [
@@ -6498,7 +6534,7 @@
 }
 ],
 "apc_source": "doaj",
-"citedness_2y": 6.85,
+"citedness_2y": 6.83,
 "country": "CH",
 "diamond": false,
 "h_index": 48,
@@ -6519,7 +6555,7 @@
 }
 ],
 "apc_source": "doaj",
-"citedness_2y": 6.7,
+"citedness_2y": 6.77,
 "country": "CH",
 "diamond": false,
 "h_index": 70,
@@ -6540,10 +6576,10 @@
 }
 ],
 "apc_source": "openalex",
-"citedness_2y": 3.45,
+"citedness_2y": 3.46,
 "country": "NL",
 "diamond": false,
-"h_index": 272,
+"h_index": 274,
 "hybrid_year": 37,
 "in_doaj": false,
 "issn": [
@@ -6562,10 +6598,10 @@
 }
 ],
 "apc_source": "openalex",
-"citedness_2y": 1.0,
+"citedness_2y": 0.99,
 "country": "NL",
 "diamond": false,
-"h_index": 88,
+"h_index": 89,
 "hybrid_year": 0,
 "in_doaj": false,
 "issn": [
@@ -6573,7 +6609,7 @@
 "1875-8681"
 ],
 "openalex": "S39012697",
-"works_year": 23
+"works_year": 22
 },
 "gac": {
 "access": "hybrid",
@@ -6584,10 +6620,10 @@
 }
 ],
 "apc_source": "openalex",
-"citedness_2y": 5.05,
+"citedness_2y": 5.08,
 "country": "US",
 "diamond": false,
-"h_index": 103,
+"h_index": 104,
 "hybrid_year": 24,
 "in_doaj": false,
 "issn": [
@@ -6606,10 +6642,10 @@
 }
 ],
 "apc_source": "doaj",
-"citedness_2y": 1.46,
+"citedness_2y": 1.49,
 "country": "CH",
 "diamond": false,
-"h_index": 38,
+"h_index": 39,
 "hybrid_year": 0,
 "in_doaj": true,
 "issn": [
@@ -6622,7 +6658,7 @@
 "access": "hybrid",
 "apc": [],
 "apc_source": null,
-"citedness_2y": 2.84,
+"citedness_2y": 2.82,
 "country": "US",
 "diamond": false,
 "h_index": 14,
@@ -6643,7 +6679,7 @@
 }
 ],
 "apc_source": "openalex",
-"citedness_2y": 5.03,
+"citedness_2y": 5.06,
 "country": "GB",
 "diamond": false,
 "h_index": 213,
@@ -6665,10 +6701,10 @@
 }
 ],
 "apc_source": "openalex",
-"citedness_2y": 1.01,
+"citedness_2y": 1.02,
 "country": "JP",
 "diamond": false,
-"h_index": 67,
+"h_index": 68,
 "hybrid_year": 30,
 "in_doaj": false,
 "issn": [
@@ -6690,15 +6726,15 @@
 "citedness_2y": 2.08,
 "country": "US",
 "diamond": false,
-"h_index": 183,
-"hybrid_year": 67,
+"h_index": 185,
+"hybrid_year": 73,
 "in_doaj": false,
 "issn": [
 "0899-8256",
 "1090-2473"
 ],
 "openalex": "S94044085",
-"works_year": 143
+"works_year": 151
 },
 "geoinformatica": {
 "access": "hybrid",
@@ -6709,7 +6745,7 @@
 }
 ],
 "apc_source": "openalex",
-"citedness_2y": 3.67,
+"citedness_2y": 3.69,
 "country": "NL",
 "diamond": false,
 "h_index": 78,
@@ -6731,7 +6767,7 @@
 }
 ],
 "apc_source": "openalex",
-"citedness_2y": 20.99,
+"citedness_2y": 21.05,
 "country": "US",
 "diamond": false,
 "h_index": 221,
@@ -6748,10 +6784,10 @@
 "access": "hybrid",
 "apc": [],
 "apc_source": null,
-"citedness_2y": 7.43,
+"citedness_2y": 7.47,
 "country": "GB",
 "diamond": false,
-"h_index": 194,
+"h_index": 195,
 "hybrid_year": 30,
 "in_doaj": false,
 "issn": [
@@ -6772,7 +6808,7 @@
 }
 ],
 "apc_source": "doaj",
-"citedness_2y": 6.38,
+"citedness_2y": 6.36,
 "country": "CN",
 "diamond": false,
 "h_index": 109,
@@ -6828,7 +6864,7 @@
 }
 ],
 "apc_source": "doaj",
-"citedness_2y": 6.94,
+"citedness_2y": 6.95,
 "country": "GB",
 "diamond": false,
 "h_index": 67,
@@ -6845,7 +6881,7 @@
 "access": "subscription",
 "apc": [],
 "apc_source": null,
-"citedness_2y": 4.28,
+"citedness_2y": 4.26,
 "country": "GB",
 "diamond": false,
 "h_index": 42,
@@ -6862,7 +6898,7 @@
 "access": "open",
 "apc": [],
 "apc_source": "doaj",
-"citedness_2y": 15.47,
+"citedness_2y": 15.59,
 "country": "CN",
 "diamond": true,
 "h_index": 34,
@@ -6878,7 +6914,7 @@
 "access": "open",
 "apc": [],
 "apc_source": "doaj",
-"citedness_2y": 11.68,
+"citedness_2y": 11.79,
 "country": "NL",
 "diamond": true,
 "h_index": 29,
@@ -6894,7 +6930,7 @@
 "access": "hybrid",
 "apc": [],
 "apc_source": null,
-"citedness_2y": 7.08,
+"citedness_2y": 7.12,
 "country": "US",
 "diamond": false,
 "h_index": 39,
@@ -6916,10 +6952,10 @@
 }
 ],
 "apc_source": "openalex",
-"citedness_2y": 5.31,
+"citedness_2y": 5.32,
 "country": "US",
 "diamond": false,
-"h_index": 231,
+"h_index": 232,
 "hybrid_year": 18,
 "in_doaj": false,
 "issn": [
@@ -6938,7 +6974,7 @@
 }
 ],
 "apc_source": "doaj",
-"citedness_2y": 3.84,
+"citedness_2y": 3.87,
 "country": "GB",
 "diamond": false,
 "h_index": 89,
@@ -6961,7 +6997,7 @@
 }
 ],
 "apc_source": "openalex",
-"citedness_2y": 7.44,
+"citedness_2y": 7.5,
 "country": "GB",
 "diamond": false,
 "h_index": 56,
@@ -6982,7 +7018,7 @@
 }
 ],
 "apc_source": "openalex",
-"citedness_2y": 1.28,
+"citedness_2y": 1.3,
 "country": "DE",
 "diamond": false,
 "h_index": 34,
@@ -7004,7 +7040,7 @@
 }
 ],
 "apc_source": "openalex",
-"citedness_2y": 6.42,
+"citedness_2y": 6.44,
 "country": "DE",
 "diamond": false,
 "h_index": 49,
@@ -7039,10 +7075,10 @@
 }
 ],
 "apc_source": "openalex",
-"citedness_2y": 15.49,
+"citedness_2y": 15.56,
 "country": "US",
 "diamond": false,
-"h_index": 183,
+"h_index": 184,
 "hybrid_year": 18,
 "in_doaj": false,
 "issn": [
@@ -7056,10 +7092,10 @@
 "access": "open",
 "apc": [],
 "apc_source": null,
-"citedness_2y": 2.79,
+"citedness_2y": 2.98,
 "country": "JO",
 "diamond": false,
-"h_index": 50,
+"h_index": 51,
 "hybrid_year": 0,
 "in_doaj": false,
 "issn": [
@@ -7067,7 +7103,7 @@
 "2309-4524"
 ],
 "openalex": "S100666833",
-"works_year": 96
+"works_year": 90
 },
 "iam": {
 "access": "hybrid",
@@ -7078,18 +7114,18 @@
 }
 ],
 "apc_source": "openalex",
-"citedness_2y": 11.12,
+"citedness_2y": 11.13,
 "country": "NL",
 "diamond": false,
-"h_index": 289,
-"hybrid_year": 33,
+"h_index": 290,
+"hybrid_year": 34,
 "in_doaj": false,
 "issn": [
 "0378-7206",
 "1872-7530"
 ],
 "openalex": "S38883057",
-"works_year": 146
+"works_year": 147
 },
 "iandc": {
 "access": "hybrid",
@@ -7117,7 +7153,7 @@
 "access": "unknown",
 "apc": [],
 "apc_source": null,
-"citedness_2y": 2.53,
+"citedness_2y": 2.54,
 "country": "US",
 "diamond": false,
 "h_index": 59,
@@ -7142,7 +7178,7 @@
 "citedness_2y": 6.62,
 "country": "NL",
 "diamond": false,
-"h_index": 56,
+"h_index": 57,
 "hybrid_year": 7,
 "in_doaj": false,
 "issn": [
@@ -7184,10 +7220,10 @@
 }
 ],
 "apc_source": "openalex",
-"citedness_2y": 6.09,
+"citedness_2y": 6.11,
 "country": "US",
 "diamond": false,
-"h_index": 204,
+"h_index": 205,
 "hybrid_year": 16,
 "in_doaj": false,
 "issn": [
@@ -7218,7 +7254,7 @@
 "access": "open",
 "apc": [],
 "apc_source": "doaj",
-"citedness_2y": 11.83,
+"citedness_2y": 11.89,
 "country": "US",
 "diamond": true,
 "h_index": 27,
@@ -7239,7 +7275,7 @@
 }
 ],
 "apc_source": "doaj",
-"citedness_2y": 8.2,
+"citedness_2y": 8.21,
 "country": "CN",
 "diamond": false,
 "h_index": 84,
@@ -7260,7 +7296,7 @@
 }
 ],
 "apc_source": "openalex",
-"citedness_2y": 1.68,
+"citedness_2y": 1.7,
 "country": "US",
 "diamond": false,
 "h_index": 68,
@@ -7282,7 +7318,7 @@
 }
 ],
 "apc_source": "openalex",
-"citedness_2y": 2.53,
+"citedness_2y": 2.55,
 "country": "NL",
 "diamond": false,
 "h_index": 33,
@@ -7304,7 +7340,7 @@
 }
 ],
 "apc_source": "openalex",
-"citedness_2y": 1.96,
+"citedness_2y": 1.97,
 "country": "US",
 "diamond": false,
 "h_index": 41,
@@ -7321,7 +7357,7 @@
 "access": "subscription",
 "apc": [],
 "apc_source": null,
-"citedness_2y": 12.49,
+"citedness_2y": 12.52,
 "country": "US",
 "diamond": false,
 "h_index": 136,
@@ -7343,7 +7379,7 @@
 }
 ],
 "apc_source": "openalex",
-"citedness_2y": 1.97,
+"citedness_2y": 1.96,
 "country": "US",
 "diamond": false,
 "h_index": 100,
@@ -7365,7 +7401,7 @@
 }
 ],
 "apc_source": "openalex",
-"citedness_2y": 3.51,
+"citedness_2y": 3.53,
 "country": "US",
 "diamond": false,
 "h_index": 35,
@@ -7386,10 +7422,10 @@
 }
 ],
 "apc_source": "openalex",
-"citedness_2y": 2.22,
+"citedness_2y": 2.24,
 "country": "US",
 "diamond": false,
-"h_index": 123,
+"h_index": 124,
 "hybrid_year": 8,
 "in_doaj": false,
 "issn": [
@@ -7403,7 +7439,7 @@
 "access": "open",
 "apc": [],
 "apc_source": null,
-"citedness_2y": 1.13,
+"citedness_2y": 1.14,
 "country": "JP",
 "diamond": false,
 "h_index": 45,
@@ -7420,7 +7456,7 @@
 "access": "subscription",
 "apc": [],
 "apc_source": null,
-"citedness_2y": 0.92,
+"citedness_2y": 0.93,
 "country": "GB",
 "diamond": false,
 "h_index": 65,
@@ -7437,7 +7473,7 @@
 "access": "subscription",
 "apc": [],
 "apc_source": null,
-"citedness_2y": 1.36,
+"citedness_2y": 1.43,
 "country": "JP",
 "diamond": false,
 "h_index": 68,
@@ -7501,7 +7537,7 @@
 }
 ],
 "apc_source": "doaj",
-"citedness_2y": 6.28,
+"citedness_2y": 7.1,
 "country": "GB",
 "diamond": false,
 "h_index": 22,
@@ -7511,7 +7547,7 @@
 "2634-1573"
 ],
 "openalex": "S4210204386",
-"works_year": 32
+"works_year": 31
 },
 "iet-bmt": {
 "access": "open",
@@ -7530,7 +7566,7 @@
 }
 ],
 "apc_source": "doaj",
-"citedness_2y": 2.48,
+"citedness_2y": 2.78,
 "country": "GB",
 "diamond": false,
 "h_index": 55,
@@ -7560,7 +7596,7 @@
 }
 ],
 "apc_source": "doaj",
-"citedness_2y": 2.21,
+"citedness_2y": 2.45,
 "country": "GB",
 "diamond": false,
 "h_index": 50,
@@ -7590,10 +7626,10 @@
 }
 ],
 "apc_source": "doaj",
-"citedness_2y": 2.33,
+"citedness_2y": 2.65,
 "country": "GB",
 "diamond": false,
-"h_index": 74,
+"h_index": 75,
 "hybrid_year": 0,
 "in_doaj": true,
 "issn": [
@@ -7601,7 +7637,7 @@
 "1751-8636"
 ],
 "openalex": "S85427048",
-"works_year": 135
+"works_year": 133
 },
 "iet-cps": {
 "access": "open",
@@ -7620,7 +7656,7 @@
 }
 ],
 "apc_source": "doaj",
-"citedness_2y": 3.44,
+"citedness_2y": 3.89,
 "country": "GB",
 "diamond": false,
 "h_index": 37,
@@ -7630,7 +7666,7 @@
 "2398-3396"
 ],
 "openalex": "S4210178773",
-"works_year": 34
+"works_year": 33
 },
 "iet-cvi": {
 "access": "open",
@@ -7649,7 +7685,7 @@
 }
 ],
 "apc_source": "doaj",
-"citedness_2y": 1.92,
+"citedness_2y": 2.1,
 "country": "GB",
 "diamond": false,
 "h_index": 58,
@@ -7660,7 +7696,7 @@
 "1751-9640"
 ],
 "openalex": "S166929102",
-"works_year": 60
+"works_year": 58
 },
 "iet-ifs": {
 "access": "open",
@@ -7679,7 +7715,7 @@
 }
 ],
 "apc_source": "doaj",
-"citedness_2y": 3.52,
+"citedness_2y": 3.67,
 "country": "GB",
 "diamond": false,
 "h_index": 55,
@@ -7709,7 +7745,7 @@
 }
 ],
 "apc_source": "doaj",
-"citedness_2y": 3.56,
+"citedness_2y": 3.71,
 "country": "GB",
 "diamond": false,
 "h_index": 83,
@@ -7720,7 +7756,7 @@
 "1751-9667"
 ],
 "openalex": "S83215360",
-"works_year": 268
+"works_year": 267
 },
 "iet-net": {
 "access": "open",
@@ -7739,7 +7775,7 @@
 }
 ],
 "apc_source": "doaj",
-"citedness_2y": 3.14,
+"citedness_2y": 3.75,
 "country": null,
 "diamond": false,
 "h_index": 41,
@@ -7750,7 +7786,7 @@
 "2047-4962"
 ],
 "openalex": "S4306418855",
-"works_year": 25
+"works_year": 24
 },
 "iet-qtc": {
 "access": "open",
@@ -7769,7 +7805,7 @@
 }
 ],
 "apc_source": "doaj",
-"citedness_2y": 7.01,
+"citedness_2y": 7.81,
 "country": "GB",
 "diamond": false,
 "h_index": 25,
@@ -7779,7 +7815,7 @@
 "2632-8925"
 ],
 "openalex": "S4210192602",
-"works_year": 30
+"works_year": 29
 },
 "iet-sen": {
 "access": "open",
@@ -7798,7 +7834,7 @@
 }
 ],
 "apc_source": "doaj",
-"citedness_2y": 2.73,
+"citedness_2y": 2.88,
 "country": "GB",
 "diamond": false,
 "h_index": 54,
@@ -7828,7 +7864,7 @@
 }
 ],
 "apc_source": "doaj",
-"citedness_2y": 2.04,
+"citedness_2y": 2.15,
 "country": "GB",
 "diamond": false,
 "h_index": 57,
@@ -7858,7 +7894,7 @@
 }
 ],
 "apc_source": "doaj",
-"citedness_2y": 4.29,
+"citedness_2y": 5.15,
 "country": null,
 "diamond": false,
 "h_index": 47,
@@ -7869,7 +7905,7 @@
 "2043-6394"
 ],
 "openalex": "S4306422893",
-"works_year": 20
+"works_year": 19
 },
 "ifacjsc": {
 "access": "hybrid",
@@ -7880,7 +7916,7 @@
 }
 ],
 "apc_source": "openalex",
-"citedness_2y": 2.71,
+"citedness_2y": 2.75,
 "country": "NL",
 "diamond": false,
 "h_index": 24,
@@ -7901,7 +7937,7 @@
 }
 ],
 "apc_source": "openalex",
-"citedness_2y": 1.3,
+"citedness_2y": 1.32,
 "country": "GB",
 "diamond": false,
 "h_index": 57,
@@ -7918,10 +7954,10 @@
 "access": "hybrid",
 "apc": [],
 "apc_source": null,
-"citedness_2y": 3.98,
+"citedness_2y": 3.97,
 "country": "US",
 "diamond": false,
-"h_index": 57,
+"h_index": 58,
 "hybrid_year": 10,
 "in_doaj": false,
 "issn": [
@@ -7929,13 +7965,13 @@
 "2472-5862"
 ],
 "openalex": "S4210225672",
-"works_year": 77
+"works_year": 78
 },
 "ijaac": {
 "access": "subscription",
 "apc": [],
 "apc_source": null,
-"citedness_2y": 0.84,
+"citedness_2y": 0.83,
 "country": "GB",
 "diamond": false,
 "h_index": 26,
@@ -7952,7 +7988,7 @@
 "access": "unknown",
 "apc": [],
 "apc_source": null,
-"citedness_2y": 0.61,
+"citedness_2y": 0.6,
 "country": "GB",
 "diamond": false,
 "h_index": 18,
@@ -7974,7 +8010,7 @@
 }
 ],
 "apc_source": "openalex",
-"citedness_2y": 2.53,
+"citedness_2y": 2.78,
 "country": "US",
 "diamond": false,
 "h_index": 31,
@@ -7985,13 +8021,13 @@
 "1947-9646"
 ],
 "openalex": "S164447516",
-"works_year": 27
+"works_year": 25
 },
 "ijac": {
 "access": "subscription",
 "apc": [],
 "apc_source": null,
-"citedness_2y": 0.97,
+"citedness_2y": 0.98,
 "country": "SG",
 "diamond": false,
 "h_index": 55,
@@ -8008,7 +8044,7 @@
 "access": "subscription",
 "apc": [],
 "apc_source": null,
-"citedness_2y": 0.69,
+"citedness_2y": 0.71,
 "country": "GB",
 "diamond": false,
 "h_index": 26,
@@ -8064,10 +8100,10 @@
 }
 ],
 "apc_source": "openalex",
-"citedness_2y": 17.86,
+"citedness_2y": 17.98,
 "country": "US",
 "diamond": false,
-"h_index": 116,
+"h_index": 117,
 "hybrid_year": 14,
 "in_doaj": false,
 "issn": [
@@ -8081,7 +8117,7 @@
 "access": "subscription",
 "apc": [],
 "apc_source": null,
-"citedness_2y": 2.15,
+"citedness_2y": 2.17,
 "country": "SG",
 "diamond": false,
 "h_index": 60,
@@ -8103,10 +8139,10 @@
 }
 ],
 "apc_source": "openalex",
-"citedness_2y": 3.43,
+"citedness_2y": 3.45,
 "country": "NL",
 "diamond": false,
-"h_index": 147,
+"h_index": 148,
 "hybrid_year": 62,
 "in_doaj": false,
 "issn": [
@@ -8125,7 +8161,7 @@
 }
 ],
 "apc_source": "openalex",
-"citedness_2y": 16.4,
+"citedness_2y": 16.5,
 "country": "GB",
 "diamond": false,
 "h_index": 80,
@@ -8229,7 +8265,7 @@
 "access": "unknown",
 "apc": [],
 "apc_source": null,
-"citedness_2y": 1.13,
+"citedness_2y": 1.14,
 "country": "GB",
 "diamond": false,
 "h_index": 27,
@@ -8302,7 +8338,7 @@
 }
 ],
 "apc_source": "doaj",
-"citedness_2y": 3.27,
+"citedness_2y": 3.58,
 "country": "RO",
 "diamond": false,
 "h_index": 55,
@@ -8313,7 +8349,7 @@
 "1841-9844"
 ],
 "openalex": "S147751515",
-"works_year": 65
+"works_year": 59
 },
 "ijcci": {
 "access": "hybrid",
@@ -8324,7 +8360,7 @@
 }
 ],
 "apc_source": "openalex",
-"citedness_2y": 6.83,
+"citedness_2y": 7.0,
 "country": "NL",
 "diamond": false,
 "h_index": 72,
@@ -8341,7 +8377,7 @@
 "access": "subscription",
 "apc": [],
 "apc_source": null,
-"citedness_2y": 2.74,
+"citedness_2y": 2.73,
 "country": "GB",
 "diamond": false,
 "h_index": 38,
@@ -8358,7 +8394,7 @@
 "access": "hybrid",
 "apc": [],
 "apc_source": null,
-"citedness_2y": 5.69,
+"citedness_2y": 5.75,
 "country": "GB",
 "diamond": false,
 "h_index": 101,
@@ -8369,7 +8405,7 @@
 "1362-3052"
 ],
 "openalex": "S57062392",
-"works_year": 104
+"works_year": 105
 },
 "ijcini": {
 "access": "open",
@@ -8380,7 +8416,7 @@
 }
 ],
 "apc_source": "openalex",
-"citedness_2y": 1.39,
+"citedness_2y": 1.58,
 "country": "US",
 "diamond": false,
 "h_index": 34,
@@ -8391,7 +8427,7 @@
 "1557-3966"
 ],
 "openalex": "S157664362",
-"works_year": 49
+"works_year": 47
 },
 "ijcip": {
 "access": "hybrid",
@@ -8402,10 +8438,10 @@
 }
 ],
 "apc_source": "openalex",
-"citedness_2y": 7.72,
+"citedness_2y": 7.64,
 "country": "NL",
 "diamond": false,
-"h_index": 71,
+"h_index": 72,
 "hybrid_year": 21,
 "in_doaj": false,
 "issn": [
@@ -8449,10 +8485,10 @@
 }
 ],
 "apc_source": "doaj",
-"citedness_2y": 7.33,
+"citedness_2y": 7.37,
 "country": "FR",
 "diamond": false,
-"h_index": 78,
+"h_index": 79,
 "hybrid_year": 0,
 "in_doaj": true,
 "issn": [
@@ -8518,10 +8554,10 @@
 "access": "unknown",
 "apc": [],
 "apc_source": null,
-"citedness_2y": 2.24,
+"citedness_2y": 2.26,
 "country": "PK",
 "diamond": false,
-"h_index": 30,
+"h_index": 31,
 "hybrid_year": 2,
 "in_doaj": false,
 "issn": [
@@ -8535,7 +8571,7 @@
 "access": "open",
 "apc": [],
 "apc_source": null,
-"citedness_2y": 2.31,
+"citedness_2y": 2.3,
 "country": "UA",
 "diamond": false,
 "h_index": 34,
@@ -8557,10 +8593,10 @@
 }
 ],
 "apc_source": "openalex",
-"citedness_2y": 3.09,
+"citedness_2y": 3.27,
 "country": "GB",
 "diamond": false,
-"h_index": 84,
+"h_index": 85,
 "hybrid_year": 6,
 "in_doaj": false,
 "issn": [
@@ -8568,13 +8604,13 @@
 "1099-1131"
 ],
 "openalex": "S175310385",
-"works_year": 428
+"works_year": 410
 },
 "ijcon": {
 "access": "hybrid",
 "apc": [],
 "apc_source": null,
-"citedness_2y": 1.73,
+"citedness_2y": 1.74,
 "country": "GB",
 "diamond": false,
 "h_index": 195,
@@ -8591,7 +8627,7 @@
 "access": "open",
 "apc": [],
 "apc_source": null,
-"citedness_2y": 0.82,
+"citedness_2y": 0.87,
 "country": "MX",
 "diamond": false,
 "h_index": 17,
@@ -8601,7 +8637,7 @@
 "2007-1558"
 ],
 "openalex": "S4404675559",
-"works_year": 119
+"works_year": 118
 },
 "ijcritis": {
 "access": "hybrid",
@@ -8624,7 +8660,7 @@
 "access": "open",
 "apc": [],
 "apc_source": "doaj",
-"citedness_2y": 3.55,
+"citedness_2y": 3.53,
 "country": "GB",
 "diamond": true,
 "h_index": 29,
@@ -8657,7 +8693,7 @@
 "access": "subscription",
 "apc": [],
 "apc_source": null,
-"citedness_2y": 0.69,
+"citedness_2y": 0.68,
 "country": "GB",
 "diamond": false,
 "h_index": 25,
@@ -8679,7 +8715,7 @@
 }
 ],
 "apc_source": "openalex",
-"citedness_2y": 1.83,
+"citedness_2y": 1.88,
 "country": "GB",
 "diamond": false,
 "h_index": 76,
@@ -8690,7 +8726,7 @@
 "1097-007X"
 ],
 "openalex": "S92132303",
-"works_year": 499
+"works_year": 487
 },
 "ijcv": {
 "access": "hybrid",
@@ -8701,10 +8737,10 @@
 }
 ],
 "apc_source": "openalex",
-"citedness_2y": 18.21,
+"citedness_2y": 18.29,
 "country": "NL",
 "diamond": false,
-"h_index": 316,
+"h_index": 317,
 "hybrid_year": 65,
 "in_doaj": false,
 "issn": [
@@ -8740,7 +8776,7 @@
 }
 ],
 "apc_source": "openalex",
-"citedness_2y": 3.88,
+"citedness_2y": 3.86,
 "country": "DE",
 "diamond": false,
 "h_index": 81,
@@ -8757,7 +8793,7 @@
 "access": "unknown",
 "apc": [],
 "apc_source": null,
-"citedness_2y": 1.07,
+"citedness_2y": 1.08,
 "country": "GB",
 "diamond": false,
 "h_index": 23,
@@ -8779,7 +8815,7 @@
 }
 ],
 "apc_source": "openalex",
-"citedness_2y": 5.78,
+"citedness_2y": 5.81,
 "country": "CH",
 "diamond": false,
 "h_index": 65,
@@ -8809,7 +8845,7 @@
 }
 ],
 "apc_source": "doaj",
-"citedness_2y": 4.37,
+"citedness_2y": 4.42,
 "country": "GB",
 "diamond": false,
 "h_index": 91,
@@ -8820,13 +8856,13 @@
 "1550-1477"
 ],
 "openalex": "S64417657",
-"works_year": 31
+"works_year": 30
 },
 "ijdsst": {
 "access": "hybrid",
 "apc": [],
 "apc_source": null,
-"citedness_2y": 1.71,
+"citedness_2y": 1.96,
 "country": "US",
 "diamond": false,
 "h_index": 21,
@@ -8837,13 +8873,13 @@
 "1941-630X"
 ],
 "openalex": "S204805982",
-"works_year": 26
+"works_year": 24
 },
 "ijdst": {
 "access": "unknown",
 "apc": [],
 "apc_source": null,
-"citedness_2y": 1.73,
+"citedness_2y": 2.12,
 "country": "US",
 "diamond": false,
 "h_index": 21,
@@ -8854,13 +8890,13 @@
 "1947-3540"
 ],
 "openalex": "S126154059",
-"works_year": 5
+"works_year": 3
 },
 "ijec": {
 "access": "hybrid",
 "apc": [],
 "apc_source": null,
-"citedness_2y": 2.09,
+"citedness_2y": 2.24,
 "country": "US",
 "diamond": false,
 "h_index": 36,
@@ -8871,16 +8907,16 @@
 "1548-3681"
 ],
 "openalex": "S129960573",
-"works_year": 47
+"works_year": 45
 },
 "ijecommerce": {
 "access": "subscription",
 "apc": [],
 "apc_source": null,
-"citedness_2y": 5.92,
+"citedness_2y": 5.94,
 "country": "US",
 "diamond": false,
-"h_index": 132,
+"h_index": 133,
 "hybrid_year": 1,
 "in_doaj": false,
 "issn": [
@@ -8933,10 +8969,10 @@
 }
 ],
 "apc_source": "openalex",
-"citedness_2y": 5.24,
+"citedness_2y": 5.28,
 "country": "DE",
 "diamond": false,
-"h_index": 116,
+"h_index": 117,
 "hybrid_year": 0,
 "in_doaj": false,
 "issn": [
@@ -8950,7 +8986,7 @@
 "access": "subscription",
 "apc": [],
 "apc_source": null,
-"citedness_2y": 0.61,
+"citedness_2y": 0.6,
 "country": "SG",
 "diamond": false,
 "h_index": 60,
@@ -8967,7 +9003,7 @@
 "access": "open",
 "apc": [],
 "apc_source": null,
-"citedness_2y": 1.49,
+"citedness_2y": 1.48,
 "country": "KR",
 "diamond": false,
 "h_index": 27,
@@ -8992,7 +9028,7 @@
 "citedness_2y": 4.0,
 "country": "DE",
 "diamond": false,
-"h_index": 77,
+"h_index": 78,
 "hybrid_year": 28,
 "in_doaj": false,
 "issn": [
@@ -9006,7 +9042,7 @@
 "access": "unknown",
 "apc": [],
 "apc_source": null,
-"citedness_2y": 1.26,
+"citedness_2y": 1.44,
 "country": "US",
 "diamond": false,
 "h_index": 27,
@@ -9017,7 +9053,7 @@
 "2156-177X"
 ],
 "openalex": "S4210179311",
-"works_year": 15
+"works_year": 13
 },
 "ijgi": {
 "access": "open",
@@ -9028,10 +9064,10 @@
 }
 ],
 "apc_source": "doaj",
-"citedness_2y": 4.89,
+"citedness_2y": 4.9,
 "country": "CH",
 "diamond": false,
-"h_index": 124,
+"h_index": 125,
 "hybrid_year": 0,
 "in_doaj": true,
 "issn": [
@@ -9044,7 +9080,7 @@
 "access": "hybrid",
 "apc": [],
 "apc_source": null,
-"citedness_2y": 3.5,
+"citedness_2y": 3.52,
 "country": "CH",
 "diamond": false,
 "h_index": 86,
@@ -9067,24 +9103,24 @@
 }
 ],
 "apc_source": "openalex",
-"citedness_2y": 1.16,
+"citedness_2y": 1.17,
 "country": "DE",
 "diamond": false,
 "h_index": 104,
-"hybrid_year": 24,
+"hybrid_year": 26,
 "in_doaj": false,
 "issn": [
 "0020-7276",
 "1432-1270"
 ],
 "openalex": "S132210109",
-"works_year": 46
+"works_year": 49
 },
 "ijguc": {
 "access": "subscription",
 "apc": [],
 "apc_source": null,
-"citedness_2y": 0.85,
+"citedness_2y": 0.87,
 "country": "GB",
 "diamond": false,
 "h_index": 25,
@@ -9101,7 +9137,7 @@
 "access": "subscription",
 "apc": [],
 "apc_source": null,
-"citedness_2y": 1.32,
+"citedness_2y": 1.27,
 "country": "GB",
 "diamond": false,
 "h_index": 30,
@@ -9118,10 +9154,10 @@
 "access": "hybrid",
 "apc": [],
 "apc_source": null,
-"citedness_2y": 10.18,
+"citedness_2y": 10.26,
 "country": "US",
 "diamond": false,
-"h_index": 162,
+"h_index": 164,
 "hybrid_year": 163,
 "in_doaj": false,
 "issn": [
@@ -9143,7 +9179,7 @@
 "citedness_2y": 3.95,
 "country": "GB",
 "diamond": false,
-"h_index": 89,
+"h_index": 90,
 "hybrid_year": 15,
 "in_doaj": false,
 "issn": [
@@ -9158,10 +9194,10 @@
 "access": "subscription",
 "apc": [],
 "apc_source": null,
-"citedness_2y": 4.42,
+"citedness_2y": 4.43,
 "country": "GB",
 "diamond": false,
-"h_index": 34,
+"h_index": 35,
 "hybrid_year": 1,
 "in_doaj": false,
 "issn": [
@@ -9192,7 +9228,7 @@
 "access": "hybrid",
 "apc": [],
 "apc_source": null,
-"citedness_2y": 1.13,
+"citedness_2y": 1.19,
 "country": "GB",
 "diamond": false,
 "h_index": 18,
@@ -9214,7 +9250,7 @@
 }
 ],
 "apc_source": "openalex",
-"citedness_2y": 4.34,
+"citedness_2y": 4.59,
 "country": "US",
 "diamond": false,
 "h_index": 41,
@@ -9225,7 +9261,7 @@
 "1550-1876"
 ],
 "openalex": "S98745102",
-"works_year": 19
+"works_year": 17
 },
 "ijiei": {
 "access": "subscription",
@@ -9248,7 +9284,7 @@
 "access": "subscription",
 "apc": [],
 "apc_source": null,
-"citedness_2y": 2.27,
+"citedness_2y": 2.25,
 "country": "SG",
 "diamond": false,
 "h_index": 34,
@@ -9270,7 +9306,7 @@
 }
 ],
 "apc_source": "openalex",
-"citedness_2y": 6.19,
+"citedness_2y": 6.26,
 "country": "DE",
 "diamond": false,
 "h_index": 84,
@@ -9286,7 +9322,7 @@
 "access": "open",
 "apc": [],
 "apc_source": "doaj",
-"citedness_2y": 8.35,
+"citedness_2y": 8.39,
 "country": "ES",
 "diamond": true,
 "h_index": 58,
@@ -9307,7 +9343,7 @@
 }
 ],
 "apc_source": "doaj",
-"citedness_2y": 10.54,
+"citedness_2y": 10.53,
 "country": "CN",
 "diamond": false,
 "h_index": 42,
@@ -9328,10 +9364,10 @@
 }
 ],
 "apc_source": "openalex",
-"citedness_2y": 49.46,
+"citedness_2y": 49.6,
 "country": "NL",
 "diamond": false,
-"h_index": 300,
+"h_index": 301,
 "hybrid_year": 33,
 "in_doaj": false,
 "issn": [
@@ -9350,7 +9386,7 @@
 }
 ],
 "apc_source": "doaj",
-"citedness_2y": 26.15,
+"citedness_2y": 26.3,
 "country": "GB",
 "diamond": false,
 "h_index": 93,
@@ -9388,7 +9424,7 @@
 }
 ],
 "apc_source": "openalex",
-"citedness_2y": 4.84,
+"citedness_2y": 4.86,
 "country": "CH",
 "diamond": false,
 "h_index": 38,
@@ -9410,10 +9446,10 @@
 }
 ],
 "apc_source": "openalex",
-"citedness_2y": 8.2,
+"citedness_2y": 8.23,
 "country": "US",
 "diamond": false,
-"h_index": 141,
+"h_index": 140,
 "hybrid_year": 178,
 "in_doaj": false,
 "issn": [
@@ -9421,7 +9457,7 @@
 "1098-111X"
 ],
 "openalex": "S57950554",
-"works_year": 179
+"works_year": 178
 },
 "ijisec": {
 "access": "hybrid",
@@ -9432,10 +9468,10 @@
 }
 ],
 "apc_source": "openalex",
-"citedness_2y": 10.47,
+"citedness_2y": 10.55,
 "country": "DE",
 "diamond": false,
-"h_index": 81,
+"h_index": 83,
 "hybrid_year": 89,
 "in_doaj": false,
 "issn": [
@@ -9449,7 +9485,7 @@
 "access": "unknown",
 "apc": [],
 "apc_source": null,
-"citedness_2y": 2.7,
+"citedness_2y": 3.03,
 "country": "US",
 "diamond": false,
 "h_index": 28,
@@ -9466,7 +9502,7 @@
 "access": "subscription",
 "apc": [],
 "apc_source": null,
-"citedness_2y": 2.8,
+"citedness_2y": 2.82,
 "country": "SG",
 "diamond": false,
 "h_index": 72,
@@ -9477,13 +9513,13 @@
 "1793-6845"
 ],
 "openalex": "S207089700",
-"works_year": 152
+"works_year": 154
 },
 "ijitsa": {
 "access": "hybrid",
 "apc": [],
 "apc_source": null,
-"citedness_2y": 1.78,
+"citedness_2y": 1.88,
 "country": "US",
 "diamond": false,
 "h_index": 19,
@@ -9494,7 +9530,7 @@
 "1935-5718"
 ],
 "openalex": "S164667806",
-"works_year": 92
+"works_year": 88
 },
 "ijkl": {
 "access": "unknown",
@@ -9522,7 +9558,7 @@
 }
 ],
 "apc_source": "openalex",
-"citedness_2y": 7.2,
+"citedness_2y": 7.18,
 "country": "GB",
 "diamond": false,
 "h_index": 48,
@@ -9539,10 +9575,10 @@
 "access": "subscription",
 "apc": [],
 "apc_source": null,
-"citedness_2y": 0.79,
+"citedness_2y": 0.78,
 "country": "GB",
 "diamond": false,
-"h_index": 67,
+"h_index": 68,
 "hybrid_year": 0,
 "in_doaj": false,
 "issn": [
@@ -9556,7 +9592,7 @@
 "access": "hybrid",
 "apc": [],
 "apc_source": null,
-"citedness_2y": 0.36,
+"citedness_2y": 0.37,
 "country": "GB",
 "diamond": false,
 "h_index": 21,
@@ -9578,7 +9614,7 @@
 }
 ],
 "apc_source": "openalex",
-"citedness_2y": 7.9,
+"citedness_2y": 7.88,
 "country": "NL",
 "diamond": false,
 "h_index": 190,
@@ -9617,7 +9653,7 @@
 }
 ],
 "apc_source": "openalex",
-"citedness_2y": 7.24,
+"citedness_2y": 7.28,
 "country": "GB",
 "diamond": false,
 "h_index": 47,
@@ -9634,7 +9670,7 @@
 "access": "subscription",
 "apc": [],
 "apc_source": null,
-"citedness_2y": 3.56,
+"citedness_2y": 3.59,
 "country": "GB",
 "diamond": false,
 "h_index": 43,
@@ -9656,10 +9692,10 @@
 }
 ],
 "apc_source": "openalex",
-"citedness_2y": 8.69,
+"citedness_2y": 8.67,
 "country": "GB",
 "diamond": false,
-"h_index": 216,
+"h_index": 217,
 "hybrid_year": 93,
 "in_doaj": false,
 "issn": [
@@ -9686,10 +9722,10 @@
 }
 ],
 "apc_source": "doaj",
-"citedness_2y": 1.72,
+"citedness_2y": 1.76,
 "country": "GB",
 "diamond": false,
-"h_index": 78,
+"h_index": 79,
 "hybrid_year": 0,
 "in_doaj": true,
 "issn": [
@@ -9697,13 +9733,13 @@
 "1687-0425"
 ],
 "openalex": "S151851439",
-"works_year": 82
+"works_year": 81
 },
 "ijmor": {
 "access": "subscription",
 "apc": [],
 "apc_source": null,
-"citedness_2y": 0.6,
+"citedness_2y": 0.61,
 "country": "GB",
 "diamond": false,
 "h_index": 29,
@@ -9720,7 +9756,7 @@
 "access": "subscription",
 "apc": [],
 "apc_source": null,
-"citedness_2y": 1.16,
+"citedness_2y": 1.17,
 "country": "SG",
 "diamond": false,
 "h_index": 64,
@@ -9739,7 +9775,7 @@
 "access": "subscription",
 "apc": [],
 "apc_source": null,
-"citedness_2y": 0.42,
+"citedness_2y": 0.41,
 "country": "GB",
 "diamond": false,
 "h_index": 34,
@@ -9775,7 +9811,7 @@
 }
 ],
 "apc_source": "openalex",
-"citedness_2y": 3.37,
+"citedness_2y": 3.81,
 "country": "GB",
 "diamond": false,
 "h_index": 49,
@@ -9786,16 +9822,16 @@
 "1099-1190"
 ],
 "openalex": "S204585504",
-"works_year": 51
+"works_year": 45
 },
 "ijns": {
 "access": "hybrid",
 "apc": [],
 "apc_source": null,
-"citedness_2y": 7.19,
+"citedness_2y": 7.2,
 "country": "SG",
 "diamond": false,
-"h_index": 100,
+"h_index": 101,
 "hybrid_year": 9,
 "in_doaj": false,
 "issn": [
@@ -9831,10 +9867,10 @@
 }
 ],
 "apc_source": "openalex",
-"citedness_2y": 4.31,
+"citedness_2y": 4.37,
 "country": null,
 "diamond": false,
-"h_index": 59,
+"h_index": 60,
 "hybrid_year": 0,
 "in_doaj": false,
 "issn": [
@@ -9852,10 +9888,10 @@
 }
 ],
 "apc_source": "openalex",
-"citedness_2y": 9.96,
+"citedness_2y": 10.0,
 "country": "NL",
 "diamond": false,
-"h_index": 277,
+"h_index": 279,
 "hybrid_year": 246,
 "in_doaj": false,
 "issn": [
@@ -9886,7 +9922,7 @@
 "access": "subscription",
 "apc": [],
 "apc_source": null,
-"citedness_2y": 1.87,
+"citedness_2y": 1.88,
 "country": "IN",
 "diamond": false,
 "h_index": 32,
@@ -9902,18 +9938,18 @@
 "access": "hybrid",
 "apc": [],
 "apc_source": null,
-"citedness_2y": 12.74,
+"citedness_2y": 12.82,
 "country": "GB",
 "diamond": false,
-"h_index": 289,
-"hybrid_year": 103,
+"h_index": 292,
+"hybrid_year": 110,
 "in_doaj": false,
 "issn": [
 "0020-7543",
 "1366-588X"
 ],
 "openalex": "S65690446",
-"works_year": 503
+"works_year": 505
 },
 "ijprai": {
 "access": "subscription",
@@ -9922,7 +9958,7 @@
 "citedness_2y": 1.5,
 "country": "SG",
 "diamond": false,
-"h_index": 85,
+"h_index": 86,
 "hybrid_year": 1,
 "in_doaj": false,
 "issn": [
@@ -9936,7 +9972,7 @@
 "access": "subscription",
 "apc": [],
 "apc_source": null,
-"citedness_2y": 0.4,
+"citedness_2y": 0.41,
 "country": "CA",
 "diamond": false,
 "h_index": 31,
@@ -9975,7 +10011,7 @@
 }
 ],
 "apc_source": "openalex",
-"citedness_2y": 16.42,
+"citedness_2y": 16.46,
 "country": "GB",
 "diamond": false,
 "h_index": 287,
@@ -9992,7 +10028,7 @@
 "access": "subscription",
 "apc": [],
 "apc_source": null,
-"citedness_2y": 1.2,
+"citedness_2y": 1.22,
 "country": "SG",
 "diamond": false,
 "h_index": 27,
@@ -10005,11 +10041,33 @@
 "openalex": "S4210201727",
 "works_year": 33
 },
+"ijscn": {
+"access": "hybrid",
+"apc": [
+{
+"amount": 2860,
+"currency": "USD"
+}
+],
+"apc_source": "openalex",
+"citedness_2y": 2.57,
+"country": "GB",
+"diamond": false,
+"h_index": 51,
+"hybrid_year": 17,
+"in_doaj": false,
+"issn": [
+"1542-0973",
+"1542-0981"
+],
+"openalex": "S2973677",
+"works_year": 55
+},
 "ijseke": {
 "access": "subscription",
 "apc": [],
 "apc_source": null,
-"citedness_2y": 1.62,
+"citedness_2y": 1.64,
 "country": "SG",
 "diamond": false,
 "h_index": 55,
@@ -10026,7 +10084,7 @@
 "access": "open",
 "apc": [],
 "apc_source": "doaj",
-"citedness_2y": 5.11,
+"citedness_2y": 5.14,
 "country": "IT",
 "diamond": true,
 "h_index": 45,
@@ -10058,7 +10116,7 @@
 "access": "unknown",
 "apc": [],
 "apc_source": null,
-"citedness_2y": 1.26,
+"citedness_2y": 1.41,
 "country": "US",
 "diamond": false,
 "h_index": 18,
@@ -10069,13 +10127,13 @@
 "2166-7179"
 ],
 "openalex": "S4210228539",
-"works_year": 3
+"works_year": 1
 },
 "ijsir": {
 "access": "hybrid",
 "apc": [],
 "apc_source": null,
-"citedness_2y": 1.82,
+"citedness_2y": 2.03,
 "country": "US",
 "diamond": false,
 "h_index": 27,
@@ -10086,13 +10144,13 @@
 "1947-9271"
 ],
 "openalex": "S146254016",
-"works_year": 25
+"works_year": 23
 },
 "ijsnet": {
 "access": "subscription",
 "apc": [],
 "apc_source": null,
-"citedness_2y": 1.58,
+"citedness_2y": 1.59,
 "country": "GB",
 "diamond": false,
 "h_index": 41,
@@ -10148,10 +10206,10 @@
 }
 ],
 "apc_source": "openalex",
-"citedness_2y": 6.67,
+"citedness_2y": 6.68,
 "country": "NL",
 "diamond": false,
-"h_index": 127,
+"h_index": 128,
 "hybrid_year": 94,
 "in_doaj": false,
 "issn": [
@@ -10170,10 +10228,10 @@
 }
 ],
 "apc_source": "openalex",
-"citedness_2y": 4.34,
+"citedness_2y": 4.37,
 "country": "NL",
 "diamond": false,
-"h_index": 57,
+"h_index": 58,
 "hybrid_year": 1,
 "in_doaj": false,
 "issn": [
@@ -10192,7 +10250,7 @@
 }
 ],
 "apc_source": "openalex",
-"citedness_2y": 3.89,
+"citedness_2y": 4.12,
 "country": "US",
 "diamond": false,
 "h_index": 53,
@@ -10209,10 +10267,10 @@
 "access": "hybrid",
 "apc": [],
 "apc_source": null,
-"citedness_2y": 4.95,
+"citedness_2y": 4.94,
 "country": "GB",
 "diamond": false,
-"h_index": 115,
+"h_index": 116,
 "hybrid_year": 12,
 "in_doaj": false,
 "issn": [
@@ -10229,7 +10287,7 @@
 "citedness_2y": 1.42,
 "country": "GB",
 "diamond": false,
-"h_index": 103,
+"h_index": 104,
 "hybrid_year": 0,
 "in_doaj": false,
 "issn": [
@@ -10265,7 +10323,7 @@
 }
 ],
 "apc_source": "openalex",
-"citedness_2y": 3.89,
+"citedness_2y": 4.12,
 "country": "US",
 "diamond": false,
 "h_index": 53,
@@ -10287,10 +10345,10 @@
 }
 ],
 "apc_source": "openalex",
-"citedness_2y": 2.65,
+"citedness_2y": 2.73,
 "country": "US",
 "diamond": false,
-"h_index": 31,
+"h_index": 32,
 "hybrid_year": 0,
 "in_doaj": false,
 "issn": [
@@ -10298,7 +10356,7 @@
 "1548-1107"
 ],
 "openalex": "S76665588",
-"works_year": 99
+"works_year": 97
 },
 "ijwmc": {
 "access": "hybrid",
@@ -10307,7 +10365,7 @@
 "citedness_2y": 0.56,
 "country": "GB",
 "diamond": false,
-"h_index": 23,
+"h_index": 24,
 "hybrid_year": 5,
 "in_doaj": false,
 "issn": [
@@ -10338,10 +10396,10 @@
 "access": "hybrid",
 "apc": [],
 "apc_source": null,
-"citedness_2y": 12.86,
+"citedness_2y": 13.05,
 "country": "GB",
 "diamond": false,
-"h_index": 155,
+"h_index": 156,
 "hybrid_year": 43,
 "in_doaj": false,
 "issn": [
@@ -10360,7 +10418,7 @@
 }
 ],
 "apc_source": "openalex",
-"citedness_2y": 1.16,
+"citedness_2y": 1.17,
 "country": "GB",
 "diamond": false,
 "h_index": 58,
@@ -10377,10 +10435,10 @@
 "access": "hybrid",
 "apc": [],
 "apc_source": null,
-"citedness_2y": 9.66,
+"citedness_2y": 9.69,
 "country": "GB",
 "diamond": false,
-"h_index": 190,
+"h_index": 192,
 "hybrid_year": 7,
 "in_doaj": false,
 "issn": [
@@ -10402,7 +10460,7 @@
 "citedness_2y": 1.05,
 "country": "US",
 "diamond": false,
-"h_index": 69,
+"h_index": 70,
 "hybrid_year": 0,
 "in_doaj": false,
 "issn": [
@@ -10421,10 +10479,10 @@
 }
 ],
 "apc_source": "openalex",
-"citedness_2y": 4.48,
+"citedness_2y": 4.63,
 "country": "US",
 "diamond": false,
-"h_index": 82,
+"h_index": 83,
 "hybrid_year": 34,
 "in_doaj": false,
 "issn": [
@@ -10432,13 +10490,13 @@
 "1098-1098"
 ],
 "openalex": "S15952048",
-"works_year": 263
+"works_year": 257
 },
 "imwut": {
 "access": "hybrid",
 "apc": [],
 "apc_source": null,
-"citedness_2y": 9.68,
+"citedness_2y": 9.71,
 "country": "US",
 "diamond": false,
 "h_index": 111,
@@ -10459,7 +10517,7 @@
 }
 ],
 "apc_source": "openalex",
-"citedness_2y": 24.72,
+"citedness_2y": 24.75,
 "country": "NL",
 "diamond": false,
 "h_index": 239,
@@ -10476,7 +10534,7 @@
 "access": "open",
 "apc": [],
 "apc_source": null,
-"citedness_2y": 5.7,
+"citedness_2y": 5.71,
 "country": "LT",
 "diamond": false,
 "h_index": 60,
@@ -10487,13 +10545,13 @@
 "1822-8844"
 ],
 "openalex": "S57195646",
-"works_year": 33
+"works_year": 34
 },
 "informaticaSI": {
 "access": "open",
 "apc": [],
 "apc_source": null,
-"citedness_2y": 3.28,
+"citedness_2y": 3.3,
 "country": "SI",
 "diamond": false,
 "h_index": 53,
@@ -10504,7 +10562,7 @@
 "1854-3871"
 ],
 "openalex": "S4210173311",
-"works_year": 1075
+"works_year": 1041
 },
 "informatics": {
 "access": "open",
@@ -10515,7 +10573,7 @@
 }
 ],
 "apc_source": "doaj",
-"citedness_2y": 14.66,
+"citedness_2y": 14.72,
 "country": "CH",
 "diamond": false,
 "h_index": 74,
@@ -10536,10 +10594,10 @@
 }
 ],
 "apc_source": "doaj",
-"citedness_2y": 11.03,
+"citedness_2y": 11.09,
 "country": "CH",
 "diamond": false,
-"h_index": 144,
+"h_index": 146,
 "hybrid_year": 0,
 "in_doaj": true,
 "issn": [
@@ -10552,10 +10610,10 @@
 "access": "subscription",
 "apc": [],
 "apc_source": null,
-"citedness_2y": 2.51,
+"citedness_2y": 2.55,
 "country": null,
 "diamond": false,
-"h_index": 144,
+"h_index": 145,
 "hybrid_year": 2,
 "in_doaj": false,
 "issn": [
@@ -10565,7 +10623,7 @@
 "2326-3245"
 ],
 "openalex": "S165318533",
-"works_year": 209
+"works_year": 211
 },
 "infsof": {
 "access": "hybrid",
@@ -10576,10 +10634,10 @@
 }
 ],
 "apc_source": "openalex",
-"citedness_2y": 9.56,
+"citedness_2y": 9.57,
 "country": "GB",
 "diamond": false,
-"h_index": 189,
+"h_index": 190,
 "hybrid_year": 108,
 "in_doaj": false,
 "issn": [
@@ -10609,7 +10667,7 @@
 "access": "hybrid",
 "apc": [],
 "apc_source": null,
-"citedness_2y": 1.46,
+"citedness_2y": 1.47,
 "country": "US",
 "diamond": false,
 "h_index": 43,
@@ -10653,7 +10711,7 @@
 }
 ],
 "apc_source": "openalex",
-"citedness_2y": 3.71,
+"citedness_2y": 3.73,
 "country": "NL",
 "diamond": false,
 "h_index": 71,
@@ -10670,7 +10728,7 @@
 "access": "hybrid",
 "apc": [],
 "apc_source": null,
-"citedness_2y": 2.49,
+"citedness_2y": 2.5,
 "country": "US",
 "diamond": false,
 "h_index": 110,
@@ -10692,10 +10750,10 @@
 }
 ],
 "apc_source": "openalex",
-"citedness_2y": 2.26,
+"citedness_2y": 2.28,
 "country": "US",
 "diamond": false,
-"h_index": 157,
+"h_index": 158,
 "hybrid_year": 3,
 "in_doaj": false,
 "issn": [
@@ -10709,7 +10767,7 @@
 "access": "open",
 "apc": [],
 "apc_source": "doaj",
-"citedness_2y": 9.8,
+"citedness_2y": 9.95,
 "country": "DE",
 "diamond": true,
 "h_index": 73,
@@ -10725,10 +10783,10 @@
 "access": "hybrid",
 "apc": [],
 "apc_source": null,
-"citedness_2y": 12.27,
+"citedness_2y": 12.31,
 "country": "GB",
 "diamond": false,
-"h_index": 178,
+"h_index": 179,
 "hybrid_year": 9,
 "in_doaj": false,
 "issn": [
@@ -10742,7 +10800,7 @@
 "access": "subscription",
 "apc": [],
 "apc_source": null,
-"citedness_2y": 5.9,
+"citedness_2y": 6.11,
 "country": "US",
 "diamond": false,
 "h_index": 334,
@@ -10753,7 +10811,7 @@
 "1526-5463"
 ],
 "openalex": "S125775545",
-"works_year": 146
+"works_year": 148
 },
 "iot": {
 "access": "hybrid",
@@ -10764,10 +10822,10 @@
 }
 ],
 "apc_source": "openalex",
-"citedness_2y": 13.61,
+"citedness_2y": 13.64,
 "country": "NL",
 "diamond": false,
-"h_index": 120,
+"h_index": 121,
 "hybrid_year": 147,
 "in_doaj": false,
 "issn": [
@@ -10786,7 +10844,7 @@
 }
 ],
 "apc_source": "doaj",
-"citedness_2y": 67.02,
+"citedness_2y": 67.38,
 "country": "NL",
 "diamond": false,
 "h_index": 38,
@@ -10807,10 +10865,10 @@
 }
 ],
 "apc_source": "openalex",
-"citedness_2y": 10.41,
+"citedness_2y": 10.43,
 "country": "US",
 "diamond": false,
-"h_index": 283,
+"h_index": 284,
 "hybrid_year": 145,
 "in_doaj": false,
 "issn": [
@@ -10829,10 +10887,10 @@
 }
 ],
 "apc_source": "openalex",
-"citedness_2y": 4.78,
+"citedness_2y": 4.8,
 "country": "US",
 "diamond": false,
-"h_index": 55,
+"h_index": 56,
 "hybrid_year": 8,
 "in_doaj": false,
 "issn": [
@@ -10851,7 +10909,7 @@
 }
 ],
 "apc_source": "openalex",
-"citedness_2y": 1.21,
+"citedness_2y": 1.25,
 "country": "NL",
 "diamond": false,
 "h_index": 158,
@@ -10873,10 +10931,10 @@
 }
 ],
 "apc_source": "openalex",
-"citedness_2y": 11.03,
+"citedness_2y": 11.07,
 "country": "GB",
 "diamond": false,
-"h_index": 204,
+"h_index": 205,
 "hybrid_year": 36,
 "in_doaj": false,
 "issn": [
@@ -10905,10 +10963,10 @@
 }
 ],
 "apc_source": "doaj",
-"citedness_2y": 5.09,
+"citedness_2y": 5.13,
 "country": null,
 "diamond": false,
-"h_index": 33,
+"h_index": 34,
 "hybrid_year": 0,
 "in_doaj": true,
 "issn": [
@@ -10926,7 +10984,7 @@
 }
 ],
 "apc_source": "openalex",
-"citedness_2y": 5.66,
+"citedness_2y": 5.67,
 "country": "CH",
 "diamond": false,
 "h_index": 30,
@@ -10943,10 +11001,10 @@
 "access": "subscription",
 "apc": [],
 "apc_source": null,
-"citedness_2y": 3.1,
+"citedness_2y": 3.11,
 "country": "GB",
 "diamond": false,
-"h_index": 82,
+"h_index": 83,
 "hybrid_year": 1,
 "in_doaj": false,
 "issn": [
@@ -10987,10 +11045,10 @@
 }
 ],
 "apc_source": "openalex",
-"citedness_2y": 7.46,
+"citedness_2y": 7.49,
 "country": "US",
 "diamond": false,
-"h_index": 300,
+"h_index": 301,
 "hybrid_year": 68,
 "in_doaj": false,
 "issn": [
@@ -10998,7 +11056,7 @@
 "1872-6291"
 ],
 "openalex": "S192650101",
-"works_year": 957
+"works_year": 958
 },
 "isem": {
 "access": "hybrid",
@@ -11009,7 +11067,7 @@
 }
 ],
 "apc_source": "openalex",
-"citedness_2y": 11.22,
+"citedness_2y": 11.3,
 "country": "DE",
 "diamond": false,
 "h_index": 82,
@@ -11031,10 +11089,10 @@
 }
 ],
 "apc_source": "openalex",
-"citedness_2y": 11.45,
+"citedness_2y": 11.47,
 "country": "NL",
 "diamond": false,
-"h_index": 158,
+"h_index": 159,
 "hybrid_year": 39,
 "in_doaj": false,
 "issn": [
@@ -11053,10 +11111,10 @@
 }
 ],
 "apc_source": "openalex",
-"citedness_2y": 10.36,
+"citedness_2y": 11.22,
 "country": "GB",
 "diamond": false,
-"h_index": 165,
+"h_index": 166,
 "hybrid_year": 33,
 "in_doaj": false,
 "issn": [
@@ -11064,13 +11122,13 @@
 "1365-2575"
 ],
 "openalex": "S92260147",
-"works_year": 59
+"works_year": 54
 },
 "isr": {
 "access": "subscription",
 "apc": [],
 "apc_source": null,
-"citedness_2y": 11.64,
+"citedness_2y": 11.49,
 "country": "US",
 "diamond": false,
 "h_index": 266,
@@ -11081,7 +11139,7 @@
 "1526-5536"
 ],
 "openalex": "S202812398",
-"works_year": 123
+"works_year": 132
 },
 "isrob": {
 "access": "hybrid",
@@ -11092,7 +11150,7 @@
 }
 ],
 "apc_source": "openalex",
-"citedness_2y": 9.73,
+"citedness_2y": 9.72,
 "country": "DE",
 "diamond": false,
 "h_index": 54,
@@ -11114,7 +11172,7 @@
 }
 ],
 "apc_source": "openalex",
-"citedness_2y": 3.29,
+"citedness_2y": 3.44,
 "country": "GB",
 "diamond": false,
 "h_index": 46,
@@ -11136,10 +11194,10 @@
 }
 ],
 "apc_source": "openalex",
-"citedness_2y": 6.86,
+"citedness_2y": 6.91,
 "country": "NL",
 "diamond": false,
-"h_index": 98,
+"h_index": 99,
 "hybrid_year": 52,
 "in_doaj": false,
 "issn": [
@@ -11153,7 +11211,7 @@
 "access": "open",
 "apc": [],
 "apc_source": null,
-"citedness_2y": 1.76,
+"citedness_2y": 1.77,
 "country": "NL",
 "diamond": false,
 "h_index": 44,
@@ -11175,7 +11233,7 @@
 }
 ],
 "apc_source": "doaj",
-"citedness_2y": 12.45,
+"citedness_2y": 12.5,
 "country": "GB",
 "diamond": false,
 "h_index": 66,
@@ -11196,7 +11254,7 @@
 }
 ],
 "apc_source": "doaj",
-"citedness_2y": 3.26,
+"citedness_2y": 3.27,
 "country": "LT",
 "diamond": false,
 "h_index": 35,
@@ -11227,10 +11285,10 @@
 "access": "hybrid",
 "apc": [],
 "apc_source": null,
-"citedness_2y": 8.31,
+"citedness_2y": 8.43,
 "country": "GB",
 "diamond": false,
-"h_index": 97,
+"h_index": 98,
 "hybrid_year": 13,
 "in_doaj": false,
 "issn": [
@@ -11244,7 +11302,7 @@
 "access": "open",
 "apc": [],
 "apc_source": null,
-"citedness_2y": 2.01,
+"citedness_2y": 2.0,
 "country": "KR",
 "diamond": false,
 "h_index": 54,
@@ -11266,7 +11324,7 @@
 }
 ],
 "apc_source": "openalex",
-"citedness_2y": 1.76,
+"citedness_2y": 1.85,
 "country": "US",
 "diamond": false,
 "h_index": 36,
@@ -11276,7 +11334,7 @@
 "2476-1508"
 ],
 "openalex": "S4210238311",
-"works_year": 230
+"works_year": 223
 },
 "itor": {
 "access": "hybrid",
@@ -11287,7 +11345,7 @@
 }
 ],
 "apc_source": "openalex",
-"citedness_2y": 4.15,
+"citedness_2y": 4.27,
 "country": "GB",
 "diamond": false,
 "h_index": 101,
@@ -11298,16 +11356,16 @@
 "1475-3995"
 ],
 "openalex": "S267729",
-"works_year": 177
+"works_year": 171
 },
 "itp": {
 "access": "hybrid",
 "apc": [],
 "apc_source": null,
-"citedness_2y": 11.07,
+"citedness_2y": 11.08,
 "country": "GB",
 "diamond": false,
-"h_index": 136,
+"h_index": 139,
 "hybrid_year": 10,
 "in_doaj": false,
 "issn": [
@@ -11326,7 +11384,7 @@
 }
 ],
 "apc_source": "openalex",
-"citedness_2y": 1.83,
+"citedness_2y": 1.85,
 "country": "US",
 "diamond": false,
 "h_index": 91,
@@ -11343,10 +11401,10 @@
 "access": "subscription",
 "apc": [],
 "apc_source": null,
-"citedness_2y": 20.7,
+"citedness_2y": 20.84,
 "country": "GB",
 "diamond": false,
-"h_index": 64,
+"h_index": 65,
 "hybrid_year": 3,
 "in_doaj": false,
 "issn": [
@@ -11360,7 +11418,7 @@
 "access": "subscription",
 "apc": [],
 "apc_source": null,
-"citedness_2y": 4.35,
+"citedness_2y": 4.36,
 "country": "US",
 "diamond": false,
 "h_index": 85,
@@ -11382,7 +11440,7 @@
 }
 ],
 "apc_source": "openalex",
-"citedness_2y": 3.49,
+"citedness_2y": 3.47,
 "country": "US",
 "diamond": false,
 "h_index": 36,
@@ -11404,10 +11462,10 @@
 }
 ],
 "apc_source": "openalex",
-"citedness_2y": 7.16,
+"citedness_2y": 7.15,
 "country": "NL",
 "diamond": false,
-"h_index": 189,
+"h_index": 190,
 "hybrid_year": 38,
 "in_doaj": false,
 "issn": [
@@ -11426,7 +11484,7 @@
 }
 ],
 "apc_source": "openalex",
-"citedness_2y": 4.37,
+"citedness_2y": 4.39,
 "country": "GB",
 "diamond": false,
 "h_index": 139,
@@ -11437,7 +11495,7 @@
 "1873-7951"
 ],
 "openalex": "S23117883",
-"works_year": 57
+"works_year": 58
 },
 "jacic": {
 "access": "unknown",
@@ -11446,7 +11504,7 @@
 "citedness_2y": 0.0,
 "country": "US",
 "diamond": false,
-"h_index": 39,
+"h_index": 40,
 "hybrid_year": 0,
 "in_doaj": false,
 "issn": [
@@ -11491,7 +11549,7 @@
 "citedness_2y": 2.63,
 "country": "CH",
 "diamond": false,
-"h_index": 30,
+"h_index": 31,
 "hybrid_year": 16,
 "in_doaj": false,
 "issn": [
@@ -11508,7 +11566,7 @@
 "citedness_2y": 0.88,
 "country": "VN",
 "diamond": true,
-"h_index": 19,
+"h_index": 18,
 "hybrid_year": 0,
 "in_doaj": true,
 "issn": [
@@ -11522,7 +11580,7 @@
 "access": "unknown",
 "apc": [],
 "apc_source": null,
-"citedness_2y": 1.16,
+"citedness_2y": 1.19,
 "country": "SG",
 "diamond": false,
 "h_index": 16,
@@ -11544,7 +11602,7 @@
 }
 ],
 "apc_source": "openalex",
-"citedness_2y": 4.13,
+"citedness_2y": 4.16,
 "country": "DE",
 "diamond": false,
 "h_index": 129,
@@ -11561,7 +11619,7 @@
 "access": "open",
 "apc": [],
 "apc_source": "doaj",
-"citedness_2y": 8.95,
+"citedness_2y": 9.01,
 "country": "US",
 "diamond": true,
 "h_index": 196,
@@ -11578,10 +11636,10 @@
 "access": "subscription",
 "apc": [],
 "apc_source": null,
-"citedness_2y": 12.73,
+"citedness_2y": 12.79,
 "country": "US",
 "diamond": false,
-"h_index": 164,
+"h_index": 165,
 "hybrid_year": 2,
 "in_doaj": false,
 "issn": [
@@ -11629,7 +11687,7 @@
 }
 ],
 "apc_source": "doaj",
-"citedness_2y": 2.78,
+"citedness_2y": 2.81,
 "country": "GB",
 "diamond": false,
 "h_index": 72,
@@ -11640,7 +11698,7 @@
 "1687-0042"
 ],
 "openalex": "S190082376",
-"works_year": 94
+"works_year": 93
 },
 "jamc": {
 "access": "hybrid",
@@ -11651,7 +11709,7 @@
 }
 ],
 "apc_source": "openalex",
-"citedness_2y": 3.37,
+"citedness_2y": 3.38,
 "country": "DE",
 "diamond": false,
 "h_index": 59,
@@ -11665,7 +11723,7 @@
 "1865-2085"
 ],
 "openalex": "S199913245",
-"works_year": 379
+"works_year": 380
 },
 "jamia": {
 "access": "hybrid",
@@ -11688,6 +11746,23 @@
 ],
 "openalex": "S129839026",
 "works_year": 232
+},
+"jamris": {
+"access": "open",
+"apc": [],
+"apc_source": null,
+"citedness_2y": 1.68,
+"country": "PL",
+"diamond": false,
+"h_index": 25,
+"hybrid_year": 0,
+"in_doaj": false,
+"issn": [
+"1897-8649",
+"2080-2145"
+],
+"openalex": "S4210195376",
+"works_year": 44
 },
 "jap": {
 "access": "hybrid",
@@ -11720,10 +11795,10 @@
 }
 ],
 "apc_source": "openalex",
-"citedness_2y": 6.97,
+"citedness_2y": 7.74,
 "country": "US",
 "diamond": false,
-"h_index": 123,
+"h_index": 124,
 "hybrid_year": 42,
 "in_doaj": false,
 "issn": [
@@ -11731,7 +11806,7 @@
 "2330-1643"
 ],
 "openalex": "S4210197613",
-"works_year": 122
+"works_year": 110
 },
 "jat": {
 "access": "hybrid",
@@ -11759,7 +11834,7 @@
 "access": "open",
 "apc": [],
 "apc_source": "doaj",
-"citedness_2y": 3.21,
+"citedness_2y": 3.39,
 "country": "DE",
 "diamond": true,
 "h_index": 40,
@@ -11770,7 +11845,7 @@
 "1678-4804"
 ],
 "openalex": "S69801987",
-"works_year": 77
+"works_year": 76
 },
 "jbd": {
 "access": "open",
@@ -11789,7 +11864,7 @@
 }
 ],
 "apc_source": "doaj",
-"citedness_2y": 23.13,
+"citedness_2y": 23.33,
 "country": "DE",
 "diamond": false,
 "h_index": 148,
@@ -11810,10 +11885,10 @@
 }
 ],
 "apc_source": "openalex",
-"citedness_2y": 8.63,
+"citedness_2y": 8.65,
 "country": "US",
 "diamond": false,
-"h_index": 188,
+"h_index": 189,
 "hybrid_year": 70,
 "in_doaj": false,
 "issn": [
@@ -11832,7 +11907,7 @@
 }
 ],
 "apc_source": "openalex",
-"citedness_2y": 2.15,
+"citedness_2y": 2.14,
 "country": "US",
 "diamond": false,
 "h_index": 92,
@@ -11854,10 +11929,10 @@
 }
 ],
 "apc_source": "openalex",
-"citedness_2y": 11.91,
+"citedness_2y": 12.45,
 "country": "GB",
 "diamond": false,
-"h_index": 186,
+"h_index": 189,
 "hybrid_year": 72,
 "in_doaj": false,
 "issn": [
@@ -11865,7 +11940,7 @@
 "1365-2729"
 ],
 "openalex": "S5743915",
-"works_year": 205
+"works_year": 199
 },
 "jcam": {
 "access": "hybrid",
@@ -11876,10 +11951,10 @@
 }
 ],
 "apc_source": "openalex",
-"citedness_2y": 2.94,
+"citedness_2y": 2.95,
 "country": "BE",
 "diamond": false,
-"h_index": 187,
+"h_index": 188,
 "hybrid_year": 119,
 "in_doaj": false,
 "issn": [
@@ -11898,7 +11973,7 @@
 }
 ],
 "apc_source": "openalex",
-"citedness_2y": 3.7,
+"citedness_2y": 3.72,
 "country": "NL",
 "diamond": false,
 "h_index": 149,
@@ -11918,7 +11993,7 @@
 "citedness_2y": 1.78,
 "country": "US",
 "diamond": false,
-"h_index": 136,
+"h_index": 137,
 "hybrid_year": 6,
 "in_doaj": false,
 "issn": [
@@ -11937,27 +12012,27 @@
 }
 ],
 "apc_source": "openalex",
-"citedness_2y": 2.6,
+"citedness_2y": 2.92,
 "country": "US",
 "diamond": false,
-"h_index": 293,
-"hybrid_year": 144,
+"h_index": 294,
+"hybrid_year": 145,
 "in_doaj": false,
 "issn": [
 "0192-8651",
 "1096-987X"
 ],
 "openalex": "S21117631",
-"works_year": 359
+"works_year": 329
 },
 "jccee": {
 "access": "subscription",
 "apc": [],
 "apc_source": null,
-"citedness_2y": 7.4,
+"citedness_2y": 7.43,
 "country": "US",
 "diamond": false,
-"h_index": 138,
+"h_index": 139,
 "hybrid_year": 4,
 "in_doaj": false,
 "issn": [
@@ -11976,7 +12051,7 @@
 }
 ],
 "apc_source": "doaj",
-"citedness_2y": 8.79,
+"citedness_2y": 8.8,
 "country": "KR",
 "diamond": false,
 "h_index": 75,
@@ -12015,7 +12090,7 @@
 "access": "hybrid",
 "apc": [],
 "apc_source": null,
-"citedness_2y": 3.02,
+"citedness_2y": 3.03,
 "country": "US",
 "diamond": false,
 "h_index": 152,
@@ -12037,7 +12112,7 @@
 }
 ],
 "apc_source": "openalex",
-"citedness_2y": 9.56,
+"citedness_2y": 9.6,
 "country": "US",
 "diamond": false,
 "h_index": 95,
@@ -12067,10 +12142,10 @@
 }
 ],
 "apc_source": "doaj",
-"citedness_2y": 11.02,
+"citedness_2y": 11.08,
 "country": "GB",
 "diamond": false,
-"h_index": 131,
+"h_index": 132,
 "hybrid_year": 0,
 "in_doaj": true,
 "issn": [
@@ -12105,7 +12180,7 @@
 "access": "hybrid",
 "apc": [],
 "apc_source": null,
-"citedness_2y": 13.4,
+"citedness_2y": 13.54,
 "country": "GB",
 "diamond": false,
 "h_index": 121,
@@ -12127,10 +12202,10 @@
 }
 ],
 "apc_source": "openalex",
-"citedness_2y": 7.67,
+"citedness_2y": 7.69,
 "country": "US",
 "diamond": false,
-"h_index": 233,
+"h_index": 235,
 "hybrid_year": 375,
 "in_doaj": false,
 "issn": [
@@ -12191,7 +12266,7 @@
 }
 ],
 "apc_source": "doaj",
-"citedness_2y": 11.92,
+"citedness_2y": 11.96,
 "country": "DE",
 "diamond": false,
 "h_index": 86,
@@ -12204,14 +12279,14 @@
 "works_year": 98
 },
 "jcm": {
-"access": "hybrid",
+"access": "open",
 "apc": [],
 "apc_source": null,
-"citedness_2y": 2.11,
+"citedness_2y": 2.13,
 "country": "FI",
 "diamond": false,
-"h_index": 50,
-"hybrid_year": 60,
+"h_index": 51,
+"hybrid_year": 0,
 "in_doaj": false,
 "issn": [
 "1796-2021",
@@ -12229,7 +12304,7 @@
 }
 ],
 "apc_source": "openalex",
-"citedness_2y": 1.45,
+"citedness_2y": 1.46,
 "country": "NL",
 "diamond": false,
 "h_index": 27,
@@ -12246,7 +12321,7 @@
 "access": "open",
 "apc": [],
 "apc_source": null,
-"citedness_2y": 2.66,
+"citedness_2y": 2.67,
 "country": "KR",
 "diamond": false,
 "h_index": 72,
@@ -12271,7 +12346,7 @@
 "citedness_2y": 1.28,
 "country": "NL",
 "diamond": false,
-"h_index": 71,
+"h_index": 72,
 "hybrid_year": 18,
 "in_doaj": false,
 "issn": [
@@ -12279,13 +12354,13 @@
 "1573-2886"
 ],
 "openalex": "S107925523",
-"works_year": 132
+"works_year": 133
 },
 "jcondec": {
 "access": "subscription",
 "apc": [],
 "apc_source": null,
-"citedness_2y": 2.72,
+"citedness_2y": 2.73,
 "country": "GB",
 "diamond": false,
 "h_index": 31,
@@ -12307,10 +12382,10 @@
 }
 ],
 "apc_source": "openalex",
-"citedness_2y": 5.05,
+"citedness_2y": 5.08,
 "country": "US",
 "diamond": false,
-"h_index": 456,
+"h_index": 457,
 "hybrid_year": 200,
 "in_doaj": false,
 "issn": [
@@ -12327,7 +12402,7 @@
 "citedness_2y": 1.52,
 "country": "SG",
 "diamond": false,
-"h_index": 54,
+"h_index": 55,
 "hybrid_year": 0,
 "in_doaj": false,
 "issn": [
@@ -12335,7 +12410,7 @@
 "1793-6454"
 ],
 "openalex": "S167602672",
-"works_year": 452
+"works_year": 451
 },
 "jcscoll": {
 "access": "unknown",
@@ -12355,7 +12430,7 @@
 "access": "open",
 "apc": [],
 "apc_source": null,
-"citedness_2y": 2.59,
+"citedness_2y": 2.62,
 "country": "DK",
 "diamond": false,
 "h_index": 28,
@@ -12377,7 +12452,7 @@
 }
 ],
 "apc_source": "openalex",
-"citedness_2y": 2.25,
+"citedness_2y": 2.3,
 "country": "US",
 "diamond": false,
 "h_index": 207,
@@ -12399,10 +12474,10 @@
 }
 ],
 "apc_source": "openalex",
-"citedness_2y": 2.95,
+"citedness_2y": 2.96,
 "country": "CN",
 "diamond": false,
-"h_index": 74,
+"h_index": 75,
 "hybrid_year": 0,
 "in_doaj": false,
 "issn": [
@@ -12410,7 +12485,7 @@
 "1860-4749"
 ],
 "openalex": "S161516442",
-"works_year": 111
+"works_year": 112
 },
 "jcta": {
 "access": "hybrid",
@@ -12421,7 +12496,7 @@
 }
 ],
 "apc_source": "openalex",
-"citedness_2y": 2.33,
+"citedness_2y": 2.32,
 "country": "US",
 "diamond": false,
 "h_index": 129,
@@ -12460,7 +12535,7 @@
 "access": "open",
 "apc": [],
 "apc_source": null,
-"citedness_2y": 4.08,
+"citedness_2y": 4.17,
 "country": "US",
 "diamond": false,
 "h_index": 16,
@@ -12477,10 +12552,10 @@
 "access": "hybrid",
 "apc": [],
 "apc_source": null,
-"citedness_2y": 3.82,
+"citedness_2y": 3.84,
 "country": "GB",
 "diamond": false,
-"h_index": 140,
+"h_index": 141,
 "hybrid_year": 30,
 "in_doaj": false,
 "issn": [
@@ -12499,7 +12574,7 @@
 }
 ],
 "apc_source": "openalex",
-"citedness_2y": 5.49,
+"citedness_2y": 5.52,
 "country": "US",
 "diamond": false,
 "h_index": 110,
@@ -12518,7 +12593,7 @@
 "access": "hybrid",
 "apc": [],
 "apc_source": null,
-"citedness_2y": 10.38,
+"citedness_2y": 10.41,
 "country": "US",
 "diamond": false,
 "h_index": 48,
@@ -12540,7 +12615,7 @@
 }
 ],
 "apc_source": "doaj",
-"citedness_2y": 4.56,
+"citedness_2y": 4.6,
 "country": "CN",
 "diamond": false,
 "h_index": 29,
@@ -12570,7 +12645,7 @@
 }
 ],
 "apc_source": "doaj",
-"citedness_2y": 3.04,
+"citedness_2y": 3.07,
 "country": "GB",
 "diamond": false,
 "h_index": 53,
@@ -12581,7 +12656,7 @@
 "2090-0155"
 ],
 "openalex": "S174662166",
-"works_year": 75
+"works_year": 74
 },
 "jei": {
 "access": "hybrid",
@@ -12604,10 +12679,10 @@
 "access": "hybrid",
 "apc": [],
 "apc_source": null,
-"citedness_2y": 16.42,
+"citedness_2y": 16.4,
 "country": "GB",
 "diamond": false,
-"h_index": 144,
+"h_index": 145,
 "hybrid_year": 9,
 "in_doaj": false,
 "issn": [
@@ -12626,24 +12701,24 @@
 }
 ],
 "apc_source": "openalex",
-"citedness_2y": 2.31,
+"citedness_2y": 2.36,
 "country": "US",
 "diamond": false,
-"h_index": 276,
-"hybrid_year": 64,
+"h_index": 277,
+"hybrid_year": 65,
 "in_doaj": false,
 "issn": [
 "0022-0531",
 "1095-7235"
 ],
 "openalex": "S149131268",
-"works_year": 118
+"works_year": 120
 },
 "jetai": {
 "access": "unknown",
 "apc": [],
 "apc_source": null,
-"citedness_2y": 3.99,
+"citedness_2y": 4.01,
 "country": "GB",
 "diamond": false,
 "h_index": 79,
@@ -12660,7 +12735,7 @@
 "access": "subscription",
 "apc": [],
 "apc_source": null,
-"citedness_2y": 3.84,
+"citedness_2y": 3.88,
 "country": "US",
 "diamond": false,
 "h_index": 64,
@@ -12682,7 +12757,7 @@
 }
 ],
 "apc_source": "openalex",
-"citedness_2y": 4.08,
+"citedness_2y": 4.1,
 "country": "US",
 "diamond": false,
 "h_index": 157,
@@ -12693,7 +12768,7 @@
 "1879-2693"
 ],
 "openalex": "S183498172",
-"works_year": 698
+"works_year": 699
 },
 "jfr": {
 "access": "hybrid",
@@ -12704,10 +12779,10 @@
 }
 ],
 "apc_source": "openalex",
-"citedness_2y": 6.3,
+"citedness_2y": 6.62,
 "country": "US",
 "diamond": false,
-"h_index": 141,
+"h_index": 142,
 "hybrid_year": 50,
 "in_doaj": false,
 "issn": [
@@ -12715,7 +12790,7 @@
 "1556-4967"
 ],
 "openalex": "S151299380",
-"works_year": 272
+"works_year": 265
 },
 "jgim": {
 "access": "open",
@@ -12726,7 +12801,7 @@
 }
 ],
 "apc_source": "openalex",
-"citedness_2y": 7.12,
+"citedness_2y": 7.51,
 "country": "US",
 "diamond": false,
 "h_index": 79,
@@ -12737,7 +12812,7 @@
 "1533-7995"
 ],
 "openalex": "S83591844",
-"works_year": 88
+"works_year": 86
 },
 "jgo": {
 "access": "hybrid",
@@ -12748,7 +12823,7 @@
 }
 ],
 "apc_source": "openalex",
-"citedness_2y": 2.62,
+"citedness_2y": 2.63,
 "country": "NL",
 "diamond": false,
 "h_index": 135,
@@ -12759,7 +12834,7 @@
 "1573-2916"
 ],
 "openalex": "S115925768",
-"works_year": 116
+"works_year": 117
 },
 "jgs": {
 "access": "hybrid",
@@ -12770,7 +12845,7 @@
 }
 ],
 "apc_source": "openalex",
-"citedness_2y": 3.2,
+"citedness_2y": 3.24,
 "country": "DE",
 "diamond": false,
 "h_index": 82,
@@ -12792,10 +12867,10 @@
 }
 ],
 "apc_source": "openalex",
-"citedness_2y": 1.62,
+"citedness_2y": 1.75,
 "country": "US",
 "diamond": false,
-"h_index": 111,
+"h_index": 112,
 "hybrid_year": 32,
 "in_doaj": false,
 "issn": [
@@ -12803,7 +12878,7 @@
 "1097-0118"
 ],
 "openalex": "S193368155",
-"works_year": 104
+"works_year": 92
 },
 "jhir": {
 "access": "hybrid",
@@ -12814,10 +12889,10 @@
 }
 ],
 "apc_source": "openalex",
-"citedness_2y": 8.49,
+"citedness_2y": 8.58,
 "country": "CH",
 "diamond": false,
-"h_index": 38,
+"h_index": 39,
 "hybrid_year": 32,
 "in_doaj": false,
 "issn": [
@@ -12858,7 +12933,7 @@
 }
 ],
 "apc_source": "doaj",
-"citedness_2y": 4.19,
+"citedness_2y": 4.22,
 "country": "GB",
 "diamond": false,
 "h_index": 33,
@@ -12875,10 +12950,10 @@
 "access": "subscription",
 "apc": [],
 "apc_source": null,
-"citedness_2y": 8.32,
+"citedness_2y": 8.37,
 "country": "GB",
 "diamond": false,
-"h_index": 54,
+"h_index": 55,
 "hybrid_year": 4,
 "in_doaj": false,
 "issn": [
@@ -12895,7 +12970,7 @@
 "citedness_2y": 5.03,
 "country": "DK",
 "diamond": false,
-"h_index": 25,
+"h_index": 26,
 "hybrid_year": 0,
 "in_doaj": false,
 "issn": [
@@ -12914,7 +12989,7 @@
 }
 ],
 "apc_source": "openalex",
-"citedness_2y": 1.21,
+"citedness_2y": 1.17,
 "country": "NL",
 "diamond": false,
 "h_index": 29,
@@ -12936,10 +13011,10 @@
 }
 ],
 "apc_source": "openalex",
-"citedness_2y": 1.7,
+"citedness_2y": 1.71,
 "country": "NL",
 "diamond": false,
-"h_index": 107,
+"h_index": 108,
 "hybrid_year": 4,
 "in_doaj": false,
 "issn": [
@@ -12972,10 +13047,10 @@
 }
 ],
 "apc_source": "openalex",
-"citedness_2y": 15.68,
+"citedness_2y": 15.75,
 "country": "NL",
 "diamond": false,
-"h_index": 92,
+"h_index": 93,
 "hybrid_year": 46,
 "in_doaj": false,
 "issn": [
@@ -12994,7 +13069,7 @@
 }
 ],
 "apc_source": "openalex",
-"citedness_2y": 5.62,
+"citedness_2y": 5.64,
 "country": "NL",
 "diamond": false,
 "h_index": 94,
@@ -13011,7 +13086,7 @@
 "access": "subscription",
 "apc": [],
 "apc_source": null,
-"citedness_2y": 2.27,
+"citedness_2y": 2.28,
 "country": "SG",
 "diamond": false,
 "h_index": 43,
@@ -13033,10 +13108,10 @@
 }
 ],
 "apc_source": "openalex",
-"citedness_2y": 9.98,
+"citedness_2y": 10.02,
 "country": "NL",
 "diamond": false,
-"h_index": 152,
+"h_index": 153,
 "hybrid_year": 77,
 "in_doaj": false,
 "issn": [
@@ -13055,10 +13130,10 @@
 }
 ],
 "apc_source": "doaj",
-"citedness_2y": 7.36,
+"citedness_2y": 7.42,
 "country": "CH",
 "diamond": false,
-"h_index": 90,
+"h_index": 91,
 "hybrid_year": 0,
 "in_doaj": true,
 "issn": [
@@ -13071,7 +13146,7 @@
 "access": "open",
 "apc": [],
 "apc_source": null,
-"citedness_2y": 1.2,
+"citedness_2y": 1.21,
 "country": "JP",
 "diamond": false,
 "h_index": 36,
@@ -13101,12 +13176,12 @@
 "access": "hybrid",
 "apc": [
 {
-"amount": 3090,
+"amount": 3190,
 "currency": "USD"
 }
 ],
 "apc_source": "openalex",
-"citedness_2y": 4.61,
+"citedness_2y": 4.66,
 "country": "NL",
 "diamond": false,
 "h_index": 131,
@@ -13128,10 +13203,10 @@
 }
 ],
 "apc_source": "openalex",
-"citedness_2y": 4.94,
+"citedness_2y": 4.99,
 "country": "US",
 "diamond": false,
-"h_index": 126,
+"h_index": 127,
 "hybrid_year": 13,
 "in_doaj": false,
 "issn": [
@@ -13145,7 +13220,7 @@
 "access": "open",
 "apc": [],
 "apc_source": "doaj",
-"citedness_2y": 2.32,
+"citedness_2y": 2.5,
 "country": "GB",
 "diamond": true,
 "h_index": 48,
@@ -13181,10 +13256,10 @@
 }
 ],
 "apc_source": "doaj",
-"citedness_2y": 8.06,
+"citedness_2y": 8.58,
 "country": "KR",
 "diamond": false,
-"h_index": 32,
+"h_index": 33,
 "hybrid_year": 0,
 "in_doaj": true,
 "issn": [
@@ -13192,16 +13267,16 @@
 "2182-2077"
 ],
 "openalex": "S2739103833",
-"works_year": 201
+"works_year": 197
 },
 "jisys": {
 "access": "subscription",
 "apc": [],
 "apc_source": null,
-"citedness_2y": 3.05,
+"citedness_2y": 3.79,
 "country": "US",
 "diamond": false,
-"h_index": 90,
+"h_index": 91,
 "hybrid_year": 1,
 "in_doaj": false,
 "issn": [
@@ -13215,7 +13290,7 @@
 "access": "open",
 "apc": [],
 "apc_source": null,
-"citedness_2y": 11.21,
+"citedness_2y": 11.25,
 "country": "US",
 "diamond": false,
 "h_index": 85,
@@ -13233,7 +13308,7 @@
 "access": "hybrid",
 "apc": [],
 "apc_source": null,
-"citedness_2y": 5.24,
+"citedness_2y": 5.49,
 "country": "US",
 "diamond": false,
 "h_index": 81,
@@ -13258,7 +13333,7 @@
 }
 ],
 "apc_source": "openalex",
-"citedness_2y": 13.25,
+"citedness_2y": 13.2,
 "country": "US",
 "diamond": false,
 "h_index": 83,
@@ -13275,10 +13350,10 @@
 "access": "hybrid",
 "apc": [],
 "apc_source": null,
-"citedness_2y": 16.09,
+"citedness_2y": 16.11,
 "country": "GB",
 "diamond": false,
-"h_index": 238,
+"h_index": 240,
 "hybrid_year": 12,
 "in_doaj": false,
 "issn": [
@@ -13286,7 +13361,7 @@
 "1758-7484"
 ],
 "openalex": "S50631486",
-"works_year": 176
+"works_year": 177
 },
 "jksucis": {
 "access": "open",
@@ -13305,10 +13380,10 @@
 }
 ],
 "apc_source": "doaj",
-"citedness_2y": 11.54,
+"citedness_2y": 11.59,
 "country": "NL",
 "diamond": false,
-"h_index": 138,
+"h_index": 140,
 "hybrid_year": 0,
 "in_doaj": true,
 "issn": [
@@ -13327,10 +13402,10 @@
 }
 ],
 "apc_source": "openalex",
-"citedness_2y": 1.9,
+"citedness_2y": 1.84,
 "country": "NL",
 "diamond": false,
-"h_index": 34,
+"h_index": 35,
 "hybrid_year": 11,
 "in_doaj": false,
 "issn": [
@@ -13349,10 +13424,10 @@
 }
 ],
 "apc_source": "openalex",
-"citedness_2y": 3.27,
+"citedness_2y": 3.3,
 "country": "SG",
 "diamond": false,
-"h_index": 25,
+"h_index": 26,
 "hybrid_year": 12,
 "in_doaj": false,
 "issn": [
@@ -13388,7 +13463,7 @@
 }
 ],
 "apc_source": "openalex",
-"citedness_2y": 2.99,
+"citedness_2y": 3.02,
 "country": "NL",
 "diamond": false,
 "h_index": 108,
@@ -13405,10 +13480,10 @@
 "access": "subscription",
 "apc": [],
 "apc_source": null,
-"citedness_2y": 1.38,
+"citedness_2y": 1.37,
 "country": "SG",
 "diamond": false,
-"h_index": 34,
+"h_index": 33,
 "hybrid_year": 0,
 "in_doaj": false,
 "issn": [
@@ -13440,7 +13515,7 @@
 "access": "open",
 "apc": [],
 "apc_source": null,
-"citedness_2y": 6.59,
+"citedness_2y": 6.61,
 "country": "DK",
 "diamond": false,
 "h_index": 25,
@@ -13457,7 +13532,7 @@
 "access": "open",
 "apc": [],
 "apc_source": null,
-"citedness_2y": 2.98,
+"citedness_2y": 3.02,
 "country": "KR",
 "diamond": false,
 "h_index": 17,
@@ -13478,7 +13553,7 @@
 }
 ],
 "apc_source": "openalex",
-"citedness_2y": 12.25,
+"citedness_2y": 12.27,
 "country": "US",
 "diamond": false,
 "h_index": 155,
@@ -13500,10 +13575,10 @@
 }
 ],
 "apc_source": "openalex",
-"citedness_2y": 3.62,
+"citedness_2y": 3.68,
 "country": "DE",
 "diamond": false,
-"h_index": 52,
+"h_index": 53,
 "hybrid_year": 4,
 "in_doaj": false,
 "issn": [
@@ -13522,10 +13597,10 @@
 }
 ],
 "apc_source": "openalex",
-"citedness_2y": 11.99,
+"citedness_2y": 11.94,
 "country": "GB",
 "diamond": false,
-"h_index": 198,
+"h_index": 199,
 "hybrid_year": 34,
 "in_doaj": false,
 "issn": [
@@ -13564,7 +13639,7 @@
 "citedness_2y": 3.21,
 "country": "US",
 "diamond": false,
-"h_index": 95,
+"h_index": 96,
 "hybrid_year": 39,
 "in_doaj": false,
 "issn": [
@@ -13583,7 +13658,7 @@
 }
 ],
 "apc_source": "openalex",
-"citedness_2y": 5.87,
+"citedness_2y": 5.86,
 "country": "US",
 "diamond": false,
 "h_index": 66,
@@ -13605,7 +13680,7 @@
 }
 ],
 "apc_source": "openalex",
-"citedness_2y": 4.52,
+"citedness_2y": 4.61,
 "country": "US",
 "diamond": false,
 "h_index": 125,
@@ -13622,10 +13697,10 @@
 "access": "hybrid",
 "apc": [],
 "apc_source": null,
-"citedness_2y": 5.31,
+"citedness_2y": 5.41,
 "country": "US",
 "diamond": false,
-"h_index": 64,
+"h_index": 65,
 "hybrid_year": 21,
 "in_doaj": false,
 "issn": [
@@ -13639,10 +13714,10 @@
 "access": "hybrid",
 "apc": [],
 "apc_source": null,
-"citedness_2y": 3.98,
+"citedness_2y": 3.99,
 "country": "US",
 "diamond": false,
-"h_index": 331,
+"h_index": 332,
 "hybrid_year": 22,
 "in_doaj": false,
 "issn": [
@@ -13678,7 +13753,7 @@
 }
 ],
 "apc_source": "openalex",
-"citedness_2y": 5.0,
+"citedness_2y": 5.03,
 "country": "NL",
 "diamond": false,
 "h_index": 94,
@@ -13721,7 +13796,7 @@
 }
 ],
 "apc_source": "openalex",
-"citedness_2y": 6.11,
+"citedness_2y": 6.09,
 "country": "SG",
 "diamond": false,
 "h_index": 45,
@@ -13765,7 +13840,7 @@
 }
 ],
 "apc_source": "openalex",
-"citedness_2y": 7.59,
+"citedness_2y": 7.95,
 "country": "US",
 "diamond": false,
 "h_index": 68,
@@ -13787,7 +13862,7 @@
 }
 ],
 "apc_source": "openalex",
-"citedness_2y": 5.5,
+"citedness_2y": 5.57,
 "country": "NL",
 "diamond": false,
 "h_index": 130,
@@ -13804,7 +13879,7 @@
 "access": "subscription",
 "apc": [],
 "apc_source": null,
-"citedness_2y": 0.91,
+"citedness_2y": 0.89,
 "country": "SG",
 "diamond": false,
 "h_index": 30,
@@ -13826,10 +13901,10 @@
 }
 ],
 "apc_source": "doaj",
-"citedness_2y": 5.42,
+"citedness_2y": 5.47,
 "country": "DE",
 "diamond": false,
-"h_index": 53,
+"h_index": 54,
 "hybrid_year": 0,
 "in_doaj": true,
 "issn": [
@@ -13848,10 +13923,10 @@
 }
 ],
 "apc_source": "openalex",
-"citedness_2y": 4.71,
+"citedness_2y": 4.76,
 "country": "GB",
 "diamond": false,
-"h_index": 77,
+"h_index": 78,
 "hybrid_year": 21,
 "in_doaj": false,
 "issn": [
@@ -13866,10 +13941,10 @@
 "access": "hybrid",
 "apc": [],
 "apc_source": null,
-"citedness_2y": 3.57,
+"citedness_2y": 3.58,
 "country": "GB",
 "diamond": false,
-"h_index": 225,
+"h_index": 226,
 "hybrid_year": 48,
 "in_doaj": false,
 "issn": [
@@ -13883,7 +13958,7 @@
 "access": "hybrid",
 "apc": [],
 "apc_source": null,
-"citedness_2y": 2.98,
+"citedness_2y": 2.99,
 "country": "GB",
 "diamond": false,
 "h_index": 48,
@@ -13906,7 +13981,7 @@
 }
 ],
 "apc_source": "openalex",
-"citedness_2y": 4.08,
+"citedness_2y": 4.17,
 "country": "NL",
 "diamond": false,
 "h_index": 13,
@@ -13928,7 +14003,7 @@
 }
 ],
 "apc_source": "openalex",
-"citedness_2y": 2.42,
+"citedness_2y": 2.41,
 "country": "CN",
 "diamond": false,
 "h_index": 54,
@@ -13945,10 +14020,10 @@
 "access": "open",
 "apc": [],
 "apc_source": "doaj",
-"citedness_2y": 4.42,
+"citedness_2y": 4.43,
 "country": "US",
 "diamond": true,
-"h_index": 154,
+"h_index": 155,
 "hybrid_year": 0,
 "in_doaj": true,
 "issn": [
@@ -13966,7 +14041,7 @@
 }
 ],
 "apc_source": "openalex",
-"citedness_2y": 2.75,
+"citedness_2y": 2.71,
 "country": "NL",
 "diamond": false,
 "h_index": 165,
@@ -13977,16 +14052,16 @@
 "1573-2878"
 ],
 "openalex": "S52430896",
-"works_year": 322
+"works_year": 323
 },
 "jowua": {
 "access": "hybrid",
 "apc": [],
 "apc_source": null,
-"citedness_2y": 6.07,
+"citedness_2y": 6.17,
 "country": "KR",
 "diamond": false,
-"h_index": 31,
+"h_index": 32,
 "hybrid_year": 6,
 "in_doaj": false,
 "issn": [
@@ -13994,7 +14069,7 @@
 "2093-5382"
 ],
 "openalex": "S2738080829",
-"works_year": 179
+"works_year": 176
 },
 "jpdc": {
 "access": "hybrid",
@@ -14005,10 +14080,10 @@
 }
 ],
 "apc_source": "openalex",
-"citedness_2y": 4.74,
+"citedness_2y": 4.72,
 "country": "US",
 "diamond": false,
-"h_index": 153,
+"h_index": 154,
 "hybrid_year": 31,
 "in_doaj": false,
 "issn": [
@@ -14049,10 +14124,10 @@
 }
 ],
 "apc_source": "openalex",
-"citedness_2y": 3.03,
+"citedness_2y": 3.06,
 "country": "NL",
 "diamond": false,
-"h_index": 184,
+"h_index": 185,
 "hybrid_year": 22,
 "in_doaj": false,
 "issn": [
@@ -14079,7 +14154,7 @@
 }
 ],
 "apc_source": "doaj",
-"citedness_2y": 2.66,
+"citedness_2y": 2.71,
 "country": "GB",
 "diamond": false,
 "h_index": 41,
@@ -14090,7 +14165,7 @@
 "1687-9619"
 ],
 "openalex": "S176211327",
-"works_year": 23
+"works_year": 22
 },
 "jrie": {
 "access": "hybrid",
@@ -14101,7 +14176,7 @@
 }
 ],
 "apc_source": "openalex",
-"citedness_2y": 7.64,
+"citedness_2y": 7.67,
 "country": "CH",
 "diamond": false,
 "h_index": 40,
@@ -14159,7 +14234,7 @@
 }
 ],
 "apc_source": "openalex",
-"citedness_2y": 7.46,
+"citedness_2y": 7.5,
 "country": "DE",
 "diamond": false,
 "h_index": 66,
@@ -14181,7 +14256,7 @@
 }
 ],
 "apc_source": "openalex",
-"citedness_2y": 3.48,
+"citedness_2y": 3.49,
 "country": "NL",
 "diamond": false,
 "h_index": 49,
@@ -14203,10 +14278,10 @@
 }
 ],
 "apc_source": "openalex",
-"citedness_2y": 1.32,
+"citedness_2y": 1.33,
 "country": "GB",
 "diamond": false,
-"h_index": 95,
+"h_index": 96,
 "hybrid_year": 40,
 "in_doaj": false,
 "issn": [
@@ -14214,7 +14289,7 @@
 "1687-7268"
 ],
 "openalex": "S96783963",
-"works_year": 41
+"works_year": 40
 },
 "jsa": {
 "access": "hybrid",
@@ -14225,7 +14300,7 @@
 }
 ],
 "apc_source": "openalex",
-"citedness_2y": 7.15,
+"citedness_2y": 7.13,
 "country": "NL",
 "diamond": false,
 "h_index": 96,
@@ -14247,10 +14322,10 @@
 }
 ],
 "apc_source": "openalex",
-"citedness_2y": 17.48,
+"citedness_2y": 17.49,
 "country": "US",
 "diamond": false,
-"h_index": 357,
+"h_index": 358,
 "hybrid_year": 35,
 "in_doaj": false,
 "issn": [
@@ -14269,10 +14344,10 @@
 }
 ],
 "apc_source": "openalex",
-"citedness_2y": 3.99,
+"citedness_2y": 3.98,
 "country": "US",
 "diamond": false,
-"h_index": 48,
+"h_index": 49,
 "hybrid_year": 2,
 "in_doaj": false,
 "issn": [
@@ -14290,7 +14365,7 @@
 }
 ],
 "apc_source": "doaj",
-"citedness_2y": 10.73,
+"citedness_2y": 10.84,
 "country": "CH",
 "diamond": false,
 "h_index": 72,
@@ -14311,7 +14386,7 @@
 }
 ],
 "apc_source": "openalex",
-"citedness_2y": 1.52,
+"citedness_2y": 1.5,
 "country": "GB",
 "diamond": false,
 "h_index": 115,
@@ -14333,7 +14408,7 @@
 }
 ],
 "apc_source": "openalex",
-"citedness_2y": 2.1,
+"citedness_2y": 2.11,
 "country": "GB",
 "diamond": false,
 "h_index": 60,
@@ -14380,7 +14455,7 @@
 "citedness_2y": 2.69,
 "country": "GB",
 "diamond": false,
-"h_index": 111,
+"h_index": 112,
 "hybrid_year": 12,
 "in_doaj": false,
 "issn": [
@@ -14399,7 +14474,7 @@
 }
 ],
 "apc_source": "openalex",
-"citedness_2y": 7.91,
+"citedness_2y": 7.96,
 "country": "NL",
 "diamond": false,
 "h_index": 194,
@@ -14424,7 +14499,7 @@
 "citedness_2y": 6.3,
 "country": "US",
 "diamond": false,
-"h_index": 319,
+"h_index": 320,
 "hybrid_year": 20,
 "in_doaj": false,
 "issn": [
@@ -14438,7 +14513,7 @@
 "access": "open",
 "apc": [],
 "apc_source": "doaj",
-"citedness_2y": 19.97,
+"citedness_2y": 19.99,
 "country": "US",
 "diamond": true,
 "h_index": 241,
@@ -14459,10 +14534,10 @@
 }
 ],
 "apc_source": "openalex",
-"citedness_2y": 8.36,
+"citedness_2y": 8.37,
 "country": "US",
 "diamond": false,
-"h_index": 188,
+"h_index": 189,
 "hybrid_year": 10,
 "in_doaj": false,
 "issn": [
@@ -14481,7 +14556,7 @@
 }
 ],
 "apc_source": "openalex",
-"citedness_2y": 1.22,
+"citedness_2y": 1.19,
 "country": "US",
 "diamond": false,
 "h_index": 153,
@@ -14503,7 +14578,7 @@
 }
 ],
 "apc_source": "doaj",
-"citedness_2y": 10.98,
+"citedness_2y": 11.04,
 "country": "CH",
 "diamond": false,
 "h_index": 103,
@@ -14519,7 +14594,7 @@
 "access": "open",
 "apc": [],
 "apc_source": "doaj",
-"citedness_2y": 2.11,
+"citedness_2y": 2.14,
 "country": "AT",
 "diamond": true,
 "h_index": 55,
@@ -14536,7 +14611,7 @@
 "access": "subscription",
 "apc": [],
 "apc_source": null,
-"citedness_2y": 4.09,
+"citedness_2y": 4.07,
 "country": "US",
 "diamond": false,
 "h_index": 66,
@@ -14552,7 +14627,7 @@
 "access": "subscription",
 "apc": [],
 "apc_source": null,
-"citedness_2y": 4.54,
+"citedness_2y": 4.57,
 "country": "GB",
 "diamond": false,
 "h_index": 18,
@@ -14574,10 +14649,10 @@
 }
 ],
 "apc_source": "openalex",
-"citedness_2y": 4.16,
+"citedness_2y": 4.44,
 "country": "GB",
 "diamond": false,
-"h_index": 60,
+"h_index": 59,
 "hybrid_year": 14,
 "in_doaj": false,
 "issn": [
@@ -14585,7 +14660,7 @@
 "1546-427X"
 ],
 "openalex": "S100062975",
-"works_year": 93
+"works_year": 87
 },
 "jvcir": {
 "access": "hybrid",
@@ -14596,10 +14671,10 @@
 }
 ],
 "apc_source": "openalex",
-"citedness_2y": 3.79,
+"citedness_2y": 3.88,
 "country": "US",
 "diamond": false,
-"h_index": 120,
+"h_index": 122,
 "hybrid_year": 9,
 "in_doaj": false,
 "issn": [
@@ -14635,7 +14710,7 @@
 "access": "open",
 "apc": [],
 "apc_source": null,
-"citedness_2y": 4.81,
+"citedness_2y": 4.82,
 "country": "DK",
 "diamond": false,
 "h_index": 38,
@@ -14657,10 +14732,10 @@
 }
 ],
 "apc_source": "openalex",
-"citedness_2y": 4.69,
+"citedness_2y": 4.7,
 "country": "CN",
 "diamond": false,
-"h_index": 63,
+"h_index": 64,
 "hybrid_year": 2,
 "in_doaj": false,
 "issn": [
@@ -14679,10 +14754,10 @@
 }
 ],
 "apc_source": "openalex",
-"citedness_2y": 6.77,
+"citedness_2y": 6.79,
 "country": "GB",
 "diamond": false,
-"h_index": 137,
+"h_index": 138,
 "hybrid_year": 57,
 "in_doaj": false,
 "issn": [
@@ -14701,10 +14776,10 @@
 }
 ],
 "apc_source": "openalex",
-"citedness_2y": 10.52,
+"citedness_2y": 10.54,
 "country": "NL",
 "diamond": false,
-"h_index": 240,
+"h_index": 241,
 "hybrid_year": 221,
 "in_doaj": false,
 "issn": [
@@ -14723,7 +14798,7 @@
 }
 ],
 "apc_source": "openalex",
-"citedness_2y": 2.44,
+"citedness_2y": 2.46,
 "country": "NL",
 "diamond": false,
 "h_index": 32,
@@ -14745,7 +14820,7 @@
 }
 ],
 "apc_source": "openalex",
-"citedness_2y": 4.12,
+"citedness_2y": 4.18,
 "country": null,
 "diamond": false,
 "h_index": 60,
@@ -14762,7 +14837,7 @@
 "access": "hybrid",
 "apc": [],
 "apc_source": null,
-"citedness_2y": 6.19,
+"citedness_2y": 6.2,
 "country": "GB",
 "diamond": false,
 "h_index": 102,
@@ -14823,24 +14898,24 @@
 }
 ],
 "apc_source": "openalex",
-"citedness_2y": 5.51,
+"citedness_2y": 5.52,
 "country": "US",
 "diamond": false,
-"h_index": 188,
-"hybrid_year": 47,
+"h_index": 189,
+"hybrid_year": 48,
 "in_doaj": false,
 "issn": [
 "1545-598X",
 "1558-0571"
 ],
 "openalex": "S126920919",
-"works_year": 901
+"works_year": 902
 },
 "lht": {
 "access": "unknown",
 "apc": [],
 "apc_source": null,
-"citedness_2y": 6.54,
+"citedness_2y": 6.58,
 "country": "GB",
 "diamond": false,
 "h_index": 87,
@@ -14857,7 +14932,7 @@
 "access": "hybrid",
 "apc": [],
 "apc_source": null,
-"citedness_2y": 0.94,
+"citedness_2y": 0.93,
 "country": "US",
 "diamond": false,
 "h_index": 60,
@@ -14874,10 +14949,10 @@
 "access": "open",
 "apc": [],
 "apc_source": "doaj",
-"citedness_2y": 1.92,
+"citedness_2y": 1.98,
 "country": "DE",
 "diamond": true,
-"h_index": 63,
+"h_index": 64,
 "hybrid_year": 0,
 "in_doaj": true,
 "issn": [
@@ -14898,7 +14973,7 @@
 "citedness_2y": 1.29,
 "country": "GB",
 "diamond": false,
-"h_index": 88,
+"h_index": 89,
 "hybrid_year": 26,
 "in_doaj": false,
 "issn": [
@@ -14917,7 +14992,7 @@
 }
 ],
 "apc_source": "openalex",
-"citedness_2y": 5.72,
+"citedness_2y": 6.12,
 "country": "GB",
 "diamond": false,
 "h_index": 74,
@@ -14928,7 +15003,7 @@
 "1741-4857"
 ],
 "openalex": "S29676049",
-"works_year": 60
+"works_year": 56
 },
 "lre": {
 "access": "hybrid",
@@ -14939,10 +15014,10 @@
 }
 ],
 "apc_source": "openalex",
-"citedness_2y": 5.24,
+"citedness_2y": 5.3,
 "country": null,
 "diamond": false,
-"h_index": 90,
+"h_index": 91,
 "hybrid_year": 32,
 "in_doaj": false,
 "issn": [
@@ -15007,7 +15082,7 @@
 "citedness_2y": 1.91,
 "country": "US",
 "diamond": false,
-"h_index": 151,
+"h_index": 152,
 "hybrid_year": 40,
 "in_doaj": false,
 "issn": [
@@ -15026,7 +15101,7 @@
 }
 ],
 "apc_source": "doaj",
-"citedness_2y": 18.0,
+"citedness_2y": 18.05,
 "country": "CH",
 "diamond": false,
 "h_index": 69,
@@ -15064,10 +15139,10 @@
 "access": "subscription",
 "apc": [],
 "apc_source": null,
-"citedness_2y": 9.54,
+"citedness_2y": 10.47,
 "country": "US",
 "diamond": false,
-"h_index": 532,
+"h_index": 533,
 "hybrid_year": 1,
 "in_doaj": false,
 "issn": [
@@ -15075,7 +15150,7 @@
 "1526-5501"
 ],
 "openalex": "S33323087",
-"works_year": 449
+"works_year": 520
 },
 "maple": {
 "access": "open",
@@ -15102,10 +15177,10 @@
 }
 ],
 "apc_source": "openalex",
-"citedness_2y": 4.75,
+"citedness_2y": 4.77,
 "country": "DE",
 "diamond": false,
-"h_index": 165,
+"h_index": 164,
 "hybrid_year": 48,
 "in_doaj": false,
 "issn": [
@@ -15124,7 +15199,7 @@
 }
 ],
 "apc_source": "openalex",
-"citedness_2y": 4.33,
+"citedness_2y": 4.35,
 "country": "NL",
 "diamond": false,
 "h_index": 132,
@@ -15146,7 +15221,7 @@
 }
 ],
 "apc_source": "doaj",
-"citedness_2y": 9.52,
+"citedness_2y": 9.6,
 "country": "CH",
 "diamond": false,
 "h_index": 27,
@@ -15167,7 +15242,7 @@
 }
 ],
 "apc_source": "doaj",
-"citedness_2y": 3.76,
+"citedness_2y": 3.71,
 "country": "CH",
 "diamond": false,
 "h_index": 19,
@@ -15188,10 +15263,10 @@
 }
 ],
 "apc_source": "openalex",
-"citedness_2y": 3.83,
+"citedness_2y": 3.85,
 "country": "DE",
 "diamond": false,
-"h_index": 51,
+"h_index": 52,
 "hybrid_year": 8,
 "in_doaj": false,
 "issn": [
@@ -15205,7 +15280,7 @@
 "access": "open",
 "apc": [],
 "apc_source": null,
-"citedness_2y": 1.61,
+"citedness_2y": 1.62,
 "country": "US",
 "diamond": false,
 "h_index": 18,
@@ -15226,10 +15301,10 @@
 }
 ],
 "apc_source": "openalex",
-"citedness_2y": 21.94,
+"citedness_2y": 22.0,
 "country": "GB",
 "diamond": false,
-"h_index": 248,
+"h_index": 250,
 "hybrid_year": 135,
 "in_doaj": false,
 "issn": [
@@ -15249,7 +15324,7 @@
 }
 ],
 "apc_source": "openalex",
-"citedness_2y": 3.03,
+"citedness_2y": 3.05,
 "country": "US",
 "diamond": false,
 "h_index": 147,
@@ -15271,7 +15346,7 @@
 }
 ],
 "apc_source": "openalex",
-"citedness_2y": 1.16,
+"citedness_2y": 1.2,
 "country": "DE",
 "diamond": false,
 "h_index": 35,
@@ -15301,10 +15376,10 @@
 }
 ],
 "apc_source": "doaj",
-"citedness_2y": 9.9,
+"citedness_2y": 9.95,
 "country": "GB",
 "diamond": false,
-"h_index": 162,
+"h_index": 163,
 "hybrid_year": 0,
 "in_doaj": true,
 "issn": [
@@ -15325,7 +15400,7 @@
 "citedness_2y": 0.64,
 "country": "GB",
 "diamond": false,
-"h_index": 72,
+"h_index": 73,
 "hybrid_year": 16,
 "in_doaj": false,
 "issn": [
@@ -15333,24 +15408,24 @@
 "1875-905X"
 ],
 "openalex": "S152111507",
-"works_year": 17
+"works_year": 16
 },
 "misq": {
 "access": "hybrid",
 "apc": [],
 "apc_source": null,
-"citedness_2y": 11.56,
+"citedness_2y": 12.29,
 "country": "US",
 "diamond": false,
-"h_index": 405,
-"hybrid_year": 9,
+"h_index": 406,
+"hybrid_year": 11,
 "in_doaj": false,
 "issn": [
 "0276-7783",
 "2162-9730"
 ],
 "openalex": "S57293258",
-"works_year": 65
+"works_year": 66
 },
 "misqe": {
 "access": "unknown",
@@ -15391,10 +15466,10 @@
 "access": "subscription",
 "apc": [],
 "apc_source": null,
-"citedness_2y": 8.01,
+"citedness_2y": 8.47,
 "country": "US",
 "diamond": false,
-"h_index": 262,
+"h_index": 263,
 "hybrid_year": 0,
 "in_doaj": false,
 "issn": [
@@ -15402,7 +15477,7 @@
 "1526-548X"
 ],
 "openalex": "S163534328",
-"works_year": 66
+"works_year": 70
 },
 "ml": {
 "access": "hybrid",
@@ -15413,10 +15488,10 @@
 }
 ],
 "apc_source": "openalex",
-"citedness_2y": 9.23,
+"citedness_2y": 9.29,
 "country": "NL",
 "diamond": false,
-"h_index": 268,
+"h_index": 269,
 "hybrid_year": 143,
 "in_doaj": false,
 "issn": [
@@ -15435,10 +15510,10 @@
 }
 ],
 "apc_source": "openalex",
-"citedness_2y": 4.74,
+"citedness_2y": 4.75,
 "country": "DE",
 "diamond": false,
-"h_index": 94,
+"h_index": 95,
 "hybrid_year": 18,
 "in_doaj": false,
 "issn": [
@@ -15465,10 +15540,10 @@
 }
 ],
 "apc_source": "doaj",
-"citedness_2y": 7.0,
+"citedness_2y": 7.02,
 "country": "GB",
 "diamond": false,
-"h_index": 78,
+"h_index": 79,
 "hybrid_year": 0,
 "in_doaj": true,
 "issn": [
@@ -15484,7 +15559,7 @@
 "citedness_2y": 2.06,
 "country": "LT",
 "diamond": true,
-"h_index": 37,
+"h_index": 38,
 "hybrid_year": 0,
 "in_doaj": true,
 "issn": [
@@ -15537,18 +15612,18 @@
 "access": "hybrid",
 "apc": [],
 "apc_source": null,
-"citedness_2y": 3.18,
+"citedness_2y": 3.3,
 "country": "US",
 "diamond": false,
-"h_index": 239,
-"hybrid_year": 7,
+"h_index": 238,
+"hybrid_year": 6,
 "in_doaj": false,
 "issn": [
 "0025-5718",
 "1088-6842"
 ],
 "openalex": "S102439543",
-"works_year": 128
+"works_year": 122
 },
 "monet": {
 "access": "hybrid",
@@ -15559,7 +15634,7 @@
 }
 ],
 "apc_source": "openalex",
-"citedness_2y": 3.15,
+"citedness_2y": 3.16,
 "country": "NL",
 "diamond": false,
 "h_index": 125,
@@ -15576,10 +15651,10 @@
 "access": "subscription",
 "apc": [],
 "apc_source": null,
-"citedness_2y": 4.08,
+"citedness_2y": 4.06,
 "country": "US",
 "diamond": false,
-"h_index": 186,
+"h_index": 187,
 "hybrid_year": 0,
 "in_doaj": false,
 "issn": [
@@ -15587,7 +15662,7 @@
 "1526-5471"
 ],
 "openalex": "S55826652",
-"works_year": 125
+"works_year": 126
 },
 "mp": {
 "access": "hybrid",
@@ -15601,7 +15676,7 @@
 "citedness_2y": 4.89,
 "country": "DE",
 "diamond": false,
-"h_index": 268,
+"h_index": 269,
 "hybrid_year": 71,
 "in_doaj": false,
 "issn": [
@@ -15620,7 +15695,7 @@
 }
 ],
 "apc_source": "openalex",
-"citedness_2y": 10.51,
+"citedness_2y": 10.59,
 "country": "DE",
 "diamond": false,
 "h_index": 70,
@@ -15659,7 +15734,7 @@
 "access": "subscription",
 "apc": [],
 "apc_source": null,
-"citedness_2y": 6.86,
+"citedness_2y": 7.28,
 "country": "US",
 "diamond": false,
 "h_index": 166,
@@ -15671,7 +15746,7 @@
 "1526-5498"
 ],
 "openalex": "S81410195",
-"works_year": 122
+"works_year": 138
 },
 "mss": {
 "access": "hybrid",
@@ -15682,7 +15757,7 @@
 }
 ],
 "apc_source": "openalex",
-"citedness_2y": 1.02,
+"citedness_2y": 1.07,
 "country": "NL",
 "diamond": false,
 "h_index": 84,
@@ -15693,7 +15768,7 @@
 "1879-3118"
 ],
 "openalex": "S149064342",
-"works_year": 69
+"works_year": 70
 },
 "mssp": {
 "access": "unknown",
@@ -15726,10 +15801,10 @@
 }
 ],
 "apc_source": "openalex",
-"citedness_2y": 6.12,
+"citedness_2y": 6.14,
 "country": "US",
 "diamond": false,
-"h_index": 180,
+"h_index": 181,
 "hybrid_year": 80,
 "in_doaj": false,
 "issn": [
@@ -15737,7 +15812,7 @@
 "1573-7721"
 ],
 "openalex": "S110206669",
-"works_year": 607
+"works_year": 609
 },
 "mti": {
 "access": "open",
@@ -15748,7 +15823,7 @@
 }
 ],
 "apc_source": "doaj",
-"citedness_2y": 7.8,
+"citedness_2y": 7.86,
 "country": "CH",
 "diamond": false,
 "h_index": 69,
@@ -15805,7 +15880,7 @@
 }
 ],
 "apc_source": "openalex",
-"citedness_2y": 2.88,
+"citedness_2y": 2.89,
 "country": "NL",
 "diamond": false,
 "h_index": 99,
@@ -15827,10 +15902,10 @@
 }
 ],
 "apc_source": "doaj",
-"citedness_2y": 17.94,
+"citedness_2y": 17.96,
 "country": "GB",
 "diamond": false,
-"h_index": 907,
+"h_index": 910,
 "hybrid_year": 0,
 "in_doaj": true,
 "issn": [
@@ -15850,10 +15925,10 @@
 }
 ],
 "apc_source": "openalex",
-"citedness_2y": 36.13,
+"citedness_2y": 36.19,
 "country": "GB",
 "diamond": false,
-"h_index": 187,
+"h_index": 189,
 "hybrid_year": 63,
 "in_doaj": false,
 "issn": [
@@ -15893,10 +15968,10 @@
 }
 ],
 "apc_source": "openalex",
-"citedness_2y": 7.1,
+"citedness_2y": 7.14,
 "country": "GB",
 "diamond": false,
-"h_index": 211,
+"h_index": 213,
 "hybrid_year": 218,
 "in_doaj": false,
 "issn": [
@@ -15915,10 +15990,10 @@
 }
 ],
 "apc_source": "openalex",
-"citedness_2y": 12.72,
+"citedness_2y": 12.75,
 "country": "US",
 "diamond": false,
-"h_index": 92,
+"h_index": 93,
 "hybrid_year": 29,
 "in_doaj": false,
 "issn": [
@@ -15931,10 +16006,10 @@
 "access": "hybrid",
 "apc": [],
 "apc_source": null,
-"citedness_2y": 4.24,
+"citedness_2y": 4.23,
 "country": "US",
 "diamond": false,
-"h_index": 265,
+"h_index": 266,
 "hybrid_year": 12,
 "in_doaj": false,
 "issn": [
@@ -15975,18 +16050,18 @@
 }
 ],
 "apc_source": "openalex",
-"citedness_2y": 2.13,
+"citedness_2y": 2.16,
 "country": "US",
 "diamond": false,
 "h_index": 41,
-"hybrid_year": 22,
+"hybrid_year": 23,
 "in_doaj": false,
 "issn": [
 "2050-1242",
 "2050-1250"
 ],
 "openalex": "S2530642067",
-"works_year": 22
+"works_year": 23
 },
 "network": {
 "access": "hybrid",
@@ -15997,10 +16072,10 @@
 }
 ],
 "apc_source": "openalex",
-"citedness_2y": 9.12,
+"citedness_2y": 9.16,
 "country": "US",
 "diamond": false,
-"h_index": 200,
+"h_index": 201,
 "hybrid_year": 20,
 "in_doaj": false,
 "issn": [
@@ -16019,7 +16094,7 @@
 }
 ],
 "apc_source": "openalex",
-"citedness_2y": 2.19,
+"citedness_2y": 2.45,
 "country": "US",
 "diamond": false,
 "h_index": 146,
@@ -16030,7 +16105,7 @@
 "1097-0037"
 ],
 "openalex": "S191798613",
-"works_year": 64
+"works_year": 57
 },
 "neuroimage": {
 "access": "open",
@@ -16041,10 +16116,10 @@
 }
 ],
 "apc_source": "doaj",
-"citedness_2y": 6.98,
+"citedness_2y": 7.0,
 "country": "US",
 "diamond": false,
-"h_index": 563,
+"h_index": 565,
 "hybrid_year": 0,
 "in_doaj": true,
 "issn": [
@@ -16071,7 +16146,7 @@
 }
 ],
 "apc_source": "doaj",
-"citedness_2y": 4.74,
+"citedness_2y": 4.73,
 "country": "GB",
 "diamond": false,
 "h_index": 36,
@@ -16092,7 +16167,7 @@
 }
 ],
 "apc_source": "openalex",
-"citedness_2y": 0.17,
+"citedness_2y": 0.16,
 "country": "DE",
 "diamond": false,
 "h_index": 14,
@@ -16114,7 +16189,7 @@
 }
 ],
 "apc_source": "openalex",
-"citedness_2y": 4.08,
+"citedness_2y": 4.07,
 "country": "JP",
 "diamond": false,
 "h_index": 65,
@@ -16131,10 +16206,10 @@
 "access": "open",
 "apc": [],
 "apc_source": null,
-"citedness_2y": 2.34,
+"citedness_2y": 2.35,
 "country": "US",
 "diamond": false,
-"h_index": 56,
+"h_index": 57,
 "hybrid_year": 0,
 "in_doaj": false,
 "issn": [
@@ -16153,7 +16228,7 @@
 }
 ],
 "apc_source": "openalex",
-"citedness_2y": 3.94,
+"citedness_2y": 3.95,
 "country": "US",
 "diamond": false,
 "h_index": 87,
@@ -16175,7 +16250,7 @@
 }
 ],
 "apc_source": "openalex",
-"citedness_2y": 1.73,
+"citedness_2y": 1.88,
 "country": "GB",
 "diamond": false,
 "h_index": 80,
@@ -16186,13 +16261,13 @@
 "1099-1506"
 ],
 "openalex": "S60324941",
-"works_year": 69
+"works_year": 63
 },
 "nle": {
 "access": "unknown",
 "apc": [],
 "apc_source": null,
-"citedness_2y": 5.38,
+"citedness_2y": 5.42,
 "country": "GB",
 "diamond": false,
 "h_index": 96,
@@ -16214,7 +16289,7 @@
 }
 ],
 "apc_source": "doaj",
-"citedness_2y": 19.36,
+"citedness_2y": 19.45,
 "country": null,
 "diamond": false,
 "h_index": 41,
@@ -16252,7 +16327,7 @@
 "access": "subscription",
 "apc": [],
 "apc_source": null,
-"citedness_2y": 1.11,
+"citedness_2y": 1.12,
 "country": "SG",
 "diamond": false,
 "h_index": 34,
@@ -16263,7 +16338,7 @@
 "1793-7027"
 ],
 "openalex": "S135331755",
-"works_year": 109
+"works_year": 110
 },
 "nms": {
 "access": "hybrid",
@@ -16274,10 +16349,10 @@
 }
 ],
 "apc_source": "openalex",
-"citedness_2y": 8.24,
+"citedness_2y": 8.11,
 "country": "GB",
 "diamond": false,
-"h_index": 258,
+"h_index": 259,
 "hybrid_year": 150,
 "in_doaj": false,
 "issn": [
@@ -16296,10 +16371,10 @@
 }
 ],
 "apc_source": "openalex",
-"citedness_2y": 9.29,
+"citedness_2y": 9.3,
 "country": "GB",
 "diamond": false,
-"h_index": 268,
+"h_index": 269,
 "hybrid_year": 129,
 "in_doaj": false,
 "issn": [
@@ -16326,10 +16401,10 @@
 }
 ],
 "apc_source": "doaj",
-"citedness_2y": 27.99,
+"citedness_2y": 28.04,
 "country": "US",
 "diamond": false,
-"h_index": 197,
+"h_index": 198,
 "hybrid_year": 0,
 "in_doaj": true,
 "issn": [
@@ -16342,12 +16417,12 @@
 "access": "hybrid",
 "apc": [
 {
-"amount": 3090,
+"amount": 3190,
 "currency": "USD"
 }
 ],
 "apc_source": "openalex",
-"citedness_2y": 4.2,
+"citedness_2y": 4.21,
 "country": "NL",
 "diamond": false,
 "h_index": 94,
@@ -16381,10 +16456,10 @@
 "access": "hybrid",
 "apc": [],
 "apc_source": null,
-"citedness_2y": 4.85,
+"citedness_2y": 4.86,
 "country": "GB",
 "diamond": false,
-"h_index": 32,
+"h_index": 33,
 "hybrid_year": 5,
 "in_doaj": false,
 "issn": [
@@ -16398,7 +16473,7 @@
 "access": "hybrid",
 "apc": [],
 "apc_source": null,
-"citedness_2y": 6.79,
+"citedness_2y": 6.78,
 "country": "GB",
 "diamond": false,
 "h_index": 116,
@@ -16420,7 +16495,7 @@
 }
 ],
 "apc_source": "doaj",
-"citedness_2y": 2.72,
+"citedness_2y": 2.74,
 "country": "US",
 "diamond": false,
 "h_index": 26,
@@ -16441,10 +16516,10 @@
 }
 ],
 "apc_source": "doaj",
-"citedness_2y": 10.97,
+"citedness_2y": 11.04,
 "country": "US",
 "diamond": false,
-"h_index": 45,
+"h_index": 46,
 "hybrid_year": 0,
 "in_doaj": true,
 "issn": [
@@ -16462,10 +16537,10 @@
 }
 ],
 "apc_source": "doaj",
-"citedness_2y": 10.48,
+"citedness_2y": 10.52,
 "country": "US",
 "diamond": false,
-"h_index": 95,
+"h_index": 96,
 "hybrid_year": 0,
 "in_doaj": true,
 "issn": [
@@ -16483,7 +16558,7 @@
 }
 ],
 "apc_source": "openalex",
-"citedness_2y": 1.85,
+"citedness_2y": 1.87,
 "country": "CH",
 "diamond": false,
 "h_index": 71,
@@ -16500,7 +16575,7 @@
 "access": "hybrid",
 "apc": [],
 "apc_source": null,
-"citedness_2y": 2.75,
+"citedness_2y": 2.78,
 "country": "GB",
 "diamond": false,
 "h_index": 99,
@@ -16523,7 +16598,7 @@
 }
 ],
 "apc_source": "openalex",
-"citedness_2y": 4.76,
+"citedness_2y": 4.82,
 "country": "DE",
 "diamond": false,
 "h_index": 58,
@@ -16543,7 +16618,7 @@
 "citedness_2y": 1.88,
 "country": "PL",
 "diamond": true,
-"h_index": 17,
+"h_index": 18,
 "hybrid_year": 0,
 "in_doaj": true,
 "issn": [
@@ -16588,7 +16663,7 @@
 "citedness_2y": 3.5,
 "country": "CH",
 "diamond": false,
-"h_index": 33,
+"h_index": 32,
 "hybrid_year": 24,
 "in_doaj": false,
 "issn": [
@@ -16628,10 +16703,10 @@
 }
 ],
 "apc_source": "openalex",
-"citedness_2y": 3.75,
+"citedness_2y": 3.79,
 "country": "DE",
 "diamond": false,
-"h_index": 111,
+"h_index": 113,
 "hybrid_year": 31,
 "in_doaj": false,
 "issn": [
@@ -16650,10 +16725,10 @@
 }
 ],
 "apc_source": "openalex",
-"citedness_2y": 8.27,
+"citedness_2y": 8.12,
 "country": "NL",
 "diamond": false,
-"h_index": 46,
+"h_index": 47,
 "hybrid_year": 19,
 "in_doaj": false,
 "issn": [
@@ -16671,7 +16746,7 @@
 }
 ],
 "apc_source": "openalex",
-"citedness_2y": 3.68,
+"citedness_2y": 3.7,
 "country": "GB",
 "diamond": false,
 "h_index": 82,
@@ -16704,7 +16779,7 @@
 "access": "hybrid",
 "apc": [],
 "apc_source": null,
-"citedness_2y": 9.06,
+"citedness_2y": 9.12,
 "country": "US",
 "diamond": false,
 "h_index": 143,
@@ -16720,10 +16795,10 @@
 "access": "hybrid",
 "apc": [],
 "apc_source": null,
-"citedness_2y": 8.84,
+"citedness_2y": 8.85,
 "country": "US",
 "diamond": false,
-"h_index": 53,
+"h_index": 54,
 "hybrid_year": 183,
 "in_doaj": false,
 "issn": [
@@ -16736,7 +16811,7 @@
 "access": "hybrid",
 "apc": [],
 "apc_source": null,
-"citedness_2y": 5.71,
+"citedness_2y": 5.75,
 "country": "US",
 "diamond": false,
 "h_index": 18,
@@ -16752,7 +16827,7 @@
 "access": "open",
 "apc": [],
 "apc_source": null,
-"citedness_2y": 6.64,
+"citedness_2y": 6.68,
 "country": "US",
 "diamond": false,
 "h_index": 102,
@@ -16768,10 +16843,10 @@
 "access": "hybrid",
 "apc": [],
 "apc_source": null,
-"citedness_2y": 17.59,
+"citedness_2y": 17.67,
 "country": "US",
 "diamond": false,
-"h_index": 53,
+"h_index": 54,
 "hybrid_year": 181,
 "in_doaj": false,
 "issn": [
@@ -16789,7 +16864,7 @@
 }
 ],
 "apc_source": "openalex",
-"citedness_2y": 6.16,
+"citedness_2y": 6.24,
 "country": "DE",
 "diamond": false,
 "h_index": 43,
@@ -16825,10 +16900,10 @@
 }
 ],
 "apc_source": "openalex",
-"citedness_2y": 28.89,
+"citedness_2y": 28.97,
 "country": "US",
 "diamond": false,
-"h_index": 605,
+"h_index": 606,
 "hybrid_year": 43,
 "in_doaj": false,
 "issn": [
@@ -16848,7 +16923,7 @@
 }
 ],
 "apc_source": "doaj",
-"citedness_2y": 17.2,
+"citedness_2y": 17.16,
 "country": "US",
 "diamond": false,
 "h_index": 100,
@@ -16864,7 +16939,7 @@
 "access": "subscription",
 "apc": [],
 "apc_source": null,
-"citedness_2y": 1.44,
+"citedness_2y": 1.45,
 "country": "RU",
 "diamond": false,
 "h_index": 32,
@@ -16901,7 +16976,7 @@
 }
 ],
 "apc_source": "openalex",
-"citedness_2y": 2.44,
+"citedness_2y": 2.46,
 "country": "NL",
 "diamond": false,
 "h_index": 98,
@@ -16923,10 +16998,10 @@
 }
 ],
 "apc_source": "doaj",
-"citedness_2y": 6.23,
+"citedness_2y": 6.25,
 "country": "US",
 "diamond": false,
-"h_index": 103,
+"h_index": 105,
 "hybrid_year": 0,
 "in_doaj": true,
 "issn": [
@@ -16944,7 +17019,7 @@
 }
 ],
 "apc_source": "openalex",
-"citedness_2y": 5.55,
+"citedness_2y": 5.52,
 "country": "NL",
 "diamond": false,
 "h_index": 103,
@@ -16966,7 +17041,7 @@
 }
 ],
 "apc_source": "doaj",
-"citedness_2y": 3.41,
+"citedness_2y": 3.45,
 "country": "BE",
 "diamond": false,
 "h_index": 33,
@@ -17009,7 +17084,7 @@
 }
 ],
 "apc_source": "openalex",
-"citedness_2y": 18.25,
+"citedness_2y": 18.33,
 "country": "US",
 "diamond": false,
 "h_index": 497,
@@ -17031,7 +17106,7 @@
 }
 ],
 "apc_source": "doaj",
-"citedness_2y": 5.4,
+"citedness_2y": 5.42,
 "country": "US",
 "diamond": false,
 "h_index": 306,
@@ -17075,10 +17150,10 @@
 }
 ],
 "apc_source": "openalex",
-"citedness_2y": 4.62,
+"citedness_2y": 4.66,
 "country": "NL",
 "diamond": false,
-"h_index": 72,
+"h_index": 73,
 "hybrid_year": 13,
 "in_doaj": false,
 "issn": [
@@ -17092,10 +17167,10 @@
 "access": "hybrid",
 "apc": [],
 "apc_source": null,
-"citedness_2y": 6.17,
+"citedness_2y": 6.19,
 "country": "US",
 "diamond": false,
-"h_index": 52,
+"h_index": 53,
 "hybrid_year": 19,
 "in_doaj": false,
 "issn": [
@@ -17108,7 +17183,7 @@
 "access": "hybrid",
 "apc": [],
 "apc_source": null,
-"citedness_2y": 6.37,
+"citedness_2y": 6.47,
 "country": "US",
 "diamond": false,
 "h_index": 88,
@@ -17129,7 +17204,7 @@
 }
 ],
 "apc_source": "openalex",
-"citedness_2y": 5.49,
+"citedness_2y": 5.51,
 "country": "US",
 "diamond": false,
 "h_index": 75,
@@ -17140,7 +17215,7 @@
 "1936-6450"
 ],
 "openalex": "S177487720",
-"works_year": 306
+"works_year": 307
 },
 "pr": {
 "access": "hybrid",
@@ -17151,10 +17226,10 @@
 }
 ],
 "apc_source": "openalex",
-"citedness_2y": 12.03,
+"citedness_2y": 12.06,
 "country": "GB",
 "diamond": false,
-"h_index": 320,
+"h_index": 322,
 "hybrid_year": 146,
 "in_doaj": false,
 "issn": [
@@ -17176,7 +17251,7 @@
 "citedness_2y": 4.77,
 "country": "NL",
 "diamond": false,
-"h_index": 240,
+"h_index": 241,
 "hybrid_year": 70,
 "in_doaj": false,
 "issn": [
@@ -17190,7 +17265,7 @@
 "access": "open",
 "apc": [],
 "apc_source": "curated",
-"citedness_2y": 1.88,
+"citedness_2y": 2.38,
 "country": "US",
 "diamond": true,
 "h_index": 18,
@@ -17204,7 +17279,7 @@
 "checked": "2026-11-23",
 "url": "https://programming-journal.org/"
 },
-"works_year": 34
+"works_year": 32
 },
 "publications": {
 "access": "open",
@@ -17215,7 +17290,7 @@
 }
 ],
 "apc_source": "doaj",
-"citedness_2y": 9.31,
+"citedness_2y": 9.34,
 "country": "CH",
 "diamond": false,
 "h_index": 53,
@@ -17236,10 +17311,10 @@
 }
 ],
 "apc_source": "openalex",
-"citedness_2y": 6.37,
+"citedness_2y": 6.4,
 "country": "DE",
 "diamond": false,
-"h_index": 55,
+"h_index": 56,
 "hybrid_year": 10,
 "in_doaj": false,
 "issn": [
@@ -17258,10 +17333,10 @@
 }
 ],
 "apc_source": "openalex",
-"citedness_2y": 4.63,
+"citedness_2y": 4.64,
 "country": "GB",
 "diamond": false,
-"h_index": 138,
+"h_index": 139,
 "hybrid_year": 1,
 "in_doaj": false,
 "issn": [
@@ -17275,10 +17350,10 @@
 "access": "open",
 "apc": [],
 "apc_source": "curated",
-"citedness_2y": 9.86,
+"citedness_2y": 9.9,
 "country": "US",
 "diamond": true,
-"h_index": 225,
+"h_index": 226,
 "hybrid_year": 0,
 "in_doaj": false,
 "issn": [
@@ -17303,7 +17378,7 @@
 "citedness_2y": 3.19,
 "country": "NL",
 "diamond": false,
-"h_index": 102,
+"h_index": 103,
 "hybrid_year": 51,
 "in_doaj": false,
 "issn": [
@@ -17322,7 +17397,7 @@
 }
 ],
 "apc_source": "openalex",
-"citedness_2y": 9.98,
+"citedness_2y": 10.01,
 "country": "CH",
 "diamond": false,
 "h_index": 50,
@@ -17344,18 +17419,18 @@
 }
 ],
 "apc_source": "openalex",
-"citedness_2y": 3.24,
+"citedness_2y": 3.34,
 "country": "GB",
 "diamond": false,
 "h_index": 96,
-"hybrid_year": 36,
+"hybrid_year": 37,
 "in_doaj": false,
 "issn": [
 "0748-8017",
 "1099-1638"
 ],
 "openalex": "S165633816",
-"works_year": 260
+"works_year": 252
 },
 "qss": {
 "access": "open",
@@ -17366,7 +17441,7 @@
 }
 ],
 "apc_source": "doaj",
-"citedness_2y": 9.44,
+"citedness_2y": 9.49,
 "country": "US",
 "diamond": false,
 "h_index": 58,
@@ -17395,7 +17470,7 @@
 }
 ],
 "apc_source": "doaj",
-"citedness_2y": 2.83,
+"citedness_2y": 3.1,
 "country": "CN",
 "diamond": false,
 "h_index": 36,
@@ -17406,7 +17481,7 @@
 "2095-4697"
 ],
 "openalex": "S4210172333",
-"works_year": 55
+"works_year": 51
 },
 "quantum": {
 "access": "open",
@@ -17417,7 +17492,7 @@
 }
 ],
 "apc_source": "doaj",
-"citedness_2y": 10.4,
+"citedness_2y": 10.39,
 "country": "AT",
 "diamond": false,
 "h_index": 142,
@@ -17496,10 +17571,10 @@
 }
 ],
 "apc_source": "openalex",
-"citedness_2y": 8.14,
+"citedness_2y": 8.17,
 "country": "US",
 "diamond": false,
-"h_index": 199,
+"h_index": 200,
 "hybrid_year": 150,
 "in_doaj": false,
 "issn": [
@@ -17518,10 +17593,10 @@
 }
 ],
 "apc_source": "openalex",
-"citedness_2y": 2.8,
+"citedness_2y": 2.81,
 "country": "US",
 "diamond": false,
-"h_index": 137,
+"h_index": 138,
 "hybrid_year": 10,
 "in_doaj": false,
 "issn": [
@@ -17540,10 +17615,10 @@
 }
 ],
 "apc_source": "openalex",
-"citedness_2y": 8.58,
+"citedness_2y": 8.62,
 "country": "NL",
 "diamond": false,
-"h_index": 193,
+"h_index": 194,
 "hybrid_year": 103,
 "in_doaj": false,
 "issn": [
@@ -17557,10 +17632,10 @@
 "access": "open",
 "apc": [],
 "apc_source": null,
-"citedness_2y": 2.34,
+"citedness_2y": 2.43,
 "country": "BR",
 "diamond": false,
-"h_index": 36,
+"h_index": 37,
 "hybrid_year": 0,
 "in_doaj": false,
 "issn": [
@@ -17579,7 +17654,7 @@
 }
 ],
 "apc_source": "openalex",
-"citedness_2y": 15.77,
+"citedness_2y": 15.71,
 "country": "GB",
 "diamond": false,
 "h_index": 175,
@@ -17615,10 +17690,10 @@
 }
 ],
 "apc_source": "doaj",
-"citedness_2y": 5.72,
+"citedness_2y": 5.75,
 "country": "CH",
 "diamond": false,
-"h_index": 306,
+"h_index": 307,
 "hybrid_year": 0,
 "in_doaj": true,
 "issn": [
@@ -17636,7 +17711,7 @@
 }
 ],
 "apc_source": "openalex",
-"citedness_2y": 15.86,
+"citedness_2y": 15.89,
 "country": "GB",
 "diamond": false,
 "h_index": 251,
@@ -17667,7 +17742,7 @@
 "access": "open",
 "apc": [],
 "apc_source": null,
-"citedness_2y": 1.23,
+"citedness_2y": 1.15,
 "country": "BR",
 "diamond": false,
 "h_index": 19,
@@ -17684,7 +17759,7 @@
 "access": "open",
 "apc": [],
 "apc_source": null,
-"citedness_2y": 2.84,
+"citedness_2y": 2.9,
 "country": "AT",
 "diamond": false,
 "h_index": 86,
@@ -17694,7 +17769,7 @@
 "2073-4859"
 ],
 "openalex": "S2489169438",
-"works_year": 56
+"works_year": 57
 },
 "robotica": {
 "access": "hybrid",
@@ -17705,10 +17780,10 @@
 }
 ],
 "apc_source": "openalex",
-"citedness_2y": 3.49,
+"citedness_2y": 3.5,
 "country": "GB",
 "diamond": false,
-"h_index": 93,
+"h_index": 94,
 "hybrid_year": 29,
 "in_doaj": false,
 "issn": [
@@ -17727,7 +17802,7 @@
 }
 ],
 "apc_source": "doaj",
-"citedness_2y": 5.94,
+"citedness_2y": 6.0,
 "country": "CH",
 "diamond": false,
 "h_index": 76,
@@ -17759,7 +17834,7 @@
 "access": "open",
 "apc": [],
 "apc_source": "doaj",
-"citedness_2y": 7.2,
+"citedness_2y": 7.23,
 "country": "SG",
 "diamond": true,
 "h_index": 66,
@@ -17781,7 +17856,7 @@
 }
 ],
 "apc_source": "openalex",
-"citedness_2y": 1.8,
+"citedness_2y": 2.0,
 "country": "US",
 "diamond": false,
 "h_index": 114,
@@ -17792,7 +17867,7 @@
 "1098-2418"
 ],
 "openalex": "S59667848",
-"works_year": 69
+"works_year": 62
 },
 "rsl": {
 "access": "hybrid",
@@ -17825,10 +17900,10 @@
 }
 ],
 "apc_source": "openalex",
-"citedness_2y": 3.43,
+"citedness_2y": 3.44,
 "country": "JP",
 "diamond": false,
-"h_index": 25,
+"h_index": 26,
 "hybrid_year": 1,
 "in_doaj": false,
 "issn": [
@@ -17847,10 +17922,10 @@
 }
 ],
 "apc_source": "openalex",
-"citedness_2y": 2.87,
+"citedness_2y": 2.88,
 "country": "NL",
 "diamond": false,
-"h_index": 135,
+"h_index": 136,
 "hybrid_year": 78,
 "in_doaj": false,
 "issn": [
@@ -17869,10 +17944,10 @@
 }
 ],
 "apc_source": "openalex",
-"citedness_2y": 1.64,
+"citedness_2y": 1.76,
 "country": "US",
 "diamond": false,
-"h_index": 55,
+"h_index": 56,
 "hybrid_year": 23,
 "in_doaj": false,
 "issn": [
@@ -17880,7 +17955,7 @@
 "1932-1872"
 ],
 "openalex": "S40788348",
-"works_year": 67
+"works_year": 60
 },
 "saem": {
 "access": "hybrid",
@@ -17891,7 +17966,7 @@
 }
 ],
 "apc_source": "openalex",
-"citedness_2y": 3.9,
+"citedness_2y": 3.91,
 "country": "IN",
 "diamond": false,
 "h_index": 71,
@@ -17913,10 +17988,10 @@
 }
 ],
 "apc_source": "doaj",
-"citedness_2y": 4.65,
+"citedness_2y": 4.67,
 "country": "FR",
 "diamond": false,
-"h_index": 15,
+"h_index": 16,
 "hybrid_year": 0,
 "in_doaj": true,
 "issn": [
@@ -17935,26 +18010,26 @@
 }
 ],
 "apc_source": "openalex",
-"citedness_2y": 5.74,
+"citedness_2y": 6.13,
 "country": "GB",
 "diamond": false,
-"h_index": 46,
+"h_index": 47,
 "hybrid_year": 16,
 "in_doaj": false,
 "issn": [
 "2475-6725"
 ],
 "openalex": "S4210233143",
-"works_year": 195
+"works_year": 189
 },
 "sbcjis": {
 "access": "open",
 "apc": [],
 "apc_source": "doaj",
-"citedness_2y": 2.82,
+"citedness_2y": 2.9,
 "country": "BR",
 "diamond": true,
-"h_index": 20,
+"h_index": 19,
 "hybrid_year": 0,
 "in_doaj": true,
 "issn": [
@@ -17962,7 +18037,7 @@
 "2763-7719"
 ],
 "openalex": "S4210193165",
-"works_year": 60
+"works_year": 59
 },
 "scheduling": {
 "access": "hybrid",
@@ -17973,7 +18048,7 @@
 }
 ],
 "apc_source": "openalex",
-"citedness_2y": 2.44,
+"citedness_2y": 2.43,
 "country": "GB",
 "diamond": false,
 "h_index": 92,
@@ -17995,24 +18070,24 @@
 }
 ],
 "apc_source": "openalex",
-"citedness_2y": 5.59,
+"citedness_2y": 5.64,
 "country": "HU",
 "diamond": false,
-"h_index": 229,
-"hybrid_year": 112,
+"h_index": 231,
+"hybrid_year": 113,
 "in_doaj": false,
 "issn": [
 "0138-9130",
 "1588-2861"
 ],
 "openalex": "S148561398",
-"works_year": 291
+"works_year": 292
 },
 "scirobotics": {
 "access": "subscription",
 "apc": [],
 "apc_source": null,
-"citedness_2y": 22.34,
+"citedness_2y": 22.37,
 "country": "US",
 "diamond": false,
 "h_index": 184,
@@ -18033,7 +18108,7 @@
 }
 ],
 "apc_source": "openalex",
-"citedness_2y": 3.47,
+"citedness_2y": 3.46,
 "country": "NL",
 "diamond": false,
 "h_index": 201,
@@ -18058,7 +18133,7 @@
 "citedness_2y": 0.54,
 "country": "GB",
 "diamond": false,
-"h_index": 97,
+"h_index": 98,
 "hybrid_year": 14,
 "in_doaj": false,
 "issn": [
@@ -18066,7 +18141,7 @@
 "1939-0122"
 ],
 "openalex": "S120683614",
-"works_year": 15
+"works_year": 14
 },
 "scp": {
 "access": "hybrid",
@@ -18077,7 +18152,7 @@
 }
 ],
 "apc_source": "openalex",
-"citedness_2y": 2.63,
+"citedness_2y": 2.64,
 "country": "NL",
 "diamond": false,
 "h_index": 103,
@@ -18094,10 +18169,10 @@
 "access": "open",
 "apc": [],
 "apc_source": null,
-"citedness_2y": 1.7,
+"citedness_2y": 1.72,
 "country": "PL",
 "diamond": false,
-"h_index": 35,
+"h_index": 36,
 "hybrid_year": 0,
 "in_doaj": false,
 "issn": [
@@ -18115,18 +18190,18 @@
 }
 ],
 "apc_source": "openalex",
-"citedness_2y": 2.58,
+"citedness_2y": 2.54,
 "country": "DE",
 "diamond": false,
-"h_index": 107,
-"hybrid_year": 33,
+"h_index": 108,
+"hybrid_year": 35,
 "in_doaj": false,
 "issn": [
 "0176-1714",
 "1432-217X"
 ],
 "openalex": "S107325288",
-"works_year": 68
+"works_year": 72
 },
 "se": {
 "access": "hybrid",
@@ -18137,10 +18212,10 @@
 }
 ],
 "apc_source": "openalex",
-"citedness_2y": 2.89,
+"citedness_2y": 3.17,
 "country": "US",
 "diamond": false,
-"h_index": 78,
+"h_index": 79,
 "hybrid_year": 35,
 "in_doaj": false,
 "issn": [
@@ -18148,7 +18223,7 @@
 "1520-6858"
 ],
 "openalex": "S153020912",
-"works_year": 64
+"works_year": 58
 },
 "see": {
 "access": "open",
@@ -18167,7 +18242,7 @@
 }
 ],
 "apc_source": "doaj",
-"citedness_2y": 7.94,
+"citedness_2y": 7.99,
 "country": "GB",
 "diamond": false,
 "h_index": 124,
@@ -18181,14 +18256,14 @@
 "works_year": 46
 },
 "semweb": {
-"access": "hybrid",
+"access": "open",
 "apc": [],
 "apc_source": null,
-"citedness_2y": 4.67,
+"citedness_2y": 4.65,
 "country": "NL",
 "diamond": false,
 "h_index": 85,
-"hybrid_year": 26,
+"hybrid_year": 0,
 "in_doaj": false,
 "issn": [
 "1570-0844",
@@ -18206,26 +18281,26 @@
 }
 ],
 "apc_source": "doaj",
-"citedness_2y": 6.86,
+"citedness_2y": 6.89,
 "country": "CH",
 "diamond": false,
-"h_index": 382,
+"h_index": 385,
 "hybrid_year": 0,
 "in_doaj": true,
 "issn": [
 "1424-8220"
 ],
 "openalex": "S101949793",
-"works_year": 7765
+"works_year": 7766
 },
 "siaga": {
 "access": "subscription",
 "apc": [],
 "apc_source": null,
-"citedness_2y": 3.54,
+"citedness_2y": 3.52,
 "country": "US",
 "diamond": false,
-"h_index": 38,
+"h_index": 39,
 "hybrid_year": 2,
 "in_doaj": false,
 "issn": [
@@ -18238,7 +18313,7 @@
 "access": "subscription",
 "apc": [],
 "apc_source": null,
-"citedness_2y": 3.27,
+"citedness_2y": 3.28,
 "country": "US",
 "diamond": false,
 "h_index": 92,
@@ -18257,7 +18332,7 @@
 "citedness_2y": 2.68,
 "country": "US",
 "diamond": false,
-"h_index": 209,
+"h_index": 210,
 "hybrid_year": 2,
 "in_doaj": false,
 "issn": [
@@ -18271,7 +18346,7 @@
 "access": "subscription",
 "apc": [],
 "apc_source": null,
-"citedness_2y": 4.05,
+"citedness_2y": 4.06,
 "country": "US",
 "diamond": false,
 "h_index": 209,
@@ -18288,10 +18363,10 @@
 "access": "hybrid",
 "apc": [],
 "apc_source": null,
-"citedness_2y": 2.14,
+"citedness_2y": 2.16,
 "country": "US",
 "diamond": false,
-"h_index": 115,
+"h_index": 116,
 "hybrid_year": 5,
 "in_doaj": false,
 "issn": [
@@ -18305,7 +18380,7 @@
 "access": "subscription",
 "apc": [],
 "apc_source": null,
-"citedness_2y": 4.28,
+"citedness_2y": 4.43,
 "country": "US",
 "diamond": false,
 "h_index": 64,
@@ -18315,13 +18390,13 @@
 "1945-497X"
 ],
 "openalex": "S75627377",
-"works_year": 46
+"works_year": 48
 },
 "siamis": {
 "access": "subscription",
 "apc": [],
 "apc_source": null,
-"citedness_2y": 4.3,
+"citedness_2y": 4.32,
 "country": "US",
 "diamond": false,
 "h_index": 114,
@@ -18337,10 +18412,10 @@
 "access": "subscription",
 "apc": [],
 "apc_source": null,
-"citedness_2y": 6.05,
+"citedness_2y": 6.03,
 "country": "US",
 "diamond": false,
-"h_index": 209,
+"h_index": 210,
 "hybrid_year": 1,
 "in_doaj": false,
 "issn": [
@@ -18354,7 +18429,7 @@
 "access": "hybrid",
 "apc": [],
 "apc_source": null,
-"citedness_2y": 3.29,
+"citedness_2y": 3.27,
 "country": "US",
 "diamond": false,
 "h_index": 164,
@@ -18371,10 +18446,10 @@
 "access": "subscription",
 "apc": [],
 "apc_source": null,
-"citedness_2y": 4.52,
+"citedness_2y": 4.49,
 "country": "US",
 "diamond": false,
-"h_index": 163,
+"h_index": 164,
 "hybrid_year": 2,
 "in_doaj": false,
 "issn": [
@@ -18388,10 +18463,10 @@
 "access": "hybrid",
 "apc": [],
 "apc_source": null,
-"citedness_2y": 4.78,
+"citedness_2y": 4.74,
 "country": "US",
 "diamond": false,
-"h_index": 265,
+"h_index": 266,
 "hybrid_year": 6,
 "in_doaj": false,
 "issn": [
@@ -18405,10 +18480,10 @@
 "access": "subscription",
 "apc": [],
 "apc_source": null,
-"citedness_2y": 7.89,
+"citedness_2y": 7.83,
 "country": "US",
 "diamond": false,
-"h_index": 247,
+"h_index": 248,
 "hybrid_year": 2,
 "in_doaj": false,
 "issn": [
@@ -18422,10 +18497,10 @@
 "access": "hybrid",
 "apc": [],
 "apc_source": null,
-"citedness_2y": 4.79,
+"citedness_2y": 4.76,
 "country": "US",
 "diamond": false,
-"h_index": 233,
+"h_index": 234,
 "hybrid_year": 8,
 "in_doaj": false,
 "issn": [
@@ -18506,7 +18581,7 @@
 "access": "hybrid",
 "apc": [],
 "apc_source": null,
-"citedness_2y": 0.82,
+"citedness_2y": 0.83,
 "country": "US",
 "diamond": false,
 "h_index": 95,
@@ -18523,7 +18598,7 @@
 "access": "subscription",
 "apc": [],
 "apc_source": null,
-"citedness_2y": 2.6,
+"citedness_2y": 2.63,
 "country": "US",
 "diamond": false,
 "h_index": 165,
@@ -18545,10 +18620,10 @@
 }
 ],
 "apc_source": "openalex",
-"citedness_2y": 4.56,
+"citedness_2y": 4.64,
 "country": "NL",
 "diamond": false,
-"h_index": 207,
+"h_index": 209,
 "hybrid_year": 41,
 "in_doaj": false,
 "issn": [
@@ -18600,10 +18675,10 @@
 }
 ],
 "apc_source": "doaj",
-"citedness_2y": 2.65,
+"citedness_2y": 2.67,
 "country": "NL",
 "diamond": false,
-"h_index": 36,
+"h_index": 37,
 "hybrid_year": 0,
 "in_doaj": true,
 "issn": [
@@ -18621,10 +18696,10 @@
 }
 ],
 "apc_source": "openalex",
-"citedness_2y": 6.13,
+"citedness_2y": 6.2,
 "country": "NL",
 "diamond": false,
-"h_index": 112,
+"h_index": 113,
 "hybrid_year": 29,
 "in_doaj": false,
 "issn": [
@@ -18643,10 +18718,10 @@
 }
 ],
 "apc_source": "openalex",
-"citedness_2y": 2.96,
+"citedness_2y": 2.97,
 "country": "GB",
 "diamond": false,
-"h_index": 84,
+"h_index": 85,
 "hybrid_year": 7,
 "in_doaj": false,
 "issn": [
@@ -18665,7 +18740,7 @@
 }
 ],
 "apc_source": "doaj",
-"citedness_2y": 3.16,
+"citedness_2y": 3.17,
 "country": "BE",
 "diamond": false,
 "h_index": 33,
@@ -18689,7 +18764,7 @@
 "citedness_2y": 4.06,
 "country": "GB",
 "diamond": false,
-"h_index": 79,
+"h_index": 80,
 "hybrid_year": 38,
 "in_doaj": false,
 "issn": [
@@ -18708,7 +18783,7 @@
 }
 ],
 "apc_source": "openalex",
-"citedness_2y": 6.09,
+"citedness_2y": 6.1,
 "country": "US",
 "diamond": false,
 "h_index": 150,
@@ -18726,10 +18801,10 @@
 "access": "subscription",
 "apc": [],
 "apc_source": null,
-"citedness_2y": 2.0,
+"citedness_2y": 4.0,
 "country": "DK",
 "diamond": false,
-"h_index": 49,
+"h_index": 50,
 "hybrid_year": 1,
 "in_doaj": false,
 "issn": [
@@ -18737,7 +18812,7 @@
 "1901-0990"
 ],
 "openalex": "S136415702",
-"works_year": 31
+"works_year": 29
 },
 "sle": {
 "access": "open",
@@ -18756,10 +18831,10 @@
 }
 ],
 "apc_source": "doaj",
-"citedness_2y": 55.52,
+"citedness_2y": 55.73,
 "country": "DE",
 "diamond": false,
-"h_index": 100,
+"h_index": 101,
 "hybrid_year": 0,
 "in_doaj": true,
 "issn": [
@@ -18777,7 +18852,7 @@
 }
 ],
 "apc_source": "openalex",
-"citedness_2y": 2.8,
+"citedness_2y": 3.11,
 "country": "US",
 "diamond": false,
 "h_index": 64,
@@ -18788,7 +18863,7 @@
 "2047-7481"
 ],
 "openalex": "S4210172359",
-"works_year": 116
+"works_year": 103
 },
 "snam": {
 "access": "hybrid",
@@ -18799,7 +18874,7 @@
 }
 ],
 "apc_source": "openalex",
-"citedness_2y": 7.6,
+"citedness_2y": 7.64,
 "country": "AT",
 "diamond": false,
 "h_index": 80,
@@ -18821,10 +18896,10 @@
 }
 ],
 "apc_source": "openalex",
-"citedness_2y": 4.64,
+"citedness_2y": 4.66,
 "country": "SG",
 "diamond": false,
-"h_index": 92,
+"h_index": 93,
 "hybrid_year": 149,
 "in_doaj": false,
 "issn": [
@@ -18865,10 +18940,10 @@
 }
 ],
 "apc_source": "openalex",
-"citedness_2y": 3.9,
+"citedness_2y": 3.93,
 "country": "DE",
 "diamond": false,
-"h_index": 156,
+"h_index": 157,
 "hybrid_year": 55,
 "in_doaj": false,
 "issn": [
@@ -18876,13 +18951,13 @@
 "1433-7479"
 ],
 "openalex": "S65753830",
-"works_year": 432
+"works_year": 434
 },
 "socomp": {
 "access": "open",
 "apc": [],
 "apc_source": "doaj",
-"citedness_2y": 1.95,
+"citedness_2y": 1.94,
 "country": "US",
 "diamond": true,
 "h_index": 21,
@@ -18903,10 +18978,10 @@
 }
 ],
 "apc_source": "openalex",
-"citedness_2y": 2.87,
+"citedness_2y": 2.88,
 "country": "US",
 "diamond": false,
-"h_index": 208,
+"h_index": 209,
 "hybrid_year": 14,
 "in_doaj": false,
 "issn": [
@@ -18925,7 +19000,7 @@
 }
 ],
 "apc_source": "doaj",
-"citedness_2y": 2.96,
+"citedness_2y": 3.01,
 "country": "NL",
 "diamond": false,
 "h_index": 78,
@@ -18935,13 +19010,13 @@
 "2352-7110"
 ],
 "openalex": "S2506067282",
-"works_year": 427
+"works_year": 428
 },
 "solarjla": {
 "access": "open",
 "apc": [],
 "apc_source": null,
-"citedness_2y": 8.26,
+"citedness_2y": 8.34,
 "country": null,
 "diamond": false,
 "h_index": 69,
@@ -18962,10 +19037,10 @@
 }
 ],
 "apc_source": "openalex",
-"citedness_2y": 4.67,
+"citedness_2y": 4.69,
 "country": "DE",
 "diamond": false,
-"h_index": 97,
+"h_index": 98,
 "hybrid_year": 66,
 "in_doaj": false,
 "issn": [
@@ -18984,10 +19059,10 @@
 }
 ],
 "apc_source": "openalex",
-"citedness_2y": 0.92,
+"citedness_2y": 0.93,
 "country": "GB",
 "diamond": false,
-"h_index": 82,
+"h_index": 83,
 "hybrid_year": 13,
 "in_doaj": false,
 "issn": [
@@ -18995,7 +19070,7 @@
 "1875-919X"
 ],
 "openalex": "S166774750",
-"works_year": 14
+"works_year": 13
 },
 "spe": {
 "access": "hybrid",
@@ -19006,7 +19081,7 @@
 }
 ],
 "apc_source": "openalex",
-"citedness_2y": 4.34,
+"citedness_2y": 4.8,
 "country": "GB",
 "diamond": false,
 "h_index": 133,
@@ -19017,7 +19092,7 @@
 "1097-024X"
 ],
 "openalex": "S122199241",
-"works_year": 99
+"works_year": 87
 },
 "speech": {
 "access": "hybrid",
@@ -19028,10 +19103,10 @@
 }
 ],
 "apc_source": "openalex",
-"citedness_2y": 4.31,
+"citedness_2y": 4.32,
 "country": "NL",
 "diamond": false,
-"h_index": 169,
+"h_index": 170,
 "hybrid_year": 29,
 "in_doaj": false,
 "issn": [
@@ -19050,10 +19125,10 @@
 }
 ],
 "apc_source": "openalex",
-"citedness_2y": 3.02,
+"citedness_2y": 3.0,
 "country": "NL",
 "diamond": false,
-"h_index": 122,
+"h_index": 123,
 "hybrid_year": 14,
 "in_doaj": false,
 "issn": [
@@ -19061,7 +19136,7 @@
 "1879-2677"
 ],
 "openalex": "S38090728",
-"works_year": 151
+"works_year": 154
 },
 "spl": {
 "access": "hybrid",
@@ -19072,10 +19147,10 @@
 }
 ],
 "apc_source": "openalex",
-"citedness_2y": 4.92,
+"citedness_2y": 4.93,
 "country": "US",
 "diamond": false,
-"h_index": 193,
+"h_index": 194,
 "hybrid_year": 24,
 "in_doaj": false,
 "issn": [
@@ -19089,7 +19164,7 @@
 "access": "subscription",
 "apc": [],
 "apc_source": null,
-"citedness_2y": 6.71,
+"citedness_2y": 6.72,
 "country": "US",
 "diamond": false,
 "h_index": 274,
@@ -19133,10 +19208,10 @@
 }
 ],
 "apc_source": "doaj",
-"citedness_2y": 7.49,
+"citedness_2y": 7.5,
 "country": "US",
 "diamond": false,
-"h_index": 178,
+"h_index": 179,
 "hybrid_year": 0,
 "in_doaj": true,
 "issn": [
@@ -19144,7 +19219,7 @@
 "2151-1535"
 ],
 "openalex": "S117727964",
-"works_year": 1865
+"works_year": 1867
 },
 "stt": {
 "access": "unknown",
@@ -19169,7 +19244,7 @@
 }
 ],
 "apc_source": "openalex",
-"citedness_2y": 2.87,
+"citedness_2y": 2.86,
 "country": "DE",
 "diamond": false,
 "h_index": 86,
@@ -19191,10 +19266,10 @@
 }
 ],
 "apc_source": "openalex",
-"citedness_2y": 10.32,
+"citedness_2y": 10.37,
 "country": "NL",
 "diamond": false,
-"h_index": 78,
+"h_index": 79,
 "hybrid_year": 14,
 "in_doaj": false,
 "issn": [
@@ -19213,10 +19288,10 @@
 }
 ],
 "apc_source": "openalex",
-"citedness_2y": 11.53,
+"citedness_2y": 11.63,
 "country": "NL",
 "diamond": false,
-"h_index": 137,
+"h_index": 138,
 "hybrid_year": 29,
 "in_doaj": false,
 "issn": [
@@ -19235,10 +19310,10 @@
 }
 ],
 "apc_source": "openalex",
-"citedness_2y": 3.31,
+"citedness_2y": 3.32,
 "country": "CH",
 "diamond": false,
-"h_index": 141,
+"h_index": 142,
 "hybrid_year": 0,
 "in_doaj": false,
 "issn": [
@@ -19256,10 +19331,10 @@
 }
 ],
 "apc_source": "openalex",
-"citedness_2y": 2.96,
+"citedness_2y": 2.98,
 "country": "NL",
 "diamond": false,
-"h_index": 187,
+"h_index": 189,
 "hybrid_year": 341,
 "in_doaj": false,
 "issn": [
@@ -19278,10 +19353,10 @@
 }
 ],
 "apc_source": "doaj",
-"citedness_2y": 8.38,
+"citedness_2y": 8.41,
 "country": "CH",
 "diamond": false,
-"h_index": 93,
+"h_index": 94,
 "hybrid_year": 0,
 "in_doaj": true,
 "issn": [
@@ -19294,11 +19369,11 @@
 "access": "hybrid",
 "apc": [],
 "apc_source": null,
-"citedness_2y": 4.08,
+"citedness_2y": 4.09,
 "country": "GB",
 "diamond": false,
-"h_index": 140,
-"hybrid_year": 11,
+"h_index": 141,
+"hybrid_year": 12,
 "in_doaj": false,
 "issn": [
 "0953-7325",
@@ -19319,7 +19394,7 @@
 "citedness_2y": 7.71,
 "country": "US",
 "diamond": false,
-"h_index": 494,
+"h_index": 495,
 "hybrid_year": 56,
 "in_doaj": false,
 "issn": [
@@ -19334,7 +19409,7 @@
 "access": "hybrid",
 "apc": [],
 "apc_source": null,
-"citedness_2y": 6.58,
+"citedness_2y": 6.64,
 "country": "US",
 "diamond": false,
 "h_index": 60,
@@ -19351,10 +19426,10 @@
 "access": "open",
 "apc": [],
 "apc_source": "doaj",
-"citedness_2y": 41.75,
+"citedness_2y": 41.96,
 "country": "US",
 "diamond": true,
-"h_index": 162,
+"h_index": 163,
 "hybrid_year": 0,
 "in_doaj": true,
 "issn": [
@@ -19389,10 +19464,10 @@
 }
 ],
 "apc_source": "openalex",
-"citedness_2y": 7.28,
+"citedness_2y": 7.29,
 "country": "US",
 "diamond": false,
-"h_index": 238,
+"h_index": 239,
 "hybrid_year": 48,
 "in_doaj": false,
 "issn": [
@@ -19412,10 +19487,10 @@
 }
 ],
 "apc_source": "openalex",
-"citedness_2y": 11.99,
+"citedness_2y": 12.01,
 "country": "US",
 "diamond": false,
-"h_index": 150,
+"h_index": 151,
 "hybrid_year": 33,
 "in_doaj": false,
 "issn": [
@@ -19434,10 +19509,10 @@
 }
 ],
 "apc_source": "openalex",
-"citedness_2y": 7.46,
+"citedness_2y": 7.48,
 "country": "US",
 "diamond": false,
-"h_index": 78,
+"h_index": 79,
 "hybrid_year": 25,
 "in_doaj": false,
 "issn": [
@@ -19467,10 +19542,10 @@
 "access": "hybrid",
 "apc": [],
 "apc_source": null,
-"citedness_2y": 5.16,
+"citedness_2y": 5.17,
 "country": "US",
 "diamond": false,
-"h_index": 53,
+"h_index": 54,
 "hybrid_year": 39,
 "in_doaj": false,
 "issn": [
@@ -19489,7 +19564,7 @@
 }
 ],
 "apc_source": "openalex",
-"citedness_2y": 5.63,
+"citedness_2y": 5.64,
 "country": "US",
 "diamond": false,
 "h_index": 74,
@@ -19506,10 +19581,10 @@
 "access": "hybrid",
 "apc": [],
 "apc_source": null,
-"citedness_2y": 0.58,
+"citedness_2y": 0.57,
 "country": "US",
 "diamond": false,
-"h_index": 180,
+"h_index": 181,
 "hybrid_year": 18,
 "in_doaj": false,
 "issn": [
@@ -19528,10 +19603,10 @@
 }
 ],
 "apc_source": "openalex",
-"citedness_2y": 9.85,
+"citedness_2y": 9.87,
 "country": "US",
 "diamond": false,
-"h_index": 158,
+"h_index": 160,
 "hybrid_year": 45,
 "in_doaj": false,
 "issn": [
@@ -19550,10 +19625,10 @@
 }
 ],
 "apc_source": "openalex",
-"citedness_2y": 10.79,
+"citedness_2y": 10.82,
 "country": "US",
 "diamond": false,
-"h_index": 138,
+"h_index": 139,
 "hybrid_year": 0,
 "in_doaj": false,
 "issn": [
@@ -19567,7 +19642,7 @@
 "access": "subscription",
 "apc": [],
 "apc_source": null,
-"citedness_2y": 1.59,
+"citedness_2y": 1.61,
 "country": "US",
 "diamond": false,
 "h_index": 63,
@@ -19589,7 +19664,7 @@
 }
 ],
 "apc_source": "openalex",
-"citedness_2y": 6.02,
+"citedness_2y": 6.05,
 "country": "US",
 "diamond": false,
 "h_index": 54,
@@ -19657,7 +19732,7 @@
 "citedness_2y": 6.91,
 "country": "US",
 "diamond": false,
-"h_index": 86,
+"h_index": 87,
 "hybrid_year": 12,
 "in_doaj": false,
 "issn": [
@@ -19676,10 +19751,10 @@
 }
 ],
 "apc_source": "openalex",
-"citedness_2y": 4.41,
+"citedness_2y": 4.43,
 "country": "US",
 "diamond": false,
-"h_index": 335,
+"h_index": 336,
 "hybrid_year": 72,
 "in_doaj": false,
 "issn": [
@@ -19698,7 +19773,7 @@
 }
 ],
 "apc_source": "openalex",
-"citedness_2y": 6.83,
+"citedness_2y": 6.85,
 "country": "US",
 "diamond": false,
 "h_index": 269,
@@ -19744,7 +19819,7 @@
 }
 ],
 "apc_source": "openalex",
-"citedness_2y": 6.48,
+"citedness_2y": 6.49,
 "country": "US",
 "diamond": false,
 "h_index": 163,
@@ -19766,10 +19841,10 @@
 }
 ],
 "apc_source": "openalex",
-"citedness_2y": 5.42,
+"citedness_2y": 5.43,
 "country": "US",
 "diamond": false,
-"h_index": 128,
+"h_index": 129,
 "hybrid_year": 21,
 "in_doaj": false,
 "issn": [
@@ -19788,10 +19863,10 @@
 }
 ],
 "apc_source": "openalex",
-"citedness_2y": 5.22,
+"citedness_2y": 5.23,
 "country": "US",
 "diamond": false,
-"h_index": 118,
+"h_index": 119,
 "hybrid_year": 28,
 "in_doaj": false,
 "issn": [
@@ -19834,10 +19909,10 @@
 }
 ],
 "apc_source": "openalex",
-"citedness_2y": 9.71,
+"citedness_2y": 9.73,
 "country": "US",
 "diamond": false,
-"h_index": 101,
+"h_index": 102,
 "hybrid_year": 18,
 "in_doaj": false,
 "issn": [
@@ -19856,10 +19931,10 @@
 }
 ],
 "apc_source": "openalex",
-"citedness_2y": 10.04,
+"citedness_2y": 10.1,
 "country": "US",
 "diamond": false,
-"h_index": 143,
+"h_index": 144,
 "hybrid_year": 21,
 "in_doaj": false,
 "issn": [
@@ -19873,10 +19948,10 @@
 "access": "open",
 "apc": [],
 "apc_source": "doaj",
-"citedness_2y": 5.71,
+"citedness_2y": 5.79,
 "country": "DE",
 "diamond": true,
-"h_index": 75,
+"h_index": 76,
 "hybrid_year": 0,
 "in_doaj": true,
 "issn": [
@@ -19894,10 +19969,10 @@
 }
 ],
 "apc_source": "openalex",
-"citedness_2y": 6.75,
+"citedness_2y": 6.77,
 "country": "US",
 "diamond": false,
-"h_index": 82,
+"h_index": 83,
 "hybrid_year": 16,
 "in_doaj": false,
 "issn": [
@@ -19917,7 +19992,7 @@
 }
 ],
 "apc_source": "openalex",
-"citedness_2y": 3.56,
+"citedness_2y": 3.52,
 "country": "US",
 "diamond": false,
 "h_index": 49,
@@ -19961,10 +20036,10 @@
 }
 ],
 "apc_source": "openalex",
-"citedness_2y": 8.86,
+"citedness_2y": 8.87,
 "country": "US",
 "diamond": false,
-"h_index": 327,
+"h_index": 328,
 "hybrid_year": 33,
 "in_doaj": false,
 "issn": [
@@ -19981,15 +20056,15 @@
 "citedness_2y": 5.93,
 "country": "US",
 "diamond": false,
-"h_index": 42,
-"hybrid_year": 9,
+"h_index": 43,
+"hybrid_year": 10,
 "in_doaj": false,
 "issn": [
 "2378-962X",
 "2378-9638"
 ],
 "openalex": "S2506189754",
-"works_year": 52
+"works_year": 53
 },
 "tcs": {
 "access": "hybrid",
@@ -20000,18 +20075,18 @@
 }
 ],
 "apc_source": "openalex",
-"citedness_2y": 1.63,
+"citedness_2y": 1.64,
 "country": "NL",
 "diamond": false,
-"h_index": 223,
-"hybrid_year": 140,
+"h_index": 225,
+"hybrid_year": 141,
 "in_doaj": false,
 "issn": [
 "0304-3975",
 "1879-2294"
 ],
 "openalex": "S90727058",
-"works_year": 416
+"works_year": 417
 },
 "tcss": {
 "access": "hybrid",
@@ -20022,7 +20097,7 @@
 }
 ],
 "apc_source": "openalex",
-"citedness_2y": 6.84,
+"citedness_2y": 6.87,
 "country": "US",
 "diamond": false,
 "h_index": 102,
@@ -20047,7 +20122,7 @@
 "citedness_2y": 6.14,
 "country": "US",
 "diamond": false,
-"h_index": 229,
+"h_index": 231,
 "hybrid_year": 19,
 "in_doaj": false,
 "issn": [
@@ -20067,10 +20142,10 @@
 }
 ],
 "apc_source": "openalex",
-"citedness_2y": 12.06,
+"citedness_2y": 12.07,
 "country": "US",
 "diamond": false,
-"h_index": 239,
+"h_index": 240,
 "hybrid_year": 12,
 "in_doaj": false,
 "issn": [
@@ -20089,10 +20164,10 @@
 }
 ],
 "apc_source": "openalex",
-"citedness_2y": 11.85,
+"citedness_2y": 11.88,
 "country": "US",
 "diamond": false,
-"h_index": 255,
+"h_index": 257,
 "hybrid_year": 12,
 "in_doaj": false,
 "issn": [
@@ -20106,10 +20181,10 @@
 "access": "hybrid",
 "apc": [],
 "apc_source": null,
-"citedness_2y": 2.83,
+"citedness_2y": 2.88,
 "country": "CA",
 "diamond": false,
-"h_index": 45,
+"h_index": 46,
 "hybrid_year": 293,
 "in_doaj": false,
 "issn": [
@@ -20117,7 +20192,7 @@
 "1958-5608"
 ],
 "openalex": "S120060627",
-"works_year": 300
+"works_year": 294
 },
 "tdsc": {
 "access": "hybrid",
@@ -20128,7 +20203,7 @@
 }
 ],
 "apc_source": "openalex",
-"citedness_2y": 8.22,
+"citedness_2y": 8.26,
 "country": "US",
 "diamond": false,
 "h_index": 149,
@@ -20151,7 +20226,7 @@
 }
 ],
 "apc_source": "openalex",
-"citedness_2y": 5.3,
+"citedness_2y": 5.33,
 "country": "US",
 "diamond": false,
 "h_index": 107,
@@ -20173,7 +20248,7 @@
 }
 ],
 "apc_source": "openalex",
-"citedness_2y": 11.49,
+"citedness_2y": 11.69,
 "country": "US",
 "diamond": false,
 "h_index": 256,
@@ -20190,7 +20265,7 @@
 "access": "hybrid",
 "apc": [],
 "apc_source": null,
-"citedness_2y": 2.51,
+"citedness_2y": 2.52,
 "country": "GB",
 "diamond": false,
 "h_index": 291,
@@ -20207,7 +20282,7 @@
 "access": "hybrid",
 "apc": [],
 "apc_source": null,
-"citedness_2y": 5.38,
+"citedness_2y": 5.39,
 "country": "US",
 "diamond": false,
 "h_index": 89,
@@ -20229,10 +20304,10 @@
 }
 ],
 "apc_source": "openalex",
-"citedness_2y": 13.47,
+"citedness_2y": 13.57,
 "country": "US",
 "diamond": false,
-"h_index": 184,
+"h_index": 186,
 "hybrid_year": 23,
 "in_doaj": false,
 "issn": [
@@ -20246,7 +20321,7 @@
 "access": "hybrid",
 "apc": [],
 "apc_source": null,
-"citedness_2y": 7.98,
+"citedness_2y": 8.12,
 "country": "US",
 "diamond": false,
 "h_index": 26,
@@ -20268,7 +20343,7 @@
 }
 ],
 "apc_source": "openalex",
-"citedness_2y": 4.09,
+"citedness_2y": 4.12,
 "country": "NL",
 "diamond": false,
 "h_index": 85,
@@ -20290,10 +20365,10 @@
 }
 ],
 "apc_source": "openalex",
-"citedness_2y": 8.2,
+"citedness_2y": 8.23,
 "country": "US",
 "diamond": false,
-"h_index": 182,
+"h_index": 183,
 "hybrid_year": 19,
 "in_doaj": false,
 "issn": [
@@ -20312,7 +20387,7 @@
 }
 ],
 "apc_source": "openalex",
-"citedness_2y": 5.0,
+"citedness_2y": 5.04,
 "country": "US",
 "diamond": false,
 "h_index": 100,
@@ -20334,7 +20409,7 @@
 }
 ],
 "apc_source": "openalex",
-"citedness_2y": 7.8,
+"citedness_2y": 7.83,
 "country": "US",
 "diamond": false,
 "h_index": 84,
@@ -20355,10 +20430,10 @@
 }
 ],
 "apc_source": "openalex",
-"citedness_2y": 10.6,
+"citedness_2y": 10.61,
 "country": "US",
 "diamond": false,
-"h_index": 262,
+"h_index": 263,
 "hybrid_year": 7,
 "in_doaj": false,
 "issn": [
@@ -20377,10 +20452,10 @@
 }
 ],
 "apc_source": "openalex",
-"citedness_2y": 7.15,
+"citedness_2y": 7.17,
 "country": "US",
 "diamond": false,
-"h_index": 79,
+"h_index": 80,
 "hybrid_year": 9,
 "in_doaj": false,
 "issn": [
@@ -20398,10 +20473,10 @@
 }
 ],
 "apc_source": "openalex",
-"citedness_2y": 3.12,
+"citedness_2y": 3.32,
 "country": "GB",
 "diamond": false,
-"h_index": 102,
+"h_index": 103,
 "hybrid_year": 45,
 "in_doaj": false,
 "issn": [
@@ -20409,7 +20484,7 @@
 "1467-9671"
 ],
 "openalex": "S859791518",
-"works_year": 198
+"works_year": 192
 },
 "tgrs": {
 "access": "hybrid",
@@ -20420,10 +20495,10 @@
 }
 ],
 "apc_source": "openalex",
-"citedness_2y": 11.0,
+"citedness_2y": 11.01,
 "country": "US",
 "diamond": false,
-"h_index": 418,
+"h_index": 420,
 "hybrid_year": 160,
 "in_doaj": false,
 "issn": [
@@ -20442,7 +20517,7 @@
 }
 ],
 "apc_source": "openalex",
-"citedness_2y": 4.63,
+"citedness_2y": 4.64,
 "country": "US",
 "diamond": false,
 "h_index": 99,
@@ -20480,10 +20555,10 @@
 }
 ],
 "apc_source": "openalex",
-"citedness_2y": 8.11,
+"citedness_2y": 8.13,
 "country": "US",
 "diamond": false,
-"h_index": 409,
+"h_index": 410,
 "hybrid_year": 26,
 "in_doaj": false,
 "issn": [
@@ -20502,10 +20577,10 @@
 }
 ],
 "apc_source": "openalex",
-"citedness_2y": 12.19,
+"citedness_2y": 12.22,
 "country": "US",
 "diamond": false,
-"h_index": 223,
+"h_index": 225,
 "hybrid_year": 25,
 "in_doaj": false,
 "issn": [
@@ -20524,7 +20599,7 @@
 }
 ],
 "apc_source": "openalex",
-"citedness_2y": 10.39,
+"citedness_2y": 10.4,
 "country": "US",
 "diamond": false,
 "h_index": 275,
@@ -20541,7 +20616,7 @@
 "access": "hybrid",
 "apc": [],
 "apc_source": null,
-"citedness_2y": 12.2,
+"citedness_2y": 12.25,
 "country": "US",
 "diamond": false,
 "h_index": 70,
@@ -20585,7 +20660,7 @@
 }
 ],
 "apc_source": "openalex",
-"citedness_2y": 2.22,
+"citedness_2y": 2.23,
 "country": "US",
 "diamond": false,
 "h_index": 66,
@@ -20624,10 +20699,10 @@
 }
 ],
 "apc_source": "openalex",
-"citedness_2y": 17.54,
+"citedness_2y": 17.55,
 "country": "US",
 "diamond": false,
-"h_index": 420,
+"h_index": 422,
 "hybrid_year": 13,
 "in_doaj": false,
 "issn": [
@@ -20662,10 +20737,10 @@
 "access": "hybrid",
 "apc": [],
 "apc_source": null,
-"citedness_2y": 7.19,
+"citedness_2y": 7.24,
 "country": "US",
 "diamond": false,
-"h_index": 49,
+"h_index": 50,
 "hybrid_year": 28,
 "in_doaj": false,
 "issn": [
@@ -20679,10 +20754,10 @@
 "access": "hybrid",
 "apc": [],
 "apc_source": null,
-"citedness_2y": 23.01,
+"citedness_2y": 23.09,
 "country": "US",
 "diamond": false,
-"h_index": 115,
+"h_index": 114,
 "hybrid_year": 28,
 "in_doaj": false,
 "issn": [
@@ -20704,7 +20779,7 @@
 "citedness_2y": 4.3,
 "country": "US",
 "diamond": false,
-"h_index": 466,
+"h_index": 467,
 "hybrid_year": 34,
 "in_doaj": false,
 "issn": [
@@ -20723,10 +20798,10 @@
 }
 ],
 "apc_source": "openalex",
-"citedness_2y": 8.96,
+"citedness_2y": 9.0,
 "country": "US",
 "diamond": false,
-"h_index": 184,
+"h_index": 185,
 "hybrid_year": 107,
 "in_doaj": false,
 "issn": [
@@ -20745,10 +20820,10 @@
 }
 ],
 "apc_source": "openalex",
-"citedness_2y": 12.1,
+"citedness_2y": 12.12,
 "country": "US",
 "diamond": false,
-"h_index": 290,
+"h_index": 292,
 "hybrid_year": 54,
 "in_doaj": false,
 "issn": [
@@ -20756,7 +20831,7 @@
 "1558-0016"
 ],
 "openalex": "S144771191",
-"works_year": 1666
+"works_year": 1667
 },
 "tiv": {
 "access": "subscription",
@@ -20767,10 +20842,10 @@
 }
 ],
 "apc_source": "openalex",
-"citedness_2y": 9.27,
+"citedness_2y": 9.3,
 "country": "US",
 "diamond": false,
-"h_index": 123,
+"h_index": 124,
 "hybrid_year": 2,
 "in_doaj": false,
 "issn": [
@@ -20789,7 +20864,7 @@
 }
 ],
 "apc_source": "openalex",
-"citedness_2y": 5.41,
+"citedness_2y": 5.43,
 "country": "NL",
 "diamond": false,
 "h_index": 126,
@@ -20806,10 +20881,10 @@
 "access": "hybrid",
 "apc": [],
 "apc_source": null,
-"citedness_2y": 10.95,
+"citedness_2y": 10.99,
 "country": "US",
 "diamond": false,
-"h_index": 102,
+"h_index": 103,
 "hybrid_year": 23,
 "in_doaj": false,
 "issn": [
@@ -20828,10 +20903,10 @@
 }
 ],
 "apc_source": "openalex",
-"citedness_2y": 15.52,
+"citedness_2y": 15.59,
 "country": "US",
 "diamond": false,
-"h_index": 297,
+"h_index": 298,
 "hybrid_year": 16,
 "in_doaj": false,
 "issn": [
@@ -20851,10 +20926,10 @@
 }
 ],
 "apc_source": "openalex",
-"citedness_2y": 11.54,
+"citedness_2y": 11.75,
 "country": "NL",
 "diamond": false,
-"h_index": 91,
+"h_index": 93,
 "hybrid_year": 72,
 "in_doaj": false,
 "issn": [
@@ -20873,7 +20948,7 @@
 }
 ],
 "apc_source": "openalex",
-"citedness_2y": 14.66,
+"citedness_2y": 14.75,
 "country": "US",
 "diamond": false,
 "h_index": 101,
@@ -20895,7 +20970,7 @@
 }
 ],
 "apc_source": "openalex",
-"citedness_2y": 2.69,
+"citedness_2y": 2.7,
 "country": "US",
 "diamond": false,
 "h_index": 35,
@@ -20917,7 +20992,7 @@
 }
 ],
 "apc_source": "openalex",
-"citedness_2y": 11.53,
+"citedness_2y": 11.55,
 "country": "US",
 "diamond": false,
 "h_index": 201,
@@ -20940,10 +21015,10 @@
 }
 ],
 "apc_source": "openalex",
-"citedness_2y": 14.31,
+"citedness_2y": 14.34,
 "country": "US",
 "diamond": false,
-"h_index": 349,
+"h_index": 350,
 "hybrid_year": 42,
 "in_doaj": false,
 "issn": [
@@ -20957,7 +21032,7 @@
 "access": "hybrid",
 "apc": [],
 "apc_source": null,
-"citedness_2y": 8.8,
+"citedness_2y": 8.78,
 "country": "US",
 "diamond": false,
 "h_index": 57,
@@ -21000,7 +21075,7 @@
 "citedness_2y": 12.25,
 "country": "US",
 "diamond": false,
-"h_index": 213,
+"h_index": 214,
 "hybrid_year": 10,
 "in_doaj": false,
 "issn": [
@@ -21019,10 +21094,10 @@
 }
 ],
 "apc_source": "openalex",
-"citedness_2y": 13.02,
+"citedness_2y": 13.05,
 "country": "US",
 "diamond": false,
-"h_index": 266,
+"h_index": 267,
 "hybrid_year": 27,
 "in_doaj": false,
 "issn": [
@@ -21063,10 +21138,10 @@
 }
 ],
 "apc_source": "openalex",
-"citedness_2y": 7.71,
+"citedness_2y": 7.73,
 "country": "US",
 "diamond": false,
-"h_index": 117,
+"h_index": 118,
 "hybrid_year": 48,
 "in_doaj": false,
 "issn": [
@@ -21080,10 +21155,10 @@
 "access": "hybrid",
 "apc": [],
 "apc_source": null,
-"citedness_2y": 9.82,
+"citedness_2y": 9.84,
 "country": "US",
 "diamond": false,
-"h_index": 81,
+"h_index": 82,
 "hybrid_year": 10,
 "in_doaj": false,
 "issn": [
@@ -21096,7 +21171,7 @@
 "access": "hybrid",
 "apc": [],
 "apc_source": null,
-"citedness_2y": 15.71,
+"citedness_2y": 15.79,
 "country": "US",
 "diamond": false,
 "h_index": 164,
@@ -21113,7 +21188,7 @@
 "access": "hybrid",
 "apc": [],
 "apc_source": null,
-"citedness_2y": 2.37,
+"citedness_2y": 2.4,
 "country": "US",
 "diamond": false,
 "h_index": 77,
@@ -21147,7 +21222,7 @@
 "access": "hybrid",
 "apc": [],
 "apc_source": null,
-"citedness_2y": 4.6,
+"citedness_2y": 4.59,
 "country": "US",
 "diamond": false,
 "h_index": 76,
@@ -21164,10 +21239,10 @@
 "access": "hybrid",
 "apc": [],
 "apc_source": null,
-"citedness_2y": 26.13,
+"citedness_2y": 26.15,
 "country": "US",
 "diamond": false,
-"h_index": 345,
+"h_index": 346,
 "hybrid_year": 174,
 "in_doaj": false,
 "issn": [
@@ -21186,10 +21261,10 @@
 }
 ],
 "apc_source": "openalex",
-"citedness_2y": 3.8,
+"citedness_2y": 3.81,
 "country": "US",
 "diamond": false,
-"h_index": 93,
+"h_index": 94,
 "hybrid_year": 18,
 "in_doaj": false,
 "issn": [
@@ -21204,7 +21279,7 @@
 "access": "hybrid",
 "apc": [],
 "apc_source": null,
-"citedness_2y": 17.03,
+"citedness_2y": 17.1,
 "country": "US",
 "diamond": false,
 "h_index": 171,
@@ -21221,10 +21296,10 @@
 "access": "hybrid",
 "apc": [],
 "apc_source": null,
-"citedness_2y": 6.98,
+"citedness_2y": 7.0,
 "country": "US",
 "diamond": false,
-"h_index": 94,
+"h_index": 95,
 "hybrid_year": 15,
 "in_doaj": false,
 "issn": [
@@ -21238,7 +21313,7 @@
 "access": "hybrid",
 "apc": [],
 "apc_source": null,
-"citedness_2y": 7.56,
+"citedness_2y": 7.57,
 "country": "US",
 "diamond": false,
 "h_index": 102,
@@ -21263,7 +21338,7 @@
 "citedness_2y": 4.13,
 "country": "US",
 "diamond": false,
-"h_index": 21,
+"h_index": 22,
 "hybrid_year": 11,
 "in_doaj": false,
 "issn": [
@@ -21281,10 +21356,10 @@
 }
 ],
 "apc_source": "openalex",
-"citedness_2y": 4.92,
+"citedness_2y": 5.22,
 "country": "US",
 "diamond": false,
-"h_index": 116,
+"h_index": 117,
 "hybrid_year": 25,
 "in_doaj": false,
 "issn": [
@@ -21292,13 +21367,13 @@
 "1756-8765"
 ],
 "openalex": "S22283869",
-"works_year": 55
+"works_year": 51
 },
 "tors": {
 "access": "hybrid",
 "apc": [],
 "apc_source": null,
-"citedness_2y": 14.53,
+"citedness_2y": 14.63,
 "country": "US",
 "diamond": false,
 "h_index": 33,
@@ -21314,10 +21389,10 @@
 "access": "hybrid",
 "apc": [],
 "apc_source": null,
-"citedness_2y": 4.97,
+"citedness_2y": 4.98,
 "country": "US",
 "diamond": false,
-"h_index": 68,
+"h_index": 69,
 "hybrid_year": 20,
 "in_doaj": false,
 "issn": [
@@ -21347,10 +21422,10 @@
 "access": "hybrid",
 "apc": [],
 "apc_source": null,
-"citedness_2y": 14.3,
+"citedness_2y": 14.36,
 "country": "US",
 "diamond": false,
-"h_index": 146,
+"h_index": 148,
 "hybrid_year": 55,
 "in_doaj": false,
 "issn": [
@@ -21364,7 +21439,7 @@
 "access": "hybrid",
 "apc": [],
 "apc_source": null,
-"citedness_2y": 5.84,
+"citedness_2y": 5.86,
 "country": "US",
 "diamond": false,
 "h_index": 94,
@@ -21431,7 +21506,7 @@
 }
 ],
 "apc_source": "openalex",
-"citedness_2y": 2.31,
+"citedness_2y": 2.36,
 "country": "GB",
 "diamond": false,
 "h_index": 64,
@@ -21448,10 +21523,10 @@
 "access": "hybrid",
 "apc": [],
 "apc_source": null,
-"citedness_2y": 13.55,
+"citedness_2y": 13.57,
 "country": "US",
 "diamond": false,
-"h_index": 44,
+"h_index": 45,
 "hybrid_year": 21,
 "in_doaj": false,
 "issn": [
@@ -21470,7 +21545,7 @@
 }
 ],
 "apc_source": "openalex",
-"citedness_2y": 5.97,
+"citedness_2y": 5.98,
 "country": "US",
 "diamond": false,
 "h_index": 172,
@@ -21490,7 +21565,7 @@
 "citedness_2y": 6.59,
 "country": "US",
 "diamond": false,
-"h_index": 212,
+"h_index": 214,
 "hybrid_year": 0,
 "in_doaj": false,
 "issn": [
@@ -21498,13 +21573,13 @@
 "1526-5447"
 ],
 "openalex": "S130252234",
-"works_year": 66
+"works_year": 67
 },
 "trets": {
 "access": "hybrid",
 "apc": [],
 "apc_source": null,
-"citedness_2y": 5.25,
+"citedness_2y": 5.27,
 "country": "US",
 "diamond": false,
 "h_index": 53,
@@ -21526,10 +21601,10 @@
 }
 ],
 "apc_source": "openalex",
-"citedness_2y": 15.58,
+"citedness_2y": 15.6,
 "country": "US",
 "diamond": false,
-"h_index": 255,
+"h_index": 256,
 "hybrid_year": 29,
 "in_doaj": false,
 "issn": [
@@ -21544,10 +21619,10 @@
 "access": "unknown",
 "apc": [],
 "apc_source": null,
-"citedness_2y": 5.51,
+"citedness_2y": 5.54,
 "country": "US",
 "diamond": false,
-"h_index": 33,
+"h_index": 34,
 "hybrid_year": 5,
 "in_doaj": false,
 "issn": [
@@ -21569,7 +21644,7 @@
 "citedness_2y": 9.18,
 "country": "US",
 "diamond": false,
-"h_index": 128,
+"h_index": 129,
 "hybrid_year": 8,
 "in_doaj": false,
 "issn": [
@@ -21588,10 +21663,10 @@
 }
 ],
 "apc_source": "openalex",
-"citedness_2y": 12.59,
+"citedness_2y": 12.67,
 "country": "US",
 "diamond": false,
-"h_index": 318,
+"h_index": 319,
 "hybrid_year": 20,
 "in_doaj": false,
 "issn": [
@@ -21611,10 +21686,10 @@
 }
 ],
 "apc_source": "openalex",
-"citedness_2y": 12.4,
+"citedness_2y": 12.42,
 "country": "US",
 "diamond": false,
-"h_index": 305,
+"h_index": 307,
 "hybrid_year": 16,
 "in_doaj": false,
 "issn": [
@@ -21655,7 +21730,7 @@
 }
 ],
 "apc_source": "openalex",
-"citedness_2y": 8.69,
+"citedness_2y": 8.7,
 "country": "US",
 "diamond": false,
 "h_index": 193,
@@ -21680,7 +21755,7 @@
 "citedness_2y": 7.88,
 "country": "US",
 "diamond": false,
-"h_index": 385,
+"h_index": 386,
 "hybrid_year": 32,
 "in_doaj": false,
 "issn": [
@@ -21699,7 +21774,7 @@
 }
 ],
 "apc_source": "openalex",
-"citedness_2y": 6.89,
+"citedness_2y": 6.92,
 "country": "US",
 "diamond": false,
 "h_index": 60,
@@ -21721,10 +21796,10 @@
 }
 ],
 "apc_source": "openalex",
-"citedness_2y": 8.34,
+"citedness_2y": 8.37,
 "country": "US",
 "diamond": false,
-"h_index": 235,
+"h_index": 237,
 "hybrid_year": 70,
 "in_doaj": false,
 "issn": [
@@ -21747,7 +21822,7 @@
 "citedness_2y": 3.97,
 "country": "US",
 "diamond": false,
-"h_index": 154,
+"h_index": 155,
 "hybrid_year": 14,
 "in_doaj": false,
 "issn": [
@@ -21766,10 +21841,10 @@
 }
 ],
 "apc_source": "openalex",
-"citedness_2y": 9.09,
+"citedness_2y": 9.1,
 "country": "US",
 "diamond": false,
-"h_index": 303,
+"h_index": 304,
 "hybrid_year": 55,
 "in_doaj": false,
 "issn": [
@@ -21791,7 +21866,7 @@
 "citedness_2y": 13.99,
 "country": "US",
 "diamond": false,
-"h_index": 320,
+"h_index": 321,
 "hybrid_year": 47,
 "in_doaj": false,
 "issn": [
@@ -21805,7 +21880,7 @@
 "access": "hybrid",
 "apc": [],
 "apc_source": null,
-"citedness_2y": 7.87,
+"citedness_2y": 7.89,
 "country": "US",
 "diamond": false,
 "h_index": 72,
@@ -21827,7 +21902,7 @@
 }
 ],
 "apc_source": "openalex",
-"citedness_2y": 6.7,
+"citedness_2y": 6.74,
 "country": "DE",
 "diamond": false,
 "h_index": 97,
@@ -21844,7 +21919,7 @@
 "access": "open",
 "apc": [],
 "apc_source": null,
-"citedness_2y": 1.14,
+"citedness_2y": 1.11,
 "country": "US",
 "diamond": false,
 "h_index": 44,
@@ -21865,7 +21940,7 @@
 }
 ],
 "apc_source": "openalex",
-"citedness_2y": 10.91,
+"citedness_2y": 10.96,
 "country": "GB",
 "diamond": false,
 "h_index": 164,
@@ -21882,7 +21957,7 @@
 "access": "open",
 "apc": [],
 "apc_source": "doaj",
-"citedness_2y": 8.12,
+"citedness_2y": 8.14,
 "country": null,
 "diamond": true,
 "h_index": 22,
@@ -21920,7 +21995,7 @@
 }
 ],
 "apc_source": "openalex",
-"citedness_2y": 4.62,
+"citedness_2y": 4.64,
 "country": "DE",
 "diamond": false,
 "h_index": 112,
@@ -21931,13 +22006,13 @@
 "1432-2315"
 ],
 "openalex": "S73060445",
-"works_year": 537
+"works_year": 539
 },
 "vciba": {
 "access": "open",
 "apc": [],
 "apc_source": "doaj",
-"citedness_2y": 11.44,
+"citedness_2y": 11.43,
 "country": "CN",
 "diamond": true,
 "h_index": 38,
@@ -21959,7 +22034,7 @@
 }
 ],
 "apc_source": "openalex",
-"citedness_2y": 7.99,
+"citedness_2y": 7.97,
 "country": "US",
 "diamond": false,
 "h_index": 83,
@@ -21981,7 +22056,7 @@
 }
 ],
 "apc_source": "doaj",
-"citedness_2y": 6.32,
+"citedness_2y": 6.35,
 "country": "NL",
 "diamond": false,
 "h_index": 40,
@@ -22003,7 +22078,7 @@
 }
 ],
 "apc_source": "openalex",
-"citedness_2y": 5.14,
+"citedness_2y": 5.18,
 "country": "FR",
 "diamond": false,
 "h_index": 62,
@@ -22026,7 +22101,7 @@
 }
 ],
 "apc_source": "doaj",
-"citedness_2y": 10.52,
+"citedness_2y": 10.95,
 "country": "CH",
 "diamond": false,
 "h_index": 22,
@@ -22042,7 +22117,7 @@
 "access": "open",
 "apc": [],
 "apc_source": "doaj",
-"citedness_2y": 15.97,
+"citedness_2y": 16.01,
 "country": null,
 "diamond": true,
 "h_index": 31,
@@ -22062,7 +22137,7 @@
 "citedness_2y": 2.53,
 "country": "DE",
 "diamond": true,
-"h_index": 29,
+"h_index": 28,
 "hybrid_year": 0,
 "in_doaj": true,
 "issn": [
@@ -22103,7 +22178,7 @@
 }
 ],
 "apc_source": "openalex",
-"citedness_2y": 2.82,
+"citedness_2y": 2.88,
 "country": "US",
 "diamond": false,
 "h_index": 57,
@@ -22133,10 +22208,10 @@
 }
 ],
 "apc_source": "doaj",
-"citedness_2y": 9.55,
+"citedness_2y": 9.64,
 "country": "GB",
 "diamond": false,
-"h_index": 117,
+"h_index": 119,
 "hybrid_year": 0,
 "in_doaj": true,
 "issn": [
@@ -22155,7 +22230,7 @@
 }
 ],
 "apc_source": "doaj",
-"citedness_2y": 8.54,
+"citedness_2y": 8.51,
 "country": "CN",
 "diamond": false,
 "h_index": 42,
@@ -22177,7 +22252,7 @@
 }
 ],
 "apc_source": "openalex",
-"citedness_2y": 5.27,
+"citedness_2y": 5.28,
 "country": "US",
 "diamond": false,
 "h_index": 102,
@@ -22199,7 +22274,7 @@
 }
 ],
 "apc_source": "openalex",
-"citedness_2y": 11.2,
+"citedness_2y": 11.21,
 "country": "US",
 "diamond": false,
 "h_index": 228,
@@ -22221,7 +22296,7 @@
 }
 ],
 "apc_source": "openalex",
-"citedness_2y": 7.07,
+"citedness_2y": 7.08,
 "country": "US",
 "diamond": false,
 "h_index": 149,
@@ -22276,7 +22351,7 @@
 "1530-8677"
 ],
 "openalex": "S235346",
-"works_year": 16
+"works_year": 15
 },
 "widm": {
 "access": "hybrid",
@@ -22287,10 +22362,10 @@
 }
 ],
 "apc_source": "openalex",
-"citedness_2y": 25.96,
+"citedness_2y": 29.52,
 "country": "US",
 "diamond": false,
-"h_index": 112,
+"h_index": 113,
 "hybrid_year": 23,
 "in_doaj": false,
 "issn": [
@@ -22298,7 +22373,7 @@
 "1942-4795"
 ],
 "openalex": "S2505707916",
-"works_year": 66
+"works_year": 62
 },
 "winet": {
 "access": "hybrid",
@@ -22312,7 +22387,7 @@
 "citedness_2y": 4.99,
 "country": "NL",
 "diamond": false,
-"h_index": 132,
+"h_index": 133,
 "hybrid_year": 5,
 "in_doaj": false,
 "issn": [
@@ -22331,7 +22406,7 @@
 }
 ],
 "apc_source": "openalex",
-"citedness_2y": 0.41,
+"citedness_2y": 0.42,
 "country": "DE",
 "diamond": false,
 "h_index": 13,
@@ -22353,10 +22428,10 @@
 }
 ],
 "apc_source": "openalex",
-"citedness_2y": 3.91,
+"citedness_2y": 3.92,
 "country": "NL",
 "diamond": false,
-"h_index": 122,
+"h_index": 123,
 "hybrid_year": 9,
 "in_doaj": false,
 "issn": [
@@ -22403,7 +22478,7 @@
 "1864-2950"
 ],
 "openalex": "S951647178",
-"works_year": 68
+"works_year": 63
 }
 },
 "rules": {
@@ -22417,13 +22492,13 @@
 "schema_version": 1,
 "sources": {
 "doaj": {
-"issns": 36236,
+"issns": 36309,
 "licence": "CC0 (journal-level metadata)",
-"sha256": "23ec27a46591c71700ee00a5a8410edb872b6f31dd9e4310b3e82372cd526152",
+"sha256": "f79fcfa8ece6d44f3da122c5df768ad1b33615ff12c7a6569314714e8046a8de",
 "url": "https://doaj.org/csv"
 },
 "openalex": {
-"found": 1067,
+"found": 1070,
 "licence": "CC0",
 "url": "https://api.openalex.org"
 }
