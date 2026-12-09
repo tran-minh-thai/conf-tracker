@@ -1,20 +1,20 @@
 {
  "schema_version": 2,
- "last_updated": "2026-12-08T10:37:13+00:00",
- "total": 655,
+ "last_updated": "2026-12-09T10:48:52+00:00",
+ "total": 653,
  "counts": {
-  "total": 655,
-  "open_confirmed": 282,
-  "estimated": 275,
-  "ranked": 439,
-  "ccfddl": 474,
-  "wikicfp": 166
+  "total": 653,
+  "open_confirmed": 274,
+  "estimated": 278,
+  "ranked": 442,
+  "ccfddl": 477,
+  "wikicfp": 161
  },
  "source_stats": {
   "ccfddl": {
    "series": 391,
    "confirmed": 207,
-   "estimated": 267,
+   "estimated": 270,
    "unknown_tz": []
   },
   "wikicfp": {
@@ -29,10 +29,10 @@
    "estimated": 8
   },
   "merge": {
-   "wikicfp_dup": 83,
+   "wikicfp_dup": 88,
    "wikicfp_inherited": 0,
    "wikicfp_replaced_estimate": 0,
-   "wikicfp_added": 166,
+   "wikicfp_added": 161,
    "curated_added": 15,
    "curated_replaced_estimate": 0,
    "curated_skipped_confirmed": 0,
@@ -10206,132 +10206,6 @@
    "checked": null
   },
   {
-   "id": "wikicfp_ipmi2027",
-   "acronym": "IPMI",
-   "full_name": "Information Processing in Medical Imaging (IPMI) 2027",
-   "year": 2027,
-   "kind": "conference",
-   "sub": "OT",
-   "topic": "Outside Computing",
-   "rank": {
-    "ccf": null,
-    "core": null,
-    "thcpl": null
-   },
-   "dblp": null,
-   "url": "http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=199677&copyownerid=199001",
-   "timezone": "AoE",
-   "tz_known": false,
-   "deadlines": [
-    {
-     "type": "paper",
-     "iso": "2026-12-08T11:59:59Z",
-     "comment": ""
-    }
-   ],
-   "date": "Jun 27, 2027 - Jul 2, 2027",
-   "event_start": "2027-06-27",
-   "event_end": "2027-07-02",
-   "place": "Lake Stukely, QC, Canada",
-   "city": "Lake Stukely",
-   "country": "Canada",
-   "mode": "in-person",
-   "status": "confirmed",
-   "estimated_from": null,
-   "accept_rates": [],
-   "source": "wikicfp",
-   "wikicfp_category": "machine learning",
-   "scope": "international",
-   "fees": null,
-   "keywords": [],
-   "publisher": null,
-   "checked": null
-  },
-  {
-   "id": "wikicfp_lrelth2027",
-   "acronym": "LRE-LTH",
-   "full_name": "Language Resources and Evaluation Special Issue on Language Technologies for Health",
-   "year": 2027,
-   "kind": "conference",
-   "sub": "MX",
-   "topic": "Interdisciplinary / Emerging",
-   "rank": {
-    "ccf": null,
-    "core": null,
-    "thcpl": null
-   },
-   "dblp": null,
-   "url": "http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=203802&copyownerid=320",
-   "timezone": "AoE",
-   "tz_known": false,
-   "deadlines": [
-    {
-     "type": "paper",
-     "iso": "2026-12-08T11:59:59Z",
-     "comment": ""
-    }
-   ],
-   "date": "N/A",
-   "event_start": null,
-   "event_end": null,
-   "place": "N/A",
-   "city": "",
-   "country": "TBD",
-   "mode": "tbd",
-   "status": "confirmed",
-   "estimated_from": null,
-   "accept_rates": [],
-   "source": "wikicfp",
-   "wikicfp_category": "artificial intelligence",
-   "scope": "international",
-   "fees": null,
-   "keywords": [],
-   "publisher": null,
-   "checked": null
-  },
-  {
-   "id": "wikicfp_aias2027",
-   "acronym": "AIAS",
-   "full_name": "2027 2nd International Conference on Artificial Intelligence, Autonomous Systems, and Aerospace",
-   "year": 2027,
-   "kind": "conference",
-   "sub": "AI",
-   "topic": "Artificial Intelligence",
-   "rank": {
-    "ccf": null,
-    "core": null,
-    "thcpl": null
-   },
-   "dblp": null,
-   "url": "http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=204533&copyownerid=163220",
-   "timezone": "AoE",
-   "tz_known": false,
-   "deadlines": [
-    {
-     "type": "paper",
-     "iso": "2026-12-09T11:59:59Z",
-     "comment": ""
-    }
-   ],
-   "date": "Jan 8, 2027 - Jan 10, 2027",
-   "event_start": "2027-01-08",
-   "event_end": "2027-01-10",
-   "place": "Nanjing, China",
-   "city": "Nanjing",
-   "country": "China",
-   "mode": "in-person",
-   "status": "confirmed",
-   "estimated_from": null,
-   "accept_rates": [],
-   "source": "wikicfp",
-   "wikicfp_category": "artificial intelligence",
-   "scope": "international",
-   "fees": null,
-   "keywords": [],
-   "publisher": null,
-   "checked": null
-  },
-  {
    "id": "wikicfp_aionhpc2027",
    "acronym": "AIonHPC",
    "full_name": "AI on HPC - Performance Engineering, Challenges and Opportunities",
@@ -10418,132 +10292,6 @@
    "estimated_from": null,
    "accept_rates": [],
    "source": "ccfddl",
-   "scope": "international",
-   "fees": null,
-   "keywords": [],
-   "publisher": null,
-   "checked": null
-  },
-  {
-   "id": "wikicfp_icaif2027",
-   "acronym": "IC-AIF",
-   "full_name": "2027 2nd International Conference on Artificial Intelligence and Fintech",
-   "year": 2027,
-   "kind": "conference",
-   "sub": "AI",
-   "topic": "Artificial Intelligence",
-   "rank": {
-    "ccf": null,
-    "core": null,
-    "thcpl": null
-   },
-   "dblp": null,
-   "url": "http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=204466&copyownerid=163220",
-   "timezone": "AoE",
-   "tz_known": false,
-   "deadlines": [
-    {
-     "type": "paper",
-     "iso": "2026-12-09T11:59:59Z",
-     "comment": ""
-    }
-   ],
-   "date": "Jan 8, 2027 - Jan 10, 2027",
-   "event_start": "2027-01-08",
-   "event_end": "2027-01-10",
-   "place": "Guangzhou, China",
-   "city": "Guangzhou",
-   "country": "China",
-   "mode": "in-person",
-   "status": "confirmed",
-   "estimated_from": null,
-   "accept_rates": [],
-   "source": "wikicfp",
-   "wikicfp_category": "artificial intelligence",
-   "scope": "international",
-   "fees": null,
-   "keywords": [],
-   "publisher": null,
-   "checked": null
-  },
-  {
-   "id": "wikicfp_iceua2027",
-   "acronym": "ICEUA",
-   "full_name": "2027 6th International Conference on Energy Utilization and Automation",
-   "year": 2027,
-   "kind": "conference",
-   "sub": "OT",
-   "topic": "Outside Computing",
-   "rank": {
-    "ccf": null,
-    "core": null,
-    "thcpl": null
-   },
-   "dblp": null,
-   "url": "http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=204457&copyownerid=163220",
-   "timezone": "AoE",
-   "tz_known": false,
-   "deadlines": [
-    {
-     "type": "paper",
-     "iso": "2026-12-09T11:59:59Z",
-     "comment": ""
-    }
-   ],
-   "date": "Jan 8, 2027 - Jan 10, 2027",
-   "event_start": "2027-01-08",
-   "event_end": "2027-01-10",
-   "place": "Xuzhou, China",
-   "city": "Xuzhou",
-   "country": "China",
-   "mode": "in-person",
-   "status": "confirmed",
-   "estimated_from": null,
-   "accept_rates": [],
-   "source": "wikicfp",
-   "wikicfp_category": "artificial intelligence",
-   "scope": "international",
-   "fees": null,
-   "keywords": [],
-   "publisher": null,
-   "checked": null
-  },
-  {
-   "id": "wikicfp_peai2027",
-   "acronym": "PEAI",
-   "full_name": "2027 4th International Conference on Power Electronics and Artificial Intelligence",
-   "year": 2027,
-   "kind": "conference",
-   "sub": "AI",
-   "topic": "Artificial Intelligence",
-   "rank": {
-    "ccf": null,
-    "core": null,
-    "thcpl": null
-   },
-   "dblp": null,
-   "url": "http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=204416&copyownerid=163220",
-   "timezone": "AoE",
-   "tz_known": false,
-   "deadlines": [
-    {
-     "type": "paper",
-     "iso": "2026-12-09T11:59:59Z",
-     "comment": ""
-    }
-   ],
-   "date": "Jan 8, 2027 - Jan 10, 2027",
-   "event_start": "2027-01-08",
-   "event_end": "2027-01-10",
-   "place": "Shanghai, China",
-   "city": "Shanghai",
-   "country": "China",
-   "mode": "in-person",
-   "status": "confirmed",
-   "estimated_from": null,
-   "accept_rates": [],
-   "source": "wikicfp",
-   "wikicfp_category": "artificial intelligence",
    "scope": "international",
    "fees": null,
    "keywords": [],
@@ -12572,7 +12320,7 @@
    "estimated_from": null,
    "accept_rates": [],
    "source": "wikicfp",
-   "wikicfp_category": "software engineering",
+   "wikicfp_category": "artificial intelligence",
    "scope": "international",
    "fees": null,
    "keywords": [],
@@ -13202,7 +12950,7 @@
    "estimated_from": null,
    "accept_rates": [],
    "source": "wikicfp",
-   "wikicfp_category": "security",
+   "wikicfp_category": "artificial intelligence",
    "scope": "international",
    "fees": null,
    "keywords": [],
@@ -13757,7 +13505,7 @@
    "estimated_from": null,
    "accept_rates": [],
    "source": "wikicfp",
-   "wikicfp_category": "machine learning",
+   "wikicfp_category": "artificial intelligence",
    "scope": "international",
    "fees": null,
    "keywords": [],
@@ -14135,7 +13883,7 @@
    "estimated_from": null,
    "accept_rates": [],
    "source": "wikicfp",
-   "wikicfp_category": "security",
+   "wikicfp_category": "artificial intelligence",
    "scope": "international",
    "fees": null,
    "keywords": [],
@@ -14765,7 +14513,7 @@
    "estimated_from": null,
    "accept_rates": [],
    "source": "wikicfp",
-   "wikicfp_category": "computer science",
+   "wikicfp_category": "machine learning",
    "scope": "international",
    "fees": null,
    "keywords": [],
@@ -15185,7 +14933,7 @@
    "estimated_from": null,
    "accept_rates": [],
    "source": "wikicfp",
-   "wikicfp_category": "computer networks",
+   "wikicfp_category": "artificial intelligence",
    "scope": "international",
    "fees": null,
    "keywords": [],
@@ -18510,7 +18258,7 @@
     "thcpl": "B"
    },
    "dblp": "nossdav",
-   "url": "https://nossdav.org/",
+   "url": "https://nossdav.org/2027/",
    "timezone": "AoE",
    "tz_known": true,
    "deadlines": [
@@ -18525,9 +18273,9 @@
      "comment": ""
     }
    ],
-   "date": "TBD",
-   "event_start": null,
-   "event_end": null,
+   "date": "April 2, 2027",
+   "event_start": "2027-04-02",
+   "event_end": "2027-04-02",
    "place": "Ghent, Belgium",
    "city": "Ghent",
    "country": "Belgium",
@@ -19580,6 +19328,11 @@
     {
      "type": "paper",
      "iso": "2027-02-01T05:00:00Z",
+     "comment": ""
+    },
+    {
+     "type": "notification",
+     "iso": "2027-04-02T11:59:59Z",
      "comment": ""
     }
    ],
@@ -29701,6 +29454,48 @@
    "estimated_from": null,
    "accept_rates": [],
    "source": "ccfddl",
+   "scope": "international",
+   "fees": null,
+   "keywords": [],
+   "publisher": null,
+   "checked": null
+  },
+  {
+   "id": "wikicfp_icngcct2027",
+   "acronym": "ICNGCCT",
+   "full_name": "9th International Conference on Next Generation Computing and Communication Technologies",
+   "year": 2027,
+   "kind": "conference",
+   "sub": "NW",
+   "topic": "Computer Networks",
+   "rank": {
+    "ccf": null,
+    "core": null,
+    "thcpl": null
+   },
+   "dblp": null,
+   "url": "http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=204680&copyownerid=201538",
+   "timezone": "AoE",
+   "tz_known": false,
+   "deadlines": [
+    {
+     "type": "paper",
+     "iso": "2027-05-16T11:59:59Z",
+     "comment": ""
+    }
+   ],
+   "date": "Oct 14, 2027 - Oct 15, 2027",
+   "event_start": "2027-10-14",
+   "event_end": "2027-10-15",
+   "place": "Frankfurt am Main, Germany",
+   "city": "Frankfurt am Main",
+   "country": "Germany",
+   "mode": "in-person",
+   "status": "confirmed",
+   "estimated_from": null,
+   "accept_rates": [],
+   "source": "wikicfp",
+   "wikicfp_category": "security",
    "scope": "international",
    "fees": null,
    "keywords": [],
@@ -41014,6 +40809,62 @@
    "checked": null
   },
   {
+   "id": "codaspy28-est",
+   "acronym": "CODASPY",
+   "full_name": "ACM Conference on Data and Application Security and Privacy",
+   "year": 2028,
+   "kind": "conference",
+   "sub": "SC",
+   "topic": "Security & Privacy",
+   "rank": {
+    "ccf": "C",
+    "core": null,
+    "thcpl": null
+   },
+   "dblp": "codaspy",
+   "url": "https://www.codaspy.org/2027/",
+   "timezone": "AoE",
+   "tz_known": true,
+   "deadlines": [
+    {
+     "type": "abstract",
+     "iso": "2027-12-01T11:59:59Z",
+     "comment": ""
+    },
+    {
+     "type": "paper",
+     "iso": "2027-12-08T11:59:59Z",
+     "comment": ""
+    },
+    {
+     "type": "rebuttal",
+     "iso": "2028-01-23T11:59:59Z",
+     "comment": ""
+    },
+    {
+     "type": "notification",
+     "iso": "2028-01-26T11:59:59Z",
+     "comment": ""
+    }
+   ],
+   "date": "TBD",
+   "event_start": null,
+   "event_end": null,
+   "place": "TBD",
+   "city": "",
+   "country": "TBD",
+   "mode": "tbd",
+   "status": "estimated",
+   "estimated_from": 2027,
+   "accept_rates": [],
+   "source": "ccfddl",
+   "scope": "international",
+   "fees": null,
+   "keywords": [],
+   "publisher": null,
+   "checked": null
+  },
+  {
    "id": "cscwd28-est",
    "acronym": "CSCWD",
    "full_name": "International Conference on Computer Supported Cooperative Work in Design",
@@ -41120,6 +40971,164 @@
     "intelligent information technology",
     "information systems"
    ]
+  },
+  {
+   "id": "osdi28-est",
+   "acronym": "OSDI",
+   "full_name": "USENIX Symposium on Operating Systems Design and Implementation",
+   "year": 2028,
+   "kind": "conference",
+   "sub": "SE",
+   "topic": "Software Engineering",
+   "rank": {
+    "ccf": "A",
+    "core": "A*",
+    "thcpl": "A"
+   },
+   "dblp": "osdi",
+   "url": "https://www.usenix.org/conference/osdi27",
+   "timezone": "UTC",
+   "tz_known": true,
+   "deadlines": [
+    {
+     "type": "abstract",
+     "iso": "2027-12-01T22:59:59Z",
+     "comment": ""
+    },
+    {
+     "type": "paper",
+     "iso": "2027-12-08T22:59:59Z",
+     "comment": ""
+    },
+    {
+     "type": "notification",
+     "iso": "2028-03-17T11:59:59Z",
+     "comment": ""
+    }
+   ],
+   "date": "TBD",
+   "event_start": null,
+   "event_end": null,
+   "place": "TBD",
+   "city": "",
+   "country": "TBD",
+   "mode": "tbd",
+   "status": "estimated",
+   "estimated_from": 2027,
+   "accept_rates": [
+    {
+     "year": 2021,
+     "rate": 0.1879,
+     "accepted": 31,
+     "submitted": 165
+    },
+    {
+     "year": 2022,
+     "rate": 0.1937,
+     "accepted": 49,
+     "submitted": 253
+    },
+    {
+     "year": 2023,
+     "rate": 0.1961,
+     "accepted": 50,
+     "submitted": 255
+    },
+    {
+     "year": 2024,
+     "rate": 0.1801,
+     "accepted": 49,
+     "submitted": 272
+    },
+    {
+     "year": 2025,
+     "rate": 0.1563,
+     "accepted": 53,
+     "submitted": 339
+    },
+    {
+     "year": 2026,
+     "rate": 0.2003,
+     "accepted": 134,
+     "submitted": 669
+    }
+   ],
+   "source": "ccfddl",
+   "scope": "international",
+   "fees": null,
+   "keywords": [],
+   "publisher": null,
+   "checked": null
+  },
+  {
+   "id": "ics28-est",
+   "acronym": "ICS",
+   "full_name": "ACM International Conference on Supercomputing",
+   "year": 2028,
+   "kind": "conference",
+   "sub": "DS",
+   "topic": "Computer Architecture & Systems",
+   "rank": {
+    "ccf": "B",
+    "core": "A",
+    "thcpl": "B"
+   },
+   "dblp": "ics",
+   "url": "https://klab-ai3.github.io/ics2027/",
+   "timezone": "AoE",
+   "tz_known": true,
+   "deadlines": [
+    {
+     "type": "abstract",
+     "iso": "2027-12-02T11:59:59Z",
+     "comment": ""
+    },
+    {
+     "type": "paper",
+     "iso": "2027-12-08T11:59:59Z",
+     "comment": ""
+    },
+    {
+     "type": "notification",
+     "iso": "2028-03-13T11:59:59Z",
+     "comment": ""
+    }
+   ],
+   "date": "TBD",
+   "event_start": null,
+   "event_end": null,
+   "place": "TBD",
+   "city": "",
+   "country": "TBD",
+   "mode": "tbd",
+   "status": "estimated",
+   "estimated_from": 2027,
+   "accept_rates": [
+    {
+     "year": 2021,
+     "rate": 0.2484,
+     "accepted": 39,
+     "submitted": 157
+    },
+    {
+     "year": 2022,
+     "rate": 0.2422,
+     "accepted": 39,
+     "submitted": 161
+    },
+    {
+     "year": 2023,
+     "rate": 0.2941,
+     "accepted": 40,
+     "submitted": 136
+    }
+   ],
+   "source": "ccfddl",
+   "scope": "international",
+   "fees": null,
+   "keywords": [],
+   "publisher": null,
+   "checked": null
   },
   {
    "id": "wowmom28-est",
