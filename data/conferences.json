@@ -1,20 +1,20 @@
 {
  "schema_version": 2,
- "last_updated": "2026-12-09T10:48:52+00:00",
- "total": 653,
+ "last_updated": "2026-12-10T14:00:40+00:00",
+ "total": 651,
  "counts": {
-  "total": 653,
-  "open_confirmed": 274,
-  "estimated": 278,
+  "total": 651,
+  "open_confirmed": 271,
+  "estimated": 279,
   "ranked": 442,
   "ccfddl": 477,
-  "wikicfp": 161
+  "wikicfp": 159
  },
  "source_stats": {
   "ccfddl": {
    "series": 391,
-   "confirmed": 207,
-   "estimated": 270,
+   "confirmed": 206,
+   "estimated": 271,
    "unknown_tz": []
   },
   "wikicfp": {
@@ -29,10 +29,10 @@
    "estimated": 8
   },
   "merge": {
-   "wikicfp_dup": 88,
+   "wikicfp_dup": 86,
    "wikicfp_inherited": 0,
    "wikicfp_replaced_estimate": 0,
-   "wikicfp_added": 161,
+   "wikicfp_added": 159,
    "curated_added": 15,
    "curated_replaced_estimate": 0,
    "curated_skipped_confirmed": 0,
@@ -2617,52 +2617,6 @@
    "checked": null
   },
   {
-   "id": "mmasia26",
-   "acronym": "MMAsia",
-   "full_name": "ACM Multimedia Asia",
-   "year": 2026,
-   "kind": "conference",
-   "sub": "CG",
-   "topic": "Computer Graphics & Multimedia",
-   "rank": {
-    "ccf": "C",
-    "core": "C",
-    "thcpl": null
-   },
-   "dblp": "mmasia",
-   "url": "https://www.mmasia2026.org/",
-   "timezone": "AoE",
-   "tz_known": true,
-   "deadlines": [
-    {
-     "type": "paper",
-     "iso": "2026-08-15T11:59:59Z",
-     "comment": ""
-    },
-    {
-     "type": "notification",
-     "iso": "2026-10-10T11:59:59Z",
-     "comment": ""
-    }
-   ],
-   "date": "December 15-18, 2026",
-   "event_start": "2026-12-15",
-   "event_end": "2026-12-18",
-   "place": "VinUniversity, Hanoi, Vietnam",
-   "city": "Hanoi",
-   "country": "Vietnam",
-   "mode": "in-person",
-   "status": "confirmed",
-   "estimated_from": null,
-   "accept_rates": [],
-   "source": "ccfddl",
-   "scope": "international",
-   "fees": null,
-   "keywords": [],
-   "publisher": null,
-   "checked": null
-  },
-  {
    "id": "wsdm27",
    "acronym": "WSDM",
    "full_name": "International Conference on Web Search and Data Mining",
@@ -4670,7 +4624,7 @@
     },
     {
      "type": "notification",
-     "iso": "2027-02-02T11:59:59Z",
+     "iso": "2026-12-17T11:59:59Z",
      "comment": ""
     }
    ],
@@ -5156,7 +5110,7 @@
     },
     {
      "type": "rebuttal",
-     "iso": "2026-11-23T11:59:59Z",
+     "iso": "2026-11-25T11:59:59Z",
      "comment": ""
     },
     {
@@ -10206,48 +10160,6 @@
    "checked": null
   },
   {
-   "id": "wikicfp_aionhpc2027",
-   "acronym": "AIonHPC",
-   "full_name": "AI on HPC - Performance Engineering, Challenges and Opportunities",
-   "year": 2027,
-   "kind": "conference",
-   "sub": "AI",
-   "topic": "Artificial Intelligence",
-   "rank": {
-    "ccf": null,
-    "core": null,
-    "thcpl": null
-   },
-   "dblp": null,
-   "url": "http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=204431&copyownerid=197219",
-   "timezone": "AoE",
-   "tz_known": false,
-   "deadlines": [
-    {
-     "type": "paper",
-     "iso": "2026-12-09T11:59:59Z",
-     "comment": ""
-    }
-   ],
-   "date": "Mar 1, 2027 - Mar 4, 2027",
-   "event_start": "2027-03-01",
-   "event_end": "2027-03-04",
-   "place": "Singapore",
-   "city": "Singapore",
-   "country": "Singapore",
-   "mode": "in-person",
-   "status": "confirmed",
-   "estimated_from": null,
-   "accept_rates": [],
-   "source": "wikicfp",
-   "wikicfp_category": "artificial intelligence",
-   "scope": "international",
-   "fees": null,
-   "keywords": [],
-   "publisher": null,
-   "checked": null
-  },
-  {
    "id": "ets2027",
    "acronym": "ETS",
    "full_name": "IEEE European Test Symposium",
@@ -10292,48 +10204,6 @@
    "estimated_from": null,
    "accept_rates": [],
    "source": "ccfddl",
-   "scope": "international",
-   "fees": null,
-   "keywords": [],
-   "publisher": null,
-   "checked": null
-  },
-  {
-   "id": "wikicfp_wistp2027",
-   "acronym": "WISTP",
-   "full_name": "15th International Conference on Information Security Theory and Practice",
-   "year": 2027,
-   "kind": "conference",
-   "sub": "SC",
-   "topic": "Security & Privacy",
-   "rank": {
-    "ccf": null,
-    "core": null,
-    "thcpl": null
-   },
-   "dblp": null,
-   "url": "http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=203289&copyownerid=200484",
-   "timezone": "AoE",
-   "tz_known": false,
-   "deadlines": [
-    {
-     "type": "paper",
-     "iso": "2026-12-10T11:59:59Z",
-     "comment": ""
-    }
-   ],
-   "date": "Mar 19, 2027 - Mar 21, 2027",
-   "event_start": "2027-03-19",
-   "event_end": "2027-03-21",
-   "place": "Djerba, Tunisia",
-   "city": "Djerba",
-   "country": "Tunisia",
-   "mode": "in-person",
-   "status": "confirmed",
-   "estimated_from": null,
-   "accept_rates": [],
-   "source": "wikicfp",
-   "wikicfp_category": "artificial intelligence",
    "scope": "international",
    "fees": null,
    "keywords": [],
@@ -12603,9 +12473,9 @@
      "comment": ""
     }
    ],
-   "date": "Jan 30, 2027 - Jan 31, 2027",
-   "event_start": "2027-01-30",
-   "event_end": "2027-01-31",
+   "date": "Jun 26, 2027 - Jun 27, 2027",
+   "event_start": "2027-06-26",
+   "event_end": "2027-06-27",
    "place": "Copenhagen, Denmark",
    "city": "Copenhagen",
    "country": "Denmark",
@@ -13116,9 +12986,9 @@
      "comment": ""
     }
    ],
-   "date": "Jan 30, 2027 - Jan 31, 2027",
-   "event_start": "2027-01-30",
-   "event_end": "2027-01-31",
+   "date": "Jun 26, 2027 - Jun 27, 2027",
+   "event_start": "2027-06-26",
+   "event_end": "2027-06-27",
    "place": "Copenhagen, Denmark",
    "city": "Copenhagen",
    "country": "Denmark",
@@ -13200,9 +13070,9 @@
      "comment": ""
     }
    ],
-   "date": "Jan 30, 2027 - Jan 31, 2027",
-   "event_start": "2027-01-30",
-   "event_end": "2027-01-31",
+   "date": "Jun 26, 2027 - Jun 27, 2027",
+   "event_start": "2027-06-26",
+   "event_end": "2027-06-27",
    "place": "Copenhagen, Denmark",
    "city": "Copenhagen",
    "country": "Denmark",
@@ -14334,9 +14204,9 @@
      "comment": ""
     }
    ],
-   "date": "Jan 30, 2027 - Jan 31, 2027",
-   "event_start": "2027-01-30",
-   "event_end": "2027-01-31",
+   "date": "Jun 26, 2027 - Jun 27, 2027",
+   "event_start": "2027-06-26",
+   "event_end": "2027-06-27",
    "place": "Copenhagen, Denmark",
    "city": "Copenhagen",
    "country": "Denmark",
@@ -14964,9 +14834,9 @@
      "comment": ""
     }
    ],
-   "date": "Jan 30, 2027 - Jan 31, 2027",
-   "event_start": "2027-01-30",
-   "event_end": "2027-01-31",
+   "date": "Jun 26, 2027 - Jun 27, 2027",
+   "event_start": "2027-06-26",
+   "event_end": "2027-06-27",
    "place": "Copenhagen, Denmark",
    "city": "Copenhagen",
    "country": "Denmark",
@@ -15300,9 +15170,9 @@
      "comment": ""
     }
    ],
-   "date": "Jan 30, 2027 - Jan 31, 2027",
-   "event_start": "2027-01-30",
-   "event_end": "2027-01-31",
+   "date": "Jun 26, 2027 - Jun 27, 2027",
+   "event_start": "2027-06-26",
+   "event_end": "2027-06-27",
    "place": "Copenhagen, Denmark",
    "city": "Copenhagen",
    "country": "Denmark",
@@ -37352,7 +37222,7 @@
     },
     {
      "type": "notification",
-     "iso": "2028-02-02T11:59:59Z",
+     "iso": "2027-12-17T11:59:59Z",
      "comment": ""
     }
    ],
@@ -37745,7 +37615,7 @@
     },
     {
      "type": "rebuttal",
-     "iso": "2027-11-23T11:59:59Z",
+     "iso": "2027-11-25T11:59:59Z",
      "comment": ""
     },
     {
@@ -41051,6 +40921,64 @@
      "rate": 0.2003,
      "accepted": 134,
      "submitted": 669
+    }
+   ],
+   "source": "ccfddl",
+   "scope": "international",
+   "fees": null,
+   "keywords": [],
+   "publisher": null,
+   "checked": null
+  },
+  {
+   "id": "ccgrid28-est",
+   "acronym": "CCGRID",
+   "full_name": "IEEE International Symposium on Cluster, Cloud and Internet Computing",
+   "year": 2028,
+   "kind": "conference",
+   "sub": "DS",
+   "topic": "Computer Architecture & Systems",
+   "rank": {
+    "ccf": "C",
+    "core": "B",
+    "thcpl": "B"
+   },
+   "dblp": "ccgrid",
+   "url": "https://hpcclab.org/ccgrid27/",
+   "timezone": "AoE",
+   "tz_known": true,
+   "deadlines": [
+    {
+     "type": "abstract",
+     "iso": "2027-12-02T11:59:59Z",
+     "comment": ""
+    },
+    {
+     "type": "paper",
+     "iso": "2027-12-09T11:59:59Z",
+     "comment": ""
+    },
+    {
+     "type": "notification",
+     "iso": "2028-02-02T11:59:59Z",
+     "comment": ""
+    }
+   ],
+   "date": "TBD",
+   "event_start": null,
+   "event_end": null,
+   "place": "TBD",
+   "city": "",
+   "country": "TBD",
+   "mode": "tbd",
+   "status": "estimated",
+   "estimated_from": 2027,
+   "accept_rates": [
+    {
+     "year": 2021,
+     "rate": 0.2609,
+     "accepted": 60,
+     "submitted": 230
     }
    ],
    "source": "ccfddl",
