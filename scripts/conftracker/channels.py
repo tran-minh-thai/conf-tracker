@@ -2,13 +2,16 @@
 """Venue ranking channels for "find venues for a paper" (data/venue_channels.json).
 
 Three channels, each a set of per-venue term weights built from aggregated counts only:
-  titles   - DBLP paper titles (CC0), cosine weights (share x idf, top 120, L2), recency 0.85;
+  titles   - DBLP paper titles (CC0), cosine weights (share x idf, top 160, L2), recency 0.85;
   keywords - OpenAlex keywords and topics of the venue's papers (CC0), BM25 (k1 2.0, b 1.0), recency 0.7;
   arxiv    - terms of the arXiv abstracts of the venue's papers (CC0), cosine weights, recency 0.85.
 A paper's text is scored in each channel, each channel's scores are divided by that query's best
 score, and the results are summed with weights 1, 1 and 0.25. The settings were chosen on a
 validation half of held-out 2025 abstracts and checked once on the other half
-(evaluation/channel-ranking-*.json). Mirrored in assets/match.js and the iOS ConfCore package;
+(evaluation/channel-ranking-*.json); the titles cut (top 160) by the same protocol in
+evaluation/truncation-*.json. build_channel also accepts two selection options measured there and not
+used in the published file: "select_exp" (select terms by share x idf^e) and "floor_lift"/"floor_papers"
+(keep specific terms beyond top_k). Mirrored in assets/match.js and the iOS ConfCore package;
 tests/fixtures/channel_cases.json keeps the three in step.
 """
 from __future__ import annotations
@@ -19,7 +22,7 @@ from collections import Counter, defaultdict
 from .profiles import term_specificity, tokens, withheld
 
 CHANNELS = {
-    "titles": {"method": "cosine", "recency": 0.85, "phrase": 1.0, "top_k": 120},
+    "titles": {"method": "cosine", "recency": 0.85, "phrase": 1.0, "top_k": 160},
     "keywords": {"method": "bm25", "k1": 2.0, "b": 1.0, "recency": 0.7, "phrase": 1.5},
     "arxiv": {"method": "cosine", "recency": 0.85, "phrase": 1.0, "top_k": 120},
 }
@@ -45,9 +48,14 @@ def build_channel(counts: dict, spec: dict, n_venues: int, end_year: int, drop_w
     venues = {}
     if spec["method"] == "cosine":
         idf = {t: math.log((big_n + 1) / (x + 1)) + 1 for t, x in df.items()}
+        keep = _floor_terms(counts, tf, spec)
+        e = spec.get("select_exp", 1.0)
         for k, terms in tf.items():
             n = counts[k][0]
-            w = sorted(((t, c / n * idf[t]) for t, c in terms.items()), key=lambda x: (-x[1], x[0]))[:spec["top_k"]]
+            # terms are selected by share x idf^e (e = 1: by weight); the weight itself is share x idf
+            sel = sorted(terms, key=lambda t: (-(terms[t] / n * idf[t] ** e), t))[:spec["top_k"]]
+            sel = set(sel) | keep.get(k, set())
+            w = sorted(((t, terms[t] / n * idf[t]) for t in sel), key=lambda x: (-x[1], x[0]))
             norm = math.sqrt(sum(x * x for _, x in w)) or 1.0
             venues[k] = {t: round(x / norm, ROUND) for t, x in w}
         used = {t for v in venues.values() for t in v}
@@ -63,6 +71,28 @@ def build_channel(counts: dict, spec: dict, n_venues: int, end_year: int, drop_w
         used = {t for v in venues.values() for t in v}
         query_weight = {t: round(spec_t[t] ** 0.5, ROUND) for t in sorted(used)}
     return {"query_weight": query_weight, "venues": dict(sorted(venues.items()))}
+
+
+def _floor_terms(counts: dict, tf: dict, spec: dict) -> dict:
+    """Optional floor for specific terms: {venue: terms kept beyond top_k}.
+
+    A term is kept at a venue when it occurs in at least spec["floor_papers"] of the venue's papers and its
+    share of the venue's papers is at least spec["floor_lift"] times its share over all venues (raw counts).
+    """
+    lift = spec.get("floor_lift")
+    if not lift:
+        return {}
+    min_papers = spec.get("floor_papers", 2)
+    raw = {k: {t: sum(counts[k][1][t].values()) for t in tf[k]} for k in tf}
+    total_n = sum(counts[k][0] for k in tf)
+    glob = Counter()
+    for k in raw:
+        glob.update(raw[k])
+    out = {}
+    for k, terms in raw.items():
+        n = counts[k][0]
+        out[k] = {t for t, c in terms.items() if c >= min_papers and (c / n) >= lift * glob[t] / total_n}
+    return out
 
 
 def _query(text: str, channel: dict, phrase: float) -> dict:

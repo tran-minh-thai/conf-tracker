@@ -1,15 +1,29 @@
 # SPDX-License-Identifier: MIT
-"""Read conference papers 2020-2025 (key, year, title, doi) for ccfddl series; also venue->area map."""
+"""Read conference papers 2020-2025 (key, year, title, doi) for ccfddl series; also venue->area map.
+
+Usage: extract.py <repo> <dblp.xml.gz> <ccfddl zip | data/conferences.json> <out papers.json> [<counts folder>]
+The area map comes from the ccfddl archive or, when a .json path is given, from data/conferences.json; series
+that conferences.json no longer lists (no upcoming edition) are added from the file names of the channel
+counts folder, with no area."""
 import gzip, html, json, re, sys
 sys.path.insert(0, sys.argv[1] + "/scripts")
-from conftracker import ccfddl
 dump, zipf, out = sys.argv[2], sys.argv[3], sys.argv[4]
-confs, _ = ccfddl.read_zip(open(zipf, "rb").read())
 area = {}
-for doc in confs:
-    for it in doc:
+if zipf.endswith(".json"):
+    for it in json.load(open(zipf))["conferences"]:
         k = str(it.get("dblp") or "").strip()
-        if k: area[k] = it.get("sub")
+        if k: area.setdefault(k, it.get("sub"))
+    if len(sys.argv) > 5:
+        import os
+        for f in sorted(os.listdir(sys.argv[5])):
+            if f.endswith(".json"): area.setdefault(f[:-5], None)
+else:
+    from conftracker import ccfddl
+    confs, _ = ccfddl.read_zip(open(zipf, "rb").read())
+    for doc in confs:
+        for it in doc:
+            k = str(it.get("dblp") or "").strip()
+            if k: area[k] = it.get("sub")
 REC = re.compile(r'<inproceedings\b[^>]*\bkey="conf/([^/"]+)/')
 TITLE = re.compile(r"<title>(.*?)</title>"); YEAR = re.compile(r"<year>(\d{4})</year>")
 DOI = re.compile(r"<ee[^>]*>https?://(?:dx\.)?doi\.org/(10\.[^<\s]+)</ee>"); TAG = re.compile(r"<[^>]+>")

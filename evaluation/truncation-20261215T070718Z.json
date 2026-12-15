@@ -1,0 +1,1057 @@
+{
+ "kind": "data property: paper-to-venue ranking accuracy on held-out 2025 abstracts (machine independent)",
+ "written": "2026-12-15T07:07:18+00:00",
+ "question": "Does keeping more, or more specific, terms per venue in the cosine channels improve ranking?",
+ "design": "pre-registered in evaluation/channel-study/truncation-preregistration.md; candidates scored with scripts/conftracker/channels.py; settings chosen on the even half of the queries, odd half read once; profiles and counts 2020-2024, queries 2025 abstracts (Semantic Scholar, Crossref; not published)",
+ "inputs": {
+  "dblp_dump_sha256": "31486f93f3b82f1373f4aa9cdfeb7b2bdb0ac2f9fc3875e5066e607724585400",
+  "venues": 327,
+  "queries": {
+   "validation": 2401,
+   "test": 2401,
+   "titles_validation": 3587,
+   "titles_test": 3586
+  },
+  "parity_with_fused_scores_rank_disagreements_of_300": 0
+ },
+ "validation": {
+  "shipped": {
+   "family": "-",
+   "mrr": 0.3116,
+   "r@10": 0.5752,
+   "titles_mrr": 0.2357,
+   "file_bytes_est": 3938644,
+   "passes": true
+  },
+  "A titles top 120, arxiv top 250": {
+   "family": "A",
+   "mrr": 0.3125,
+   "r@10": 0.5748,
+   "titles_mrr": 0.2369,
+   "file_bytes_est": 4289887,
+   "passes": true
+  },
+  "A titles top 120, arxiv top 500": {
+   "family": "A",
+   "mrr": 0.3126,
+   "r@10": 0.5735,
+   "titles_mrr": 0.2366,
+   "file_bytes_est": 4665442,
+   "passes": true
+  },
+  "A titles top 160, arxiv top 120": {
+   "family": "A",
+   "mrr": 0.3136,
+   "r@10": 0.5764,
+   "titles_mrr": 0.2362,
+   "file_bytes_est": 4159127,
+   "passes": true
+  },
+  "A titles top 160, arxiv top 250": {
+   "family": "A",
+   "mrr": 0.3127,
+   "r@10": 0.5777,
+   "titles_mrr": 0.2369,
+   "file_bytes_est": 4510370,
+   "passes": true
+  },
+  "A titles top 160, arxiv top 500": {
+   "family": "A",
+   "mrr": 0.3117,
+   "r@10": 0.5768,
+   "titles_mrr": 0.2366,
+   "file_bytes_est": 4885925,
+   "passes": true
+  },
+  "A titles top 200, arxiv top 120": {
+   "family": "A",
+   "mrr": 0.3123,
+   "r@10": 0.5752,
+   "titles_mrr": 0.2374,
+   "file_bytes_est": 4355359,
+   "passes": true
+  },
+  "A titles top 200, arxiv top 250": {
+   "family": "A",
+   "mrr": 0.3115,
+   "r@10": 0.5723,
+   "titles_mrr": 0.2374,
+   "file_bytes_est": 4706602,
+   "passes": true
+  },
+  "A titles top 200, arxiv top 500": {
+   "family": "A",
+   "mrr": 0.3112,
+   "r@10": 0.5702,
+   "titles_mrr": 0.2371,
+   "file_bytes_est": 5082157,
+   "passes": true
+  },
+  "A titles top 300, arxiv top 120": {
+   "family": "A",
+   "mrr": 0.3112,
+   "r@10": 0.5768,
+   "titles_mrr": 0.237,
+   "file_bytes_est": 4763590,
+   "passes": true
+  },
+  "A titles top 300, arxiv top 250": {
+   "family": "A",
+   "mrr": 0.3109,
+   "r@10": 0.5752,
+   "titles_mrr": 0.2371,
+   "file_bytes_est": 5114833,
+   "passes": true
+  },
+  "A titles top 300, arxiv top 500": {
+   "family": "A",
+   "mrr": 0.3107,
+   "r@10": 0.5743,
+   "titles_mrr": 0.237,
+   "file_bytes_est": 5490388,
+   "passes": true
+  },
+  "A titles top 500, arxiv top 120": {
+   "family": "A",
+   "mrr": 0.3099,
+   "r@10": 0.571,
+   "titles_mrr": 0.2373,
+   "file_bytes_est": 5362359,
+   "passes": true
+  },
+  "A titles top 500, arxiv top 250": {
+   "family": "A",
+   "mrr": 0.3097,
+   "r@10": 0.5731,
+   "titles_mrr": 0.2376,
+   "file_bytes_est": 5713602,
+   "passes": false
+  },
+  "A titles top 500, arxiv top 500": {
+   "family": "A",
+   "mrr": 0.3103,
+   "r@10": 0.5748,
+   "titles_mrr": 0.2376,
+   "file_bytes_est": 6089157,
+   "passes": false
+  },
+  "B floor lift 5, papers 2": {
+   "family": "B",
+   "mrr": 0.313,
+   "r@10": 0.5723,
+   "titles_mrr": 0.2383,
+   "file_bytes_est": 6363429,
+   "passes": false
+  },
+  "B floor lift 5, papers 3": {
+   "family": "B",
+   "mrr": 0.3133,
+   "r@10": 0.5735,
+   "titles_mrr": 0.2375,
+   "file_bytes_est": 4861824,
+   "passes": true
+  },
+  "B floor lift 5, papers 5": {
+   "family": "B",
+   "mrr": 0.3102,
+   "r@10": 0.5764,
+   "titles_mrr": 0.2367,
+   "file_bytes_est": 4251888,
+   "passes": true
+  },
+  "B floor lift 10, papers 2": {
+   "family": "B",
+   "mrr": 0.3115,
+   "r@10": 0.5743,
+   "titles_mrr": 0.2383,
+   "file_bytes_est": 5919771,
+   "passes": false
+  },
+  "B floor lift 10, papers 3": {
+   "family": "B",
+   "mrr": 0.3129,
+   "r@10": 0.5748,
+   "titles_mrr": 0.2373,
+   "file_bytes_est": 4617568,
+   "passes": true
+  },
+  "B floor lift 10, papers 5": {
+   "family": "B",
+   "mrr": 0.3118,
+   "r@10": 0.5781,
+   "titles_mrr": 0.2372,
+   "file_bytes_est": 4142433,
+   "passes": true
+  },
+  "B floor lift 20, papers 2": {
+   "family": "B",
+   "mrr": 0.3118,
+   "r@10": 0.5773,
+   "titles_mrr": 0.2367,
+   "file_bytes_est": 5504407,
+   "passes": false
+  },
+  "B floor lift 20, papers 3": {
+   "family": "B",
+   "mrr": 0.3128,
+   "r@10": 0.5748,
+   "titles_mrr": 0.2368,
+   "file_bytes_est": 4391526,
+   "passes": true
+  },
+  "B floor lift 20, papers 5": {
+   "family": "B",
+   "mrr": 0.3115,
+   "r@10": 0.5752,
+   "titles_mrr": 0.2364,
+   "file_bytes_est": 4051516,
+   "passes": true
+  },
+  "B floor lift 40, papers 2": {
+   "family": "B",
+   "mrr": 0.3125,
+   "r@10": 0.5773,
+   "titles_mrr": 0.2362,
+   "file_bytes_est": 4921114,
+   "passes": true
+  },
+  "B floor lift 40, papers 3": {
+   "family": "B",
+   "mrr": 0.3119,
+   "r@10": 0.5743,
+   "titles_mrr": 0.2361,
+   "file_bytes_est": 4164959,
+   "passes": true
+  },
+  "B floor lift 40, papers 5": {
+   "family": "B",
+   "mrr": 0.3118,
+   "r@10": 0.5743,
+   "titles_mrr": 0.2357,
+   "file_bytes_est": 3983015,
+   "passes": true
+  },
+  "C select idf^1.5, top 120": {
+   "family": "C",
+   "mrr": 0.3115,
+   "r@10": 0.5748,
+   "titles_mrr": 0.2357,
+   "file_bytes_est": 4001811,
+   "passes": true
+  },
+  "C select idf^1.5, top 200": {
+   "family": "C",
+   "mrr": 0.3131,
+   "r@10": 0.5781,
+   "titles_mrr": 0.2356,
+   "file_bytes_est": 4423977,
+   "passes": true
+  },
+  "C select idf^2, top 120": {
+   "family": "C",
+   "mrr": 0.3102,
+   "r@10": 0.5735,
+   "titles_mrr": 0.2352,
+   "file_bytes_est": 4056453,
+   "passes": true
+  },
+  "C select idf^2, top 200": {
+   "family": "C",
+   "mrr": 0.3118,
+   "r@10": 0.5764,
+   "titles_mrr": 0.2363,
+   "file_bytes_est": 4483837,
+   "passes": true
+  },
+  "C select idf^3, top 120": {
+   "family": "C",
+   "mrr": 0.3088,
+   "r@10": 0.5689,
+   "titles_mrr": 0.2312,
+   "file_bytes_est": 4140354,
+   "passes": true
+  },
+  "C select idf^3, top 200": {
+   "family": "C",
+   "mrr": 0.3121,
+   "r@10": 0.5723,
+   "titles_mrr": 0.2354,
+   "file_bytes_est": 4577281,
+   "passes": true
+  }
+ },
+ "chosen": "A titles top 160, arxiv top 120",
+ "family_best": {
+  "A": "A titles top 160, arxiv top 120",
+  "B": "B floor lift 5, papers 3",
+  "C": "C select idf^1.5, top 200"
+ },
+ "validation_margin_unrounded": {
+  "shipped": 0.31157012168073944,
+  "chosen": 0.3136346921724807,
+  "gain": 0.0020645704917412466,
+  "required": 0.002
+ },
+ "test_half": {
+  "shipped": {
+   "mrr": 0.3221,
+   "r@5": 0.4361,
+   "r@10": 0.5768,
+   "delta_mrr_ci": [
+    0.0,
+    [
+     0.0,
+     0.0
+    ]
+   ],
+   "delta_r@10_ci": [
+    0.0,
+    [
+     0.0,
+     0.0
+    ]
+   ],
+   "better": 0,
+   "worse": 0,
+   "titles_mrr": 0.2354,
+   "titles_delta_ci": [
+    0.0,
+    [
+     0.0,
+     0.0
+    ]
+   ],
+   "mrr_ci": [
+    0.3075,
+    0.3368
+   ],
+   "r@10_ci": [
+    0.5573,
+    0.5973
+   ]
+  },
+  "A titles top 160, arxiv top 120": {
+   "mrr": 0.3209,
+   "r@5": 0.4423,
+   "r@10": 0.5839,
+   "delta_mrr_ci": [
+    -0.0012,
+    [
+     -0.0038,
+     0.0012
+    ]
+   ],
+   "delta_r@10_ci": [
+    0.0071,
+    [
+     0.0008,
+     0.0133
+    ]
+   ],
+   "better": 522,
+   "worse": 601,
+   "titles_mrr": 0.2364,
+   "titles_delta_ci": [
+    0.001,
+    [
+     -0.0009,
+     0.0029
+    ]
+   ],
+   "mrr_ci": [
+    0.3066,
+    0.3358
+   ],
+   "r@10_ci": [
+    0.5648,
+    0.6043
+   ]
+  },
+  "B floor lift 5, papers 3": {
+   "mrr": 0.3221,
+   "r@5": 0.4377,
+   "r@10": 0.5785,
+   "delta_mrr_ci": [
+    -0.0,
+    [
+     -0.0031,
+     0.0032
+    ]
+   ],
+   "delta_r@10_ci": [
+    0.0017,
+    [
+     -0.0042,
+     0.0075
+    ]
+   ],
+   "better": 444,
+   "worse": 696,
+   "titles_mrr": 0.2387,
+   "titles_delta_ci": [
+    0.0032,
+    [
+     0.0013,
+     0.0053
+    ]
+   ],
+   "mrr_ci": [
+    0.3076,
+    0.3373
+   ],
+   "r@10_ci": [
+    0.5589,
+    0.5989
+   ]
+  },
+  "C select idf^1.5, top 200": {
+   "mrr": 0.3213,
+   "r@5": 0.4415,
+   "r@10": 0.5831,
+   "delta_mrr_ci": [
+    -0.0009,
+    [
+     -0.0041,
+     0.0023
+    ]
+   ],
+   "delta_r@10_ci": [
+    0.0062,
+    [
+     -0.0008,
+     0.0133
+    ]
+   ],
+   "better": 582,
+   "worse": 676,
+   "titles_mrr": 0.2378,
+   "titles_delta_ci": [
+    0.0024,
+    [
+     -0.0,
+     0.0049
+    ]
+   ],
+   "mrr_ci": [
+    0.3069,
+    0.3362
+   ],
+   "r@10_ci": [
+    0.5627,
+    0.6031
+   ]
+  }
+ },
+ "published_setting": "A titles top 160, arxiv top 120",
+ "probe_high_utility_study_build": {
+  "shipped": {
+   "top8": [
+    "isit",
+    "cocoon",
+    "sigmod",
+    "stoc",
+    "colt",
+    "icde",
+    "soda",
+    "bigdataconf"
+   ],
+   "rank": {
+    "isit": 1,
+    "icalp": 12,
+    "cocoon": 2,
+    "icdm": 15,
+    "pakdd": 11,
+    "dasfaa": 21,
+    "kdd": 46,
+    "adma": 19,
+    "dexa": 9,
+    "edbt": 13
+   }
+  },
+  "A titles top 160, arxiv top 120": {
+   "top8": [
+    "isit",
+    "cocoon",
+    "sigmod",
+    "icde",
+    "stoc",
+    "colt",
+    "bigdataconf",
+    "soda"
+   ],
+   "rank": {
+    "isit": 1,
+    "icalp": 14,
+    "cocoon": 2,
+    "icdm": 17,
+    "pakdd": 10,
+    "dasfaa": 22,
+    "kdd": 50,
+    "adma": 16,
+    "dexa": 9,
+    "edbt": 12
+   }
+  },
+  "B floor lift 5, papers 3": {
+   "top8": [
+    "isit",
+    "sigmod",
+    "cocoon",
+    "bigdataconf",
+    "colt",
+    "stoc",
+    "icdm",
+    "icde"
+   ],
+   "rank": {
+    "isit": 1,
+    "icalp": 14,
+    "cocoon": 3,
+    "icdm": 7,
+    "pakdd": 13,
+    "dasfaa": 22,
+    "kdd": 51,
+    "adma": 12,
+    "dexa": 9,
+    "edbt": 15
+   }
+  },
+  "C select idf^1.5, top 200": {
+   "top8": [
+    "isit",
+    "cocoon",
+    "sigmod",
+    "bigdataconf",
+    "stoc",
+    "colt",
+    "icde",
+    "dexa"
+   ],
+   "rank": {
+    "isit": 1,
+    "icalp": 15,
+    "cocoon": 2,
+    "icdm": 16,
+    "pakdd": 13,
+    "dasfaa": 22,
+    "kdd": 54,
+    "adma": 12,
+    "dexa": 8,
+    "edbt": 11
+   }
+  }
+ },
+ "published_files": {
+  "committed (HEAD, December 5 DBLP release, titles top 120)": {
+   "bytes": 3674791,
+   "gzip_bytes": 1182651,
+   "sha256": "523c5720efc9aa4c436f6dffe0ab5415b56c3feb7750f62ff4f91722928d4df1",
+   "titles_top_k": 120,
+   "probe_top8": [
+    "isit",
+    "cocoon",
+    "icalp",
+    "icde",
+    "sigmod",
+    "colt",
+    "stoc",
+    "aistats"
+   ],
+   "probe_rank": {
+    "isit": 1,
+    "icalp": 3,
+    "cocoon": 2,
+    "icdm": 12,
+    "pakdd": 18,
+    "dasfaa": 21,
+    "kdd": 49,
+    "adma": 17,
+    "dexa": 11,
+    "edbt": 13
+   }
+  },
+  "same December 14 dump, titles top 120": {
+   "bytes": 3675368,
+   "gzip_bytes": 1182877,
+   "sha256": "a02654cfe3d0740c2fa53c4a7ae649bec8d191472069b54d01dda1b6a0d8d497",
+   "titles_top_k": 120,
+   "probe_top8": [
+    "isit",
+    "cocoon",
+    "icalp",
+    "icde",
+    "sigmod",
+    "colt",
+    "stoc",
+    "aistats"
+   ],
+   "probe_rank": {
+    "isit": 1,
+    "icalp": 3,
+    "cocoon": 2,
+    "icdm": 12,
+    "pakdd": 18,
+    "dasfaa": 21,
+    "kdd": 50,
+    "adma": 17,
+    "dexa": 11,
+    "edbt": 13
+   }
+  },
+  "rebuilt (December 14 dump, titles top 160)": {
+   "bytes": 3904232,
+   "gzip_bytes": 1253665,
+   "sha256": "431859b8ba72d4c324e3a3b11df4f22ac7e0812d35773b818f54104549000b37",
+   "titles_top_k": 160,
+   "probe_top8": [
+    "isit",
+    "cocoon",
+    "icalp",
+    "icde",
+    "sigmod",
+    "colt",
+    "stoc",
+    "aistats"
+   ],
+   "probe_rank": {
+    "isit": 1,
+    "icalp": 3,
+    "cocoon": 2,
+    "icdm": 12,
+    "pakdd": 16,
+    "dasfaa": 21,
+    "kdd": 45,
+    "adma": 18,
+    "dexa": 10,
+    "edbt": 13
+   }
+  }
+ },
+ "probes_validation_only": {
+  "where_truncation_can_act": {
+   "definition": "share of a query's titles-channel weight on terms its true venue holds only beyond the shipped top 120 (within its top 500); oracle subsets, descriptive only",
+   "share_median": 0.0998,
+   "share_p90": 0.1993,
+   "share >= 0.05": {
+    "queries": 1714,
+    "validation_mrr": {
+     "shipped": 0.3304,
+     "A titles top 160, arxiv top 120": 0.3344,
+     "A titles top 300, arxiv top 120": 0.3363,
+     "B floor lift 5, papers 3": 0.3359,
+     "C select idf^1.5, top 200": 0.3346
+    }
+   },
+   "share >= 0.1": {
+    "queries": 1199,
+    "validation_mrr": {
+     "shipped": 0.3416,
+     "A titles top 160, arxiv top 120": 0.3465,
+     "A titles top 300, arxiv top 120": 0.3532,
+     "B floor lift 5, papers 3": 0.3524,
+     "C select idf^1.5, top 200": 0.3479
+    }
+   },
+   "share >= 0.2": {
+    "queries": 232,
+    "validation_mrr": {
+     "shipped": 0.4374,
+     "A titles top 160, arxiv top 120": 0.453,
+     "A titles top 300, arxiv top 120": 0.4747,
+     "B floor lift 5, papers 3": 0.4726,
+     "C select idf^1.5, top 200": 0.4621
+    }
+   },
+   "share < 0.05": {
+    "queries": 687,
+    "validation_mrr": {
+     "shipped": 0.2647,
+     "A titles top 160, arxiv top 120": 0.2619,
+     "A titles top 300, arxiv top 120": 0.2485,
+     "B floor lift 5, papers 3": 0.2569,
+     "C select idf^1.5, top 200": 0.2595
+    }
+   }
+  },
+  "coordination_factor": {
+   "definition": "channel score x (matched query weight / total query weight)^g, shipped channels",
+   "g=0.0": {
+    "validation_mrr": 0.3116,
+    "r@10": 0.5752,
+    "titles_mrr": 0.2357,
+    "probe_top8": [
+     "isit",
+     "cocoon",
+     "sigmod",
+     "stoc",
+     "colt",
+     "icde",
+     "soda",
+     "bigdataconf"
+    ],
+    "probe_rank": {
+     "isit": 1,
+     "icalp": 12,
+     "cocoon": 2,
+     "icdm": 15,
+     "pakdd": 11,
+     "dasfaa": 21,
+     "kdd": 46,
+     "adma": 19,
+     "dexa": 9,
+     "edbt": 13
+    }
+   },
+   "g=0.5": {
+    "validation_mrr": 0.3111,
+    "r@10": 0.5756,
+    "titles_mrr": 0.2348,
+    "probe_top8": [
+     "isit",
+     "sigmod",
+     "icde",
+     "cocoon",
+     "bigdataconf",
+     "pakdd",
+     "ecai",
+     "dexa"
+    ],
+    "probe_rank": {
+     "isit": 1,
+     "icalp": 22,
+     "cocoon": 4,
+     "icdm": 9,
+     "pakdd": 6,
+     "dasfaa": 19,
+     "kdd": 49,
+     "adma": 16,
+     "dexa": 8,
+     "edbt": 20
+    }
+   },
+   "g=1.0": {
+    "validation_mrr": 0.3075,
+    "r@10": 0.566,
+    "titles_mrr": 0.2328,
+    "probe_top8": [
+     "isit",
+     "sigmod",
+     "icde",
+     "bigdataconf",
+     "cocoon",
+     "ecai",
+     "wsdm",
+     "pakdd"
+    ],
+    "probe_rank": {
+     "isit": 1,
+     "icalp": 30,
+     "cocoon": 5,
+     "icdm": 9,
+     "pakdd": 8,
+     "dasfaa": 17,
+     "kdd": 51,
+     "adma": 16,
+     "dexa": 11,
+     "edbt": 31
+    }
+   },
+   "g=2.0": {
+    "validation_mrr": 0.3018,
+    "r@10": 0.5523,
+    "titles_mrr": 0.2262,
+    "probe_top8": [
+     "isit",
+     "sigmod",
+     "icde",
+     "ecai",
+     "wsdm",
+     "bigdataconf",
+     "icdm",
+     "sdm"
+    ],
+    "probe_rank": {
+     "isit": 1,
+     "icalp": 40,
+     "cocoon": 10,
+     "icdm": 7,
+     "pakdd": 9,
+     "dasfaa": 20,
+     "kdd": 60,
+     "adma": 18,
+     "dexa": 15,
+     "edbt": 61
+    }
+   }
+  },
+  "renormalization": {
+   "definition": "extra terms added with the venue's top-120 weights unchanged (not renormalized) vs renormalized",
+   "shipped": {
+    "validation_mrr": 0.3116,
+    "r@10": 0.5752,
+    "mrr_share_below_0.05": 0.2647,
+    "mrr_by_share": {
+     ">=0.1": 0.3416,
+     ">=0.2": 0.4374
+    },
+    "probe_rank": {
+     "isit": 1,
+     "icdm": 15,
+     "pakdd": 11,
+     "dasfaa": 21,
+     "kdd": 46,
+     "adma": 19
+    }
+   },
+   "floor lift 5 papers 3, renormalized": {
+    "validation_mrr": 0.3133,
+    "r@10": 0.5735,
+    "mrr_share_below_0.05": 0.2569,
+    "mrr_by_share": {
+     ">=0.1": 0.3524,
+     ">=0.2": 0.4726
+    },
+    "probe_rank": {
+     "isit": 1,
+     "icdm": 7,
+     "pakdd": 13,
+     "dasfaa": 22,
+     "kdd": 51,
+     "adma": 12
+    }
+   },
+   "floor lift 5 papers 3, not renormalized": {
+    "validation_mrr": 0.3101,
+    "r@10": 0.5743,
+    "mrr_share_below_0.05": 0.2491,
+    "mrr_by_share": {
+     ">=0.1": 0.3516,
+     ">=0.2": 0.4782
+    },
+    "probe_rank": {
+     "isit": 1,
+     "icdm": 9,
+     "pakdd": 12,
+     "dasfaa": 22,
+     "kdd": 49,
+     "adma": 13
+    }
+   },
+   "top 300, renormalized": {
+    "validation_mrr": 0.3112,
+    "r@10": 0.5768,
+    "mrr_share_below_0.05": 0.2485,
+    "mrr_by_share": {
+     ">=0.1": 0.3532,
+     ">=0.2": 0.4747
+    },
+    "probe_rank": {
+     "isit": 1,
+     "icdm": 10,
+     "pakdd": 7,
+     "dasfaa": 19,
+     "kdd": 46,
+     "adma": 12
+    }
+   },
+   "top 300, not renormalized": {
+    "validation_mrr": 0.3081,
+    "r@10": 0.5714,
+    "mrr_share_below_0.05": 0.2382,
+    "mrr_by_share": {
+     ">=0.1": 0.3541,
+     ">=0.2": 0.4783
+    },
+    "probe_rank": {
+     "isit": 1,
+     "icdm": 9,
+     "pakdd": 8,
+     "dasfaa": 19,
+     "kdd": 47,
+     "adma": 11
+    }
+   }
+  }
+ },
+ "notes": [
+  "Reproduction: 327 venues and 4802 queries (original channel study: 324 and 4,806); the December DBLP dump adds series and the area map comes from data/conferences.json plus the channel counts folder instead of the ccfddl archive. Shipped-setting validation MRR 0.3116 (original study 0.3157).",
+  "The chosen setting (A titles top 160, arxiv top 120) passed the pre-registered rule on validation (gain 0.00206 >= 0.002) and the title-query guard on test, so it is published. On the test half its MRR change is -0.0012 (95% CI [-0.0038, 0.0012]) and its recall@10 change 0.0071 (95% CI [0.0008, 0.0133]): the validation MRR gain did not replicate; the recall@10 gain did.",
+  "No candidate moves ISIT from first place on the high-utility probe. Truncation helps the queries it can act on and costs the others: on validation queries with at least 20% of their weight on terms cut at the true venue (232 queries) MRR goes from 0.4374 to 0.4747 with titles top 300, while on queries with under 5% (687) it goes from 0.2647 to 0.2485; the loss is not from renormalization (adding the terms without renormalizing loses more), so it comes from competing venues gaining matching terms.",
+  "In the probe, ISIT leads the titles and arXiv channels through the terms 'upper bound', 'bound' and 'upper', which describe the method, not the topic; a coordination factor (rewarding venues that match more of the query) did not remove ISIT and lowered validation MRR.",
+  "File size: 3675368 bytes (1182877 gzip) with titles top 120, 3904232 bytes (1253665 gzip) with top 160, same dump. Schema unchanged: only the titles top_k value differs.",
+  "data/venue_profiles.json (title profiles, used when the channel file does not load) keeps its top 120; not part of this study.",
+  "The keywords channel and the counts' collection rule (sample of 200 papers, terms in at least 3) were not changed: that needs a new OpenAlex and arXiv collection.",
+  "truncation_run.py was edited after the final run to pin its baseline settings (channels.CHANNELS now holds top 160); the rerun of the validation half with the pinned driver gave identical validation rows, choice and probe."
+ ],
+ "provenance": {
+  "extract-papers-dec-dump-v2": {
+   "kind": "fetch",
+   "command": [
+    "python3",
+    "extract.py",
+    "conf-tracker",
+    "dblp.xml.gz",
+    "conferences.json",
+    "papers.json",
+    "counts"
+   ],
+   "started": "2026-12-15T06:55:20+00:00",
+   "ended": "2026-12-15T06:55:46+00:00",
+   "exit_code": 0,
+   "python": "3.14.6",
+   "machine": "arm64",
+   "code_sha256": {
+    "extract.py": "5e18d03e87463aec919f308f7dc654259cd2e21dff0b9a4eda99b48721d75d97",
+    "harness.py": "4ccaffe3ece9e84267569b919767a7af0865e1bc1d6f13d9b1107a6621fac3ac",
+    "train.py": "26d0465cab204879373cfc39507fb23b62759c95ffc73cef1675ae888e6d78b4",
+    "truncation_run.py": "c034bca9ba627a16219595f385b4a792bf4eaa8c97b6b87877281fcb8592ca59"
+   }
+  },
+  "train-profiles-dec-dump-v2": {
+   "kind": "fetch",
+   "command": [
+    "python3",
+    "train.py",
+    "conf-tracker",
+    "work"
+   ],
+   "started": "2026-12-15T06:55:46+00:00",
+   "ended": "2026-12-15T06:55:48+00:00",
+   "exit_code": 0,
+   "python": "3.14.6",
+   "machine": "arm64",
+   "code_sha256": {
+    "extract.py": "5e18d03e87463aec919f308f7dc654259cd2e21dff0b9a4eda99b48721d75d97",
+    "harness.py": "4ccaffe3ece9e84267569b919767a7af0865e1bc1d6f13d9b1107a6621fac3ac",
+    "train.py": "26d0465cab204879373cfc39507fb23b62759c95ffc73cef1675ae888e6d78b4",
+    "truncation_run.py": "c034bca9ba627a16219595f385b4a792bf4eaa8c97b6b87877281fcb8592ca59"
+   }
+  },
+  "truncation-final": {
+   "kind": "evaluation",
+   "command": [
+    "python3",
+    "truncation_run.py",
+    "truncation_final.json"
+   ],
+   "started": "2026-12-15T07:01:50+00:00",
+   "ended": "2026-12-15T07:02:47+00:00",
+   "exit_code": 0,
+   "python": "3.14.6",
+   "machine": "arm64",
+   "code_sha256": {
+    "extract.py": "5e18d03e87463aec919f308f7dc654259cd2e21dff0b9a4eda99b48721d75d97",
+    "harness.py": "4ccaffe3ece9e84267569b919767a7af0865e1bc1d6f13d9b1107a6621fac3ac",
+    "train.py": "26d0465cab204879373cfc39507fb23b62759c95ffc73cef1675ae888e6d78b4",
+    "truncation_probe.py": "efa8a2e33f2672e74741b58436424cfa9329a2458ffd955025fb419ea1dd3701",
+    "truncation_run.py": "c034bca9ba627a16219595f385b4a792bf4eaa8c97b6b87877281fcb8592ca59"
+   }
+  },
+  "truncation-validation-pinned-baseline": {
+   "kind": "evaluation",
+   "command": [
+    "python3",
+    "truncation_run.py",
+    "truncation_validation_pinned.json",
+    "--validation-only"
+   ],
+   "started": "2026-12-15T07:04:22+00:00",
+   "ended": "2026-12-15T07:05:11+00:00",
+   "exit_code": 0,
+   "python": "3.14.6",
+   "machine": "arm64",
+   "code_sha256": {
+    "coord_probe.py": "d9878f2466156e81ca73bdf85222c4210394e02791e87b4405c04249a366aac1",
+    "extract.py": "5e18d03e87463aec919f308f7dc654259cd2e21dff0b9a4eda99b48721d75d97",
+    "floor_norm_probe.py": "f9c75f33ce382d8e623381ebad77ecf05385d142d3d436cc3e552f8fcb085708",
+    "harness.py": "4ccaffe3ece9e84267569b919767a7af0865e1bc1d6f13d9b1107a6621fac3ac",
+    "train.py": "26d0465cab204879373cfc39507fb23b62759c95ffc73cef1675ae888e6d78b4",
+    "truncation_probe.py": "efa8a2e33f2672e74741b58436424cfa9329a2458ffd955025fb419ea1dd3701",
+    "truncation_run.py": "b806781b61bbc9aa560ddd59324f7570dcbd789e76235f40d6f2c5246c6420ef",
+    "truncation_subset_probe.py": "4c5c566cdb8bba9cca2e6cc538ff0fa47f397384b522c893aee5c5660f099357"
+   }
+  },
+  "truncation-probe-decompose": {
+   "kind": "probe",
+   "command": [
+    "python3",
+    "truncation_probe.py"
+   ],
+   "started": "2026-12-15T07:01:22+00:00",
+   "ended": "2026-12-15T07:01:30+00:00",
+   "exit_code": 0,
+   "python": "3.14.6",
+   "machine": "arm64",
+   "code_sha256": {
+    "extract.py": "5e18d03e87463aec919f308f7dc654259cd2e21dff0b9a4eda99b48721d75d97",
+    "harness.py": "4ccaffe3ece9e84267569b919767a7af0865e1bc1d6f13d9b1107a6621fac3ac",
+    "train.py": "26d0465cab204879373cfc39507fb23b62759c95ffc73cef1675ae888e6d78b4",
+    "truncation_probe.py": "efa8a2e33f2672e74741b58436424cfa9329a2458ffd955025fb419ea1dd3701",
+    "truncation_run.py": "c034bca9ba627a16219595f385b4a792bf4eaa8c97b6b87877281fcb8592ca59"
+   }
+  },
+  "truncation-subset-probe": {
+   "kind": "probe",
+   "command": [
+    "python3",
+    "truncation_subset_probe.py"
+   ],
+   "started": "2026-12-15T07:02:47+00:00",
+   "ended": "2026-12-15T07:02:57+00:00",
+   "exit_code": 0,
+   "python": "3.14.6",
+   "machine": "arm64",
+   "code_sha256": {
+    "coord_probe.py": "d9878f2466156e81ca73bdf85222c4210394e02791e87b4405c04249a366aac1",
+    "extract.py": "5e18d03e87463aec919f308f7dc654259cd2e21dff0b9a4eda99b48721d75d97",
+    "harness.py": "4ccaffe3ece9e84267569b919767a7af0865e1bc1d6f13d9b1107a6621fac3ac",
+    "train.py": "26d0465cab204879373cfc39507fb23b62759c95ffc73cef1675ae888e6d78b4",
+    "truncation_probe.py": "efa8a2e33f2672e74741b58436424cfa9329a2458ffd955025fb419ea1dd3701",
+    "truncation_run.py": "c034bca9ba627a16219595f385b4a792bf4eaa8c97b6b87877281fcb8592ca59",
+    "truncation_subset_probe.py": "4c5c566cdb8bba9cca2e6cc538ff0fa47f397384b522c893aee5c5660f099357"
+   }
+  },
+  "coordination-factor-probe": {
+   "kind": "probe",
+   "command": [
+    "python3",
+    "coord_probe.py"
+   ],
+   "started": "2026-12-15T07:02:01+00:00",
+   "ended": "2026-12-15T07:02:25+00:00",
+   "exit_code": 0,
+   "python": "3.14.6",
+   "machine": "arm64",
+   "code_sha256": {
+    "coord_probe.py": "d9878f2466156e81ca73bdf85222c4210394e02791e87b4405c04249a366aac1",
+    "extract.py": "5e18d03e87463aec919f308f7dc654259cd2e21dff0b9a4eda99b48721d75d97",
+    "harness.py": "4ccaffe3ece9e84267569b919767a7af0865e1bc1d6f13d9b1107a6621fac3ac",
+    "train.py": "26d0465cab204879373cfc39507fb23b62759c95ffc73cef1675ae888e6d78b4",
+    "truncation_probe.py": "efa8a2e33f2672e74741b58436424cfa9329a2458ffd955025fb419ea1dd3701",
+    "truncation_run.py": "c034bca9ba627a16219595f385b4a792bf4eaa8c97b6b87877281fcb8592ca59"
+   }
+  },
+  "floor-renormalization-probe": {
+   "kind": "probe",
+   "command": [
+    "python3",
+    "floor_norm_probe.py"
+   ],
+   "started": "2026-12-15T07:03:38+00:00",
+   "ended": "2026-12-15T07:03:49+00:00",
+   "exit_code": 0,
+   "python": "3.14.6",
+   "machine": "arm64",
+   "code_sha256": {
+    "coord_probe.py": "d9878f2466156e81ca73bdf85222c4210394e02791e87b4405c04249a366aac1",
+    "extract.py": "5e18d03e87463aec919f308f7dc654259cd2e21dff0b9a4eda99b48721d75d97",
+    "floor_norm_probe.py": "f9c75f33ce382d8e623381ebad77ecf05385d142d3d436cc3e552f8fcb085708",
+    "harness.py": "4ccaffe3ece9e84267569b919767a7af0865e1bc1d6f13d9b1107a6621fac3ac",
+    "train.py": "26d0465cab204879373cfc39507fb23b62759c95ffc73cef1675ae888e6d78b4",
+    "truncation_probe.py": "efa8a2e33f2672e74741b58436424cfa9329a2458ffd955025fb419ea1dd3701",
+    "truncation_run.py": "c034bca9ba627a16219595f385b4a792bf4eaa8c97b6b87877281fcb8592ca59",
+    "truncation_subset_probe.py": "4c5c566cdb8bba9cca2e6cc538ff0fa47f397384b522c893aee5c5660f099357"
+   }
+  }
+ }
+}

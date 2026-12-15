@@ -115,6 +115,42 @@ def test_bm25_weight_by_hand():
     assert ch2["venues"]["a"]["x"] > 0
 
 
+def _cosine_counts():
+    # venue a: 100 papers; "gen" in 40 of them (common everywhere), "niche" in 3 (rare elsewhere), "mid" in 10
+    return {"a": (100, {"gen": {"2024": 40}, "mid": {"2024": 10}, "niche": {"2024": 3}}),
+            "b": (100, {"gen": {"2024": 50}, "mid": {"2024": 20}}),
+            "c": (100, {"gen": {"2024": 45}, "mid": {"2024": 30}, "niche": {"2024": 1}})}
+
+
+def test_cosine_top_k_keeps_the_heaviest_terms_and_defaults_are_unchanged():
+    spec = {"method": "cosine", "recency": 1.0, "phrase": 1.0, "top_k": 2}
+    ch = channels.build_channel(_cosine_counts(), spec, n_venues=3, end_year=2024, drop_withheld=False)
+    assert set(ch["venues"]["a"]) == {"gen", "mid"}  # niche (3%) is cut at a
+    same = channels.build_channel(_cosine_counts(), {**spec, "select_exp": 1.0, "floor_lift": None},
+                                  n_venues=3, end_year=2024, drop_withheld=False)
+    assert same == ch
+    a = ch["venues"]["a"]
+    assert math.isclose(math.sqrt(sum(w * w for w in a.values())), 1.0, abs_tol=1e-5)
+
+
+def test_cosine_floor_keeps_specific_terms_beyond_top_k():
+    spec = {"method": "cosine", "recency": 1.0, "phrase": 1.0, "top_k": 2, "floor_lift": 2.0, "floor_papers": 3}
+    ch = channels.build_channel(_cosine_counts(), spec, n_venues=3, end_year=2024, drop_withheld=False)
+    # niche at a: share 0.03 vs overall 4/300, lift 2.25 >= 2 and 3 papers -> kept; at c only 1 paper -> not kept
+    assert "niche" in ch["venues"]["a"] and "niche" not in ch["venues"]["c"]
+    assert channels.build_channel(_cosine_counts(), {**spec, "floor_papers": 4}, 3, 2024, drop_withheld=False)["venues"]["a"].keys() == {"gen", "mid"}
+    assert channels.build_channel(_cosine_counts(), {**spec, "floor_lift": 2.5}, 3, 2024, drop_withheld=False)["venues"]["a"].keys() == {"gen", "mid"}
+
+
+def test_cosine_selection_exponent_prefers_specific_terms():
+    spec = {"method": "cosine", "recency": 1.0, "phrase": 1.0, "top_k": 1}
+    counts = {"a": (100, {"gen": {"2024": 40}, "rare": {"2024": 12}}),
+              **{v: (100, {"gen": {"2024": 40}}) for v in ("b", "c", "d", "e", "f")}}
+    assert set(channels.build_channel(counts, spec, 6, 2024, drop_withheld=False)["venues"]["a"]) == {"gen"}
+    picked = channels.build_channel(counts, {**spec, "select_exp": 3}, 6, 2024, drop_withheld=False)["venues"]["a"]
+    assert set(picked) == {"rare"} and math.isclose(picked["rare"], 1.0)
+
+
 def test_prune_merge_and_drop_years():
     raw = {"n_by_year": Counter({"2024": 5}), "terms": {"keep": Counter({"2024": 3}), "rare": Counter({"2024": 2})}}
     p = cc.prune(raw)

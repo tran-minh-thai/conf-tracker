@@ -2,8 +2,8 @@
  "note": "Shared by tests/test_channels.py, tests/core.test.js and the iOS ConfCore tests.",
  "source": {
   "file": "data/venue_channels.json",
-  "generated_at": "2026-11-24T02:11:34+00:00",
-  "sha256": "938c9ebac54a68194663df0b81bbcadecc32bcfeef71c30d4ba4d2242b00e4b6"
+  "generated_at": "2026-12-15T07:05:37+00:00",
+  "sha256": "431859b8ba72d4c324e3a3b11df4f22ac7e0812d35773b818f54104549000b37"
  },
  "set": {
   "schema_version": 1,
@@ -195,174 +195,188 @@
     "method": "cosine",
     "phrase": 1.0,
     "query_weight": {
-     "algorithm": 0.712829,
-     "bound": 1.69787,
-     "database": 1.580956,
-     "dataset": 0.93643,
-     "detection": 0.591168,
-     "expert": 1.379546,
-     "fraud": 2.466967,
-     "fraud_detection": 2.680515,
-     "graph": 0.552955,
-     "graph_neural": 1.158519,
-     "high": 0.712829,
-     "high_utility": 4.820299,
-     "large": 0.585518,
-     "learning": 0.45651,
-     "lower": 2.070188,
-     "lower_bound": 2.633813,
-     "mining": 1.205502,
-     "network": 0.462891,
-     "neural": 0.585518,
-     "neural_network": 0.65156,
-     "online": 0.777994,
-     "online_learning": 2.358814,
-     "pattern": 0.915417,
-     "pruning": 1.515926,
-     "real": 0.727471,
-     "real_world": 1.349068,
-     "regret": 2.781254,
-     "sequential": 1.411358,
-     "tighter": 4.287971,
-     "transaction": 1.780769,
-     "upper": 2.633813,
-     "upper_bound": 5.210389,
-     "utility": 1.933826,
-     "world": 1.107565
+     "advice": 3.436109,
+     "algorithm": 0.711633,
+     "bound": 1.705367,
+     "database": 1.561622,
+     "dataset": 0.937557,
+     "detection": 0.588381,
+     "expert": 1.376365,
+     "fraud": 2.47509,
+     "fraud_detection": 2.688768,
+     "graph": 0.543016,
+     "graph_neural": 1.142997,
+     "growth": 2.737865,
+     "high": 0.708075,
+     "high_utility": 4.829281,
+     "large": 0.574582,
+     "learning": 0.45548,
+     "lower": 2.078023,
+     "lower_bound": 2.642039,
+     "mining": 1.204329,
+     "network": 0.461787,
+     "neural": 0.580054,
+     "neural_network": 0.647843,
+     "online": 0.776036,
+     "online_learning": 2.301192,
+     "pattern": 0.921836,
+     "pruning": 1.523226,
+     "real": 0.722455,
+     "real_world": 1.356164,
+     "regret": 2.737865,
+     "sequential": 1.397145,
+     "tighter": 4.296844,
+     "transaction": 1.788349,
+     "upper": 2.514149,
+     "upper_bound": 4.829281,
+     "utility": 1.941547,
+     "world": 1.114316
     },
     "venues": {
      "icalp": {
-      "algorithm": 0.263394,
-      "bound": 0.185383,
-      "graph": 0.173201,
-      "upper_bound": 0.08978,
-      "lower_bound": 0.089059,
-      "lower": 0.075855,
-      "upper": 0.056977
+      "algorithm": 0.253944,
+      "bound": 0.194436,
+      "graph": 0.168595,
+      "lower_bound": 0.083839,
+      "upper_bound": 0.080178,
+      "lower": 0.07144,
+      "upper": 0.051893,
+      "network": 0.039318
      },
      "isit": {
-      "bound": 0.209311,
-      "lower_bound": 0.071652,
-      "lower": 0.070148,
-      "upper_bound": 0.066465,
-      "network": 0.065122,
-      "learning": 0.062095,
-      "algorithm": 0.050082,
-      "upper": 0.047465
+      "bound": 0.201669,
+      "lower_bound": 0.068977,
+      "lower": 0.067559,
+      "network": 0.063192,
+      "learning": 0.06118,
+      "upper_bound": 0.060699,
+      "algorithm": 0.048059,
+      "upper": 0.044206,
+      "graph": 0.035245,
+      "sequential": 0.032393
      },
      "soda": {
-      "algorithm": 0.223985,
-      "bound": 0.219542,
-      "graph": 0.191323,
-      "lower_bound": 0.129867,
-      "lower": 0.110612,
-      "online": 0.081354
+      "algorithm": 0.217683,
+      "bound": 0.21058,
+      "graph": 0.183876,
+      "lower_bound": 0.124458,
+      "lower": 0.106052,
+      "online": 0.077673
      },
      "stoc": {
-      "bound": 0.247068,
-      "lower_bound": 0.212381,
-      "lower": 0.180892,
-      "algorithm": 0.12357,
-      "graph": 0.108745
+      "bound": 0.234182,
+      "lower_bound": 0.201131,
+      "lower": 0.171386,
+      "algorithm": 0.116651,
+      "graph": 0.101536
      },
      "colt": {
-      "learning": 0.268695,
-      "bound": 0.243259,
-      "regret": 0.145356,
-      "online": 0.125584,
-      "lower_bound": 0.113212,
-      "online_learning": 0.10379,
-      "lower": 0.096427,
-      "algorithm": 0.089253,
-      "graph": 0.067027,
-      "neural_network": 0.055388,
-      "neural": 0.051582,
-      "network": 0.047859
+      "learning": 0.259496,
+      "bound": 0.235977,
+      "regret": 0.139127,
+      "online": 0.121264,
+      "lower_bound": 0.10973,
+      "online_learning": 0.098747,
+      "lower": 0.093502,
+      "algorithm": 0.086231,
+      "graph": 0.064051,
+      "neural_network": 0.053369,
+      "neural": 0.04958,
+      "network": 0.046217
      },
      "dexa": {
-      "database": 0.255218,
-      "network": 0.252365,
-      "learning": 0.233831,
-      "graph": 0.231484,
-      "detection": 0.214867,
-      "algorithm": 0.10998,
-      "mining": 0.099604,
-      "neural": 0.074399,
-      "dataset": 0.068853,
-      "neural_network": 0.066981,
-      "sequential": 0.065081,
-      "graph_neural": 0.0485,
-      "pattern": 0.044818,
-      "high": 0.029828
+      "database": 0.253946,
+      "network": 0.252771,
+      "learning": 0.234227,
+      "graph": 0.229437,
+      "detection": 0.214878,
+      "algorithm": 0.110209,
+      "mining": 0.099859,
+      "neural": 0.074173,
+      "dataset": 0.069129,
+      "neural_network": 0.06694,
+      "sequential": 0.064851,
+      "graph_neural": 0.04822,
+      "pattern": 0.045171,
+      "high": 0.029791
      },
      "edbt": {
-      "database": 0.268172,
-      "graph": 0.258851,
-      "learning": 0.138979,
-      "dataset": 0.110978,
-      "network": 0.08268,
-      "pattern": 0.081642,
-      "algorithm": 0.077441,
-      "mining": 0.066792,
-      "detection": 0.048791
+      "database": 0.258248,
+      "graph": 0.248306,
+      "learning": 0.14231,
+      "dataset": 0.107837,
+      "network": 0.080148,
+      "pattern": 0.079638,
+      "algorithm": 0.075105,
+      "mining": 0.064808,
+      "detection": 0.047224,
+      "online": 0.039197,
+      "large": 0.036186,
+      "real": 0.031849
      },
      "icdm": {
-      "learning": 0.377606,
-      "graph": 0.331153,
-      "detection": 0.208664,
-      "network": 0.180297,
-      "neural": 0.123211,
-      "large": 0.09671,
-      "mining": 0.095794,
-      "neural_network": 0.090687,
-      "graph_neural": 0.076856,
-      "sequential": 0.050934,
-      "dataset": 0.043572,
-      "pattern": 0.042422
+      "learning": 0.369529,
+      "graph": 0.319275,
+      "detection": 0.200366,
+      "network": 0.175664,
+      "neural": 0.119487,
+      "mining": 0.093421,
+      "large": 0.093197,
+      "neural_network": 0.08816,
+      "graph_neural": 0.07433,
+      "sequential": 0.049371,
+      "dataset": 0.042554,
+      "pattern": 0.041591,
+      "algorithm": 0.036756
      },
      "pakdd": {
-      "graph": 0.297624,
-      "learning": 0.289194,
-      "network": 0.25383,
-      "detection": 0.181997,
-      "neural": 0.171758,
-      "neural_network": 0.161048,
-      "graph_neural": 0.140616,
-      "large": 0.12824,
-      "sequential": 0.079946
+      "learning": 0.283401,
+      "graph": 0.283374,
+      "network": 0.244226,
+      "detection": 0.180917,
+      "neural": 0.164492,
+      "neural_network": 0.154611,
+      "graph_neural": 0.134299,
+      "large": 0.122042,
+      "sequential": 0.076526,
+      "mining": 0.038227,
+      "high": 0.03822
      },
      "dasfaa": {
-      "graph": 0.365323,
-      "learning": 0.275598,
-      "network": 0.21107,
-      "detection": 0.103679,
-      "neural": 0.093525,
-      "graph_neural": 0.089649,
-      "large": 0.088996,
-      "neural_network": 0.078006,
-      "database": 0.069815,
-      "sequential": 0.058399,
-      "mining": 0.04117
+      "graph": 0.352878,
+      "learning": 0.26904,
+      "network": 0.20603,
+      "detection": 0.101046,
+      "neural": 0.090868,
+      "graph_neural": 0.086864,
+      "large": 0.085923,
+      "neural_network": 0.075975,
+      "database": 0.0677,
+      "sequential": 0.056712,
+      "mining": 0.040225
      },
      "kdd": {
-      "learning": 0.42233,
-      "graph": 0.36781,
-      "network": 0.173971,
-      "neural": 0.155093,
-      "graph_neural": 0.15443,
-      "large": 0.134455,
-      "neural_network": 0.124364,
-      "online": 0.091848,
-      "detection": 0.087411,
-      "sequential": 0.056916,
-      "mining": 0.051495
+      "learning": 0.414929,
+      "graph": 0.356422,
+      "network": 0.169843,
+      "neural": 0.15071,
+      "graph_neural": 0.149655,
+      "large": 0.129832,
+      "neural_network": 0.121144,
+      "online": 0.089661,
+      "detection": 0.085205,
+      "sequential": 0.05528,
+      "mining": 0.05032,
+      "dataset": 0.032659,
+      "algorithm": 0.03265
      },
      "sigmod": {
-      "database": 0.2048,
-      "graph": 0.091195,
-      "learning": 0.084415,
-      "large": 0.046059,
-      "network": 0.032263
+      "database": 0.201309,
+      "graph": 0.089292,
+      "learning": 0.083533,
+      "large": 0.045077,
+      "network": 0.031923,
+      "online": 0.022768
      }
     }
    },
@@ -405,196 +419,196 @@
     },
     "venues": {
      "icalp": {
-      "algorithm": 0.74437,
-      "bound": 5.075746,
-      "graph": 1.03172,
-      "learning": 0.286352,
-      "lower": 6.397223,
-      "lower_bound": 6.397223,
-      "network": 0.321792
+      "algorithm": 0.771071,
+      "bound": 5.100561,
+      "graph": 1.058332,
+      "learning": 0.306665,
+      "lower": 6.421851,
+      "lower_bound": 6.421851,
+      "network": 0.342379
      },
      "isit": {
-      "algorithm": 0.704769,
-      "bound": 4.952277,
-      "detection": 0.592464,
-      "graph": 0.826278,
-      "high": 1.93912,
-      "learning": 0.31404,
-      "lower": 5.179474,
-      "lower_bound": 5.179474,
-      "network": 0.377175,
-      "neural": 0.304515,
-      "neural_network": 0.322144,
-      "sequential": 2.367756,
-      "upper": 4.335762,
-      "utility": 4.068881
+      "algorithm": 0.730049,
+      "bound": 4.976488,
+      "detection": 0.613716,
+      "graph": 0.847591,
+      "high": 1.956567,
+      "learning": 0.336318,
+      "lower": 5.199414,
+      "lower_bound": 5.199414,
+      "network": 0.401305,
+      "neural": 0.314356,
+      "neural_network": 0.331985,
+      "sequential": 2.375564,
+      "upper": 4.345868,
+      "utility": 4.082533
      },
      "soda": {
-      "algorithm": 0.742374,
-      "bound": 4.624127,
-      "database": 1.843821,
-      "detection": 0.415944,
-      "graph": 1.029778,
-      "high": 1.669929,
-      "learning": 0.167614,
-      "lower": 5.660458,
-      "lower_bound": 5.578993,
-      "network": 0.309249,
-      "online": 2.00942,
-      "pattern": 1.650274
+      "algorithm": 0.769003,
+      "bound": 4.646735,
+      "database": 1.859341,
+      "detection": 0.430864,
+      "graph": 1.05634,
+      "high": 1.684954,
+      "learning": 0.179504,
+      "lower": 5.682249,
+      "lower_bound": 5.600471,
+      "network": 0.329033,
+      "online": 2.029734,
+      "pattern": 1.658599
      },
      "stoc": {
-      "algorithm": 0.742382,
-      "bound": 4.909307,
-      "database": 2.05258,
-      "detection": 0.272859,
-      "graph": 1.028264,
-      "high": 1.861237,
-      "learning": 0.308782,
-      "lower": 6.108936,
-      "lower_bound": 6.108936,
-      "network": 0.284622,
-      "online": 1.521953,
-      "upper": 3.058742
+      "algorithm": 0.769011,
+      "bound": 4.933308,
+      "database": 2.069858,
+      "detection": 0.282646,
+      "graph": 1.054787,
+      "high": 1.877982,
+      "learning": 0.330686,
+      "lower": 6.132454,
+      "lower_bound": 6.132454,
+      "network": 0.302831,
+      "online": 1.537339,
+      "upper": 3.065871
      },
      "colt": {
-      "algorithm": 0.737533,
-      "bound": 5.123922,
-      "detection": 0.358096,
-      "graph": 0.945985,
-      "high": 2.120911,
-      "learning": 0.369465,
-      "lower": 6.021731,
-      "lower_bound": 6.021731,
-      "network": 0.379507,
-      "neural": 0.688504,
-      "neural_network": 0.728363,
-      "online": 2.105727,
-      "online_learning": 4.484758,
-      "regret": 8.552982,
-      "upper": 5.51098
+      "algorithm": 0.763989,
+      "bound": 5.148973,
+      "detection": 0.370941,
+      "graph": 0.970386,
+      "high": 2.139993,
+      "learning": 0.395674,
+      "lower": 6.044913,
+      "lower_bound": 6.044913,
+      "network": 0.403786,
+      "neural": 0.710754,
+      "neural_network": 0.750613,
+      "online": 2.127014,
+      "online_learning": 4.503203,
+      "regret": 8.576911,
+      "upper": 5.523825
      },
      "dexa": {
-      "algorithm": 0.720713,
-      "database": 3.026346,
-      "detection": 0.699071,
-      "graph": 0.972404,
-      "graph_neural": 2.631268,
-      "large": 1.593141,
-      "learning": 0.365072,
-      "mining": 2.678634,
-      "mining_algorithm": 6.247819,
-      "network": 0.401117,
-      "neural": 0.756591,
-      "neural_network": 0.796724,
-      "online": 1.518063
+      "algorithm": 0.746565,
+      "database": 3.05182,
+      "detection": 0.724147,
+      "graph": 0.997486,
+      "graph_neural": 2.654552,
+      "large": 1.615685,
+      "learning": 0.39097,
+      "mining": 2.703757,
+      "mining_algorithm": 6.269838,
+      "network": 0.426779,
+      "neural": 0.781041,
+      "neural_network": 0.821062,
+      "online": 1.533409
      },
      "edbt": {
-      "algorithm": 0.747402,
-      "database": 3.189201,
-      "detection": 0.72068,
-      "graph": 0.9934,
-      "mining": 2.737774,
-      "mining_algorithm": 7.231694,
-      "network": 0.393702
+      "algorithm": 0.774212,
+      "database": 3.216046,
+      "detection": 0.746531,
+      "graph": 1.019024,
+      "mining": 2.763452,
+      "mining_algorithm": 7.257181,
+      "network": 0.41889
      },
      "icdm": {
-      "algorithm": 0.693951,
-      "bound": 2.717159,
-      "database": 1.604106,
-      "dataset": 2.259203,
-      "detection": 0.69033,
-      "graph": 0.974917,
-      "graph_neural": 2.772032,
-      "high": 1.270494,
-      "large": 1.671348,
-      "learning": 0.369795,
-      "mining": 2.446631,
-      "mining_algorithm": 3.775761,
-      "network": 0.402294,
-      "neural": 0.784496,
-      "neural_network": 0.824572,
-      "online": 1.749722,
-      "pattern": 2.815939,
-      "pruning": 2.514602,
-      "real": 0.754033
+      "algorithm": 0.718844,
+      "bound": 2.730443,
+      "database": 1.617609,
+      "dataset": 2.275264,
+      "detection": 0.715092,
+      "graph": 1.000064,
+      "graph_neural": 2.796561,
+      "high": 1.281925,
+      "large": 1.694999,
+      "learning": 0.396027,
+      "mining": 2.469578,
+      "mining_algorithm": 3.789068,
+      "network": 0.428032,
+      "neural": 0.809848,
+      "neural_network": 0.849761,
+      "online": 1.76741,
+      "pattern": 2.830145,
+      "pruning": 2.522597,
+      "real": 0.762049
      },
      "pakdd": {
-      "algorithm": 0.704087,
-      "database": 1.748295,
-      "detection": 0.684922,
-      "graph": 0.955462,
-      "graph_neural": 2.72318,
-      "high": 1.695928,
-      "large": 1.453002,
-      "learning": 0.370572,
-      "mining": 2.376528,
-      "mining_algorithm": 4.749389,
-      "network": 0.40305,
-      "neural": 0.790882,
-      "neural_network": 0.836668,
-      "online": 1.55032,
-      "pattern": 2.05383,
-      "utility": 3.50018
+      "algorithm": 0.729342,
+      "database": 1.763012,
+      "detection": 0.70949,
+      "graph": 0.980107,
+      "graph_neural": 2.747277,
+      "high": 1.711187,
+      "large": 1.473563,
+      "learning": 0.39686,
+      "mining": 2.398818,
+      "mining_algorithm": 4.766127,
+      "network": 0.428836,
+      "neural": 0.81644,
+      "neural_network": 0.862226,
+      "online": 1.565992,
+      "pattern": 2.064191,
+      "utility": 3.511924
      },
      "dasfaa": {
-      "algorithm": 0.698605,
-      "database": 2.599308,
-      "detection": 0.602772,
-      "expert": 4.318636,
-      "graph": 0.988589,
-      "graph_neural": 2.813902,
-      "large": 1.608201,
-      "learning": 0.367558,
-      "mining": 2.4056,
-      "mining_algorithm": 4.108977,
-      "network": 0.402606,
-      "neural": 0.786937,
-      "neural_network": 0.832495,
-      "online": 0.794735,
-      "pattern": 2.598575,
-      "sequential": 3.533264
+      "algorithm": 0.723665,
+      "database": 2.621188,
+      "detection": 0.624394,
+      "expert": 4.335491,
+      "graph": 1.014089,
+      "graph_neural": 2.838802,
+      "large": 1.630958,
+      "learning": 0.393632,
+      "mining": 2.428162,
+      "mining_algorithm": 4.123458,
+      "network": 0.428363,
+      "neural": 0.812368,
+      "neural_network": 0.857925,
+      "online": 0.80277,
+      "pattern": 2.611684,
+      "sequential": 3.544915
      },
      "kdd": {
-      "algorithm": 0.71305,
-      "database": 1.907539,
-      "dataset": 2.298309,
-      "detection": 0.571415,
-      "expert": 4.044512,
-      "fraud": 2.653389,
-      "fraud_detection": 3.214795,
-      "graph": 0.990564,
-      "graph_neural": 2.841723,
-      "high": 1.629469,
-      "large": 1.485964,
-      "learning": 0.367536,
-      "mining": 2.283028,
-      "network": 0.40512,
-      "neural": 0.792795,
-      "neural_network": 0.837699,
-      "online": 2.000952,
-      "real": 1.11469
+      "algorithm": 0.738628,
+      "database": 1.923596,
+      "dataset": 2.314648,
+      "detection": 0.591911,
+      "expert": 4.060297,
+      "fraud": 2.661166,
+      "fraud_detection": 3.222572,
+      "graph": 1.016115,
+      "graph_neural": 2.866869,
+      "high": 1.64413,
+      "large": 1.506991,
+      "learning": 0.393609,
+      "mining": 2.304441,
+      "network": 0.431038,
+      "neural": 0.818415,
+      "neural_network": 0.863289,
+      "online": 2.021181,
+      "real": 1.126539
      },
      "sigmod": {
-      "algorithm": 0.723314,
-      "database": 3.156437,
-      "dataset": 1.779711,
-      "detection": 0.547719,
-      "graph": 0.935092,
-      "graph_neural": 1.5846,
-      "high": 1.57716,
-      "large": 1.610135,
-      "learning": 0.342982,
-      "mining": 2.478001,
-      "mining_algorithm": 6.065325,
-      "network": 0.355204,
-      "neural": 0.561953,
-      "neural_network": 0.57656,
-      "online": 1.284555,
-      "pattern": 2.355808,
-      "real": 1.449566,
-      "transaction": 5.582024,
-      "utility": 2.527063
+      "algorithm": 0.74926,
+      "database": 3.183006,
+      "dataset": 1.792363,
+      "detection": 0.567366,
+      "graph": 0.959212,
+      "graph_neural": 1.598622,
+      "high": 1.591349,
+      "large": 1.63292,
+      "learning": 0.367313,
+      "mining": 2.501242,
+      "mining_algorithm": 6.086701,
+      "network": 0.377929,
+      "neural": 0.580114,
+      "neural_network": 0.594173,
+      "online": 1.297541,
+      "pattern": 2.367692,
+      "real": 1.464976,
+      "transaction": 5.603514,
+      "utility": 2.535542
      }
     }
    },
@@ -602,163 +616,163 @@
     "method": "cosine",
     "phrase": 1.0,
     "query_weight": {
-     "algorithm": 0.814422,
-     "bound": 1.832194,
-     "database": 3.128955,
-     "dataset": 0.855272,
-     "detection": 1.216339,
-     "evaluated": 2.09202,
-     "expert": 2.456923,
-     "graph": 1.076286,
-     "graph_neural": 2.969511,
-     "growth": 5.154529,
-     "high": 0.740162,
-     "large": 0.755313,
-     "learning": 0.770864,
-     "lower": 1.788378,
-     "lower_bound": 2.600488,
-     "mining": 3.423764,
-     "network": 0.803234,
-     "neural": 0.945949,
-     "neural_network": 1.059573,
-     "online": 1.854972,
-     "online_learning": 5.7407,
-     "pattern": 1.564911,
-     "pruning": 4.446431,
-     "real": 0.797717,
-     "real_world": 1.035249,
-     "regret": 3.999273,
-     "sequential": 2.83116,
-     "transaction": 4.202191,
-     "upper": 3.046232,
-     "upper_bound": 3.218619,
-     "utility": 3.423764,
-     "world": 0.939028,
-     "world_dataset": 2.653391
+     "algorithm": 0.818431,
+     "bound": 1.837803,
+     "database": 3.135839,
+     "dataset": 0.859368,
+     "detection": 1.221095,
+     "evaluated": 2.097926,
+     "expert": 2.463206,
+     "graph": 1.080805,
+     "graph_neural": 2.976261,
+     "growth": 5.1628,
+     "high": 0.744004,
+     "large": 0.75919,
+     "learning": 0.774776,
+     "lower": 1.793934,
+     "lower_bound": 2.606909,
+     "mining": 3.430883,
+     "network": 0.807218,
+     "neural": 0.950227,
+     "neural_network": 1.064063,
+     "online": 1.860608,
+     "online_learning": 5.749299,
+     "pattern": 1.57018,
+     "pruning": 4.45427,
+     "real": 0.801689,
+     "real_world": 1.039695,
+     "regret": 4.006813,
+     "sequential": 2.83779,
+     "transaction": 4.209869,
+     "upper": 3.053047,
+     "upper_bound": 3.225576,
+     "utility": 3.430883,
+     "world": 0.943293,
+     "world_dataset": 2.65986
     },
     "venues": {
      "icalp": {
-      "bound": 0.242775,
-      "algorithm": 0.187919,
-      "lower_bound": 0.158122,
-      "lower": 0.129832,
-      "graph": 0.127572,
-      "upper": 0.093712,
-      "upper_bound": 0.078984
+      "bound": 0.242812,
+      "algorithm": 0.188296,
+      "lower_bound": 0.158053,
+      "lower": 0.129858,
+      "graph": 0.127736,
+      "upper": 0.093649,
+      "upper_bound": 0.078925
      },
      "isit": {
-      "bound": 0.219661,
-      "upper": 0.128495,
-      "upper_bound": 0.106657,
-      "algorithm": 0.096924,
-      "lower_bound": 0.08294,
-      "lower": 0.080236
+      "bound": 0.219735,
+      "upper": 0.128433,
+      "upper_bound": 0.106597,
+      "algorithm": 0.097136,
+      "lower_bound": 0.082919,
+      "lower": 0.080267
      },
      "soda": {
-      "algorithm": 0.185177,
-      "bound": 0.18092,
-      "graph": 0.139976,
-      "lower_bound": 0.119646,
-      "lower": 0.102541,
-      "upper": 0.070749,
-      "upper_bound": 0.060241
+      "algorithm": 0.185549,
+      "bound": 0.180947,
+      "graph": 0.140155,
+      "lower_bound": 0.119594,
+      "lower": 0.102561,
+      "upper": 0.070701,
+      "upper_bound": 0.060196
      },
      "stoc": {
-      "bound": 0.182148,
-      "algorithm": 0.16921,
-      "lower_bound": 0.127223,
-      "lower": 0.11554,
-      "graph": 0.107415,
-      "upper": 0.093353,
-      "upper_bound": 0.084708
+      "bound": 0.182178,
+      "algorithm": 0.169553,
+      "lower_bound": 0.12717,
+      "lower": 0.115565,
+      "graph": 0.107555,
+      "upper": 0.093292,
+      "upper_bound": 0.084647
      },
      "colt": {
-      "bound": 0.226638,
-      "algorithm": 0.181865,
-      "regret": 0.178677,
-      "lower_bound": 0.136033,
-      "learning": 0.13465,
-      "lower": 0.123645,
-      "online": 0.103357,
-      "upper": 0.093869,
-      "online_learning": 0.076565,
-      "upper_bound": 0.07408
+      "bound": 0.226667,
+      "algorithm": 0.182226,
+      "regret": 0.178491,
+      "lower_bound": 0.13597,
+      "learning": 0.134938,
+      "lower": 0.123666,
+      "online": 0.103367,
+      "upper": 0.093804,
+      "online_learning": 0.076455,
+      "upper_bound": 0.074023
      },
      "icdm": {
-      "dataset": 0.210643,
-      "learning": 0.185805,
-      "graph": 0.139875,
-      "real": 0.131044,
-      "neural": 0.110743,
-      "real_world": 0.103337,
-      "world": 0.097716,
-      "large": 0.091613,
-      "network": 0.08654,
-      "graph_neural": 0.082762,
-      "world_dataset": 0.073012,
-      "detection": 0.070973,
-      "algorithm": 0.066589,
-      "neural_network": 0.066424,
-      "high": 0.065487
+      "dataset": 0.210854,
+      "learning": 0.186044,
+      "graph": 0.139932,
+      "real": 0.1312,
+      "neural": 0.110825,
+      "real_world": 0.10339,
+      "world": 0.097789,
+      "large": 0.091736,
+      "network": 0.086641,
+      "graph_neural": 0.082638,
+      "world_dataset": 0.072914,
+      "detection": 0.070982,
+      "algorithm": 0.066665,
+      "neural_network": 0.066454,
+      "high": 0.065578
      },
      "pakdd": {
-      "dataset": 0.205919,
-      "network": 0.177451,
-      "learning": 0.150131,
-      "graph": 0.136576,
-      "neural": 0.128495,
-      "neural_network": 0.128469,
-      "pattern": 0.08645,
-      "mining": 0.083604,
-      "real": 0.080487,
-      "graph_neural": 0.076471,
-      "large": 0.073456,
-      "algorithm": 0.070197,
-      "world": 0.067764,
-      "detection": 0.060083
+      "dataset": 0.206078,
+      "network": 0.177618,
+      "learning": 0.150289,
+      "graph": 0.136601,
+      "neural": 0.128559,
+      "neural_network": 0.128497,
+      "pattern": 0.086394,
+      "mining": 0.083442,
+      "real": 0.080564,
+      "graph_neural": 0.076339,
+      "large": 0.073538,
+      "algorithm": 0.07026,
+      "world": 0.0678,
+      "detection": 0.060077
      },
      "dasfaa": {
-      "dataset": 0.191657,
-      "graph": 0.13394,
-      "world": 0.118588,
-      "real_world": 0.112264,
-      "real": 0.10502,
-      "learning": 0.092869,
-      "large": 0.082823,
-      "world_dataset": 0.080211,
-      "network": 0.065995,
-      "neural": 0.061486,
-      "high": 0.05211
+      "dataset": 0.191817,
+      "graph": 0.133974,
+      "world": 0.118658,
+      "real_world": 0.112302,
+      "real": 0.105128,
+      "learning": 0.092973,
+      "large": 0.082921,
+      "world_dataset": 0.08009,
+      "network": 0.066061,
+      "neural": 0.061521,
+      "high": 0.052174
      },
      "kdd": {
-      "learning": 0.195059,
-      "dataset": 0.18587,
-      "graph": 0.175539,
-      "real_world": 0.163835,
-      "real": 0.157467,
-      "world": 0.154922,
-      "network": 0.140245,
-      "world_dataset": 0.132192,
-      "graph_neural": 0.131291,
-      "neural_network": 0.107811,
-      "online": 0.105343,
-      "large": 0.104699,
-      "neural": 0.104156,
-      "high": 0.075254,
-      "algorithm": 0.059273
+      "learning": 0.19526,
+      "dataset": 0.186009,
+      "graph": 0.175567,
+      "real_world": 0.163877,
+      "real": 0.157614,
+      "world": 0.155,
+      "network": 0.140374,
+      "world_dataset": 0.131981,
+      "graph_neural": 0.13106,
+      "neural_network": 0.107832,
+      "online": 0.105238,
+      "large": 0.104813,
+      "neural": 0.104206,
+      "high": 0.075341,
+      "algorithm": 0.059325
      },
      "sigmod": {
-      "database": 0.218047,
-      "world": 0.12089,
-      "real": 0.11915,
-      "real_world": 0.11909,
-      "dataset": 0.118867,
-      "large": 0.107079,
-      "algorithm": 0.102706,
-      "bound": 0.067913,
-      "world_dataset": 0.06139,
-      "graph": 0.060928,
-      "network": 0.060499
+      "database": 0.217794,
+      "world": 0.121032,
+      "real": 0.119342,
+      "real_world": 0.1192,
+      "dataset": 0.119035,
+      "large": 0.107267,
+      "algorithm": 0.102866,
+      "bound": 0.067892,
+      "world_dataset": 0.061334,
+      "graph": 0.060979,
+      "network": 0.060595
      }
     }
    }
@@ -771,51 +785,51 @@
    "ranking": [
     [
      "isit",
-     1.8526213080573486
+     1.8671143827217767
     ],
     [
      "icalp",
-     1.4728070141834344
+     1.4732310857957134
     ],
     [
      "sigmod",
-     1.392745509231701
+     1.4030991113134959
     ],
     [
      "colt",
-     1.2441605798336295
+     1.2683968502436123
     ],
     [
      "stoc",
-     1.1516557308035693
+     1.1669307215180653
     ],
     [
      "icdm",
-     1.1094065401972928
+     1.1487221852093918
     ],
     [
      "soda",
-     1.0401753002636356
+     1.0645891030144587
     ],
     [
      "dexa",
-     1.0062224274422458
-    ],
-    [
-     "edbt",
-     0.9773223978103358
+     1.049624171977204
     ],
     [
      "pakdd",
-     0.9764585271369424
+     1.0392189968981775
+    ],
+    [
+     "edbt",
+     1.0258883331136208
     ],
     [
      "dasfaa",
-     0.8759762791490804
+     0.8844898307468423
     ],
     [
      "kdd",
-     0.5607796165879361
+     0.6091832789193452
     ]
    ],
    "shared": {
@@ -851,51 +865,51 @@
    "ranking": [
     [
      "kdd",
-     2.2065167759952953
+     2.215347774622374
     ],
     [
      "pakdd",
-     1.6716265083923791
+     1.6758520657044946
     ],
     [
      "icdm",
-     1.4999364354951166
+     1.5088302221510483
     ],
     [
      "dasfaa",
-     1.357109805766582
+     1.367890154441392
     ],
     [
      "dexa",
-     1.081176482323347
+     1.1102120474164732
     ],
     [
      "sigmod",
-     0.8777075701340618
+     0.8813304081115073
     ],
     [
      "edbt",
-     0.4348529581895631
+     0.45980504479359785
     ],
     [
      "soda",
-     0.34228204491797976
-    ],
-    [
-     "colt",
-     0.31905250635457594
+     0.3434306313263826
     ],
     [
      "icalp",
-     0.304074735227334
+     0.32731585174249794
+    ],
+    [
+     "colt",
+     0.32263787804604427
     ],
     [
      "stoc",
-     0.24091833747403618
+     0.23925971881463548
     ],
     [
      "isit",
-     0.15372098281036764
+     0.1932060837053638
     ]
    ],
    "shared": {
@@ -935,47 +949,47 @@
     ],
     [
      "stoc",
-     1.4087376902457478
+     1.4028135737568244
     ],
     [
      "soda",
-     1.1772297670689453
+     1.1792616143243886
     ],
     [
      "icalp",
-     1.0602150095564387
+     1.0746224669509739
     ],
     [
      "isit",
-     0.949860386607604
+     0.9538017949545121
     ],
     [
      "kdd",
-     0.3357020696501867
+     0.3393454007846282
     ],
     [
      "icdm",
-     0.2181078957422566
+     0.22054208468327907
     ],
     [
      "dasfaa",
-     0.21316903973085577
+     0.21471658477627342
     ],
     [
      "pakdd",
-     0.12233813319037729
+     0.12439333199444227
     ],
     [
      "dexa",
-     0.09556048670415246
+     0.09863295241214201
     ],
     [
      "sigmod",
-     0.06503566365494225
+     0.07652655900670334
     ],
     [
      "edbt",
-     0.035637778256824786
+     0.05578963562120821
     ]
    ],
    "shared": {
@@ -1011,18 +1025,18 @@
    "isit": 2,
    "icdm": 20,
    "pakdd": 26,
-   "dasfaa": 38,
-   "kdd": 57,
+   "dasfaa": 40,
+   "kdd": 58,
    "dexa": 4,
    "edbt": 3
   },
   "channels": {
    "isit": 1,
    "icdm": 12,
-   "pakdd": 17,
+   "pakdd": 16,
    "dasfaa": 21,
-   "kdd": 49,
-   "dexa": 11,
+   "kdd": 45,
+   "dexa": 10,
    "edbt": 13
   }
  }

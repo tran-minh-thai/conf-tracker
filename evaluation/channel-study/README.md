@@ -39,3 +39,18 @@ the log. Scripts read their working data from `CHANNEL_STUDY_DATA` (default: cur
 A first study on the same queries (title profiles mixed with abstract terms) was superseded:
 its abstract inputs were deleted under the rule that abstract text is not kept, so it cannot be
 re-run; it is not part of this folder.
+
+## Venue vector truncation study (December 2026)
+
+Pre-registration: `truncation-preregistration.md`; result: `evaluation/truncation-*.json`.
+The titles and arXiv channels keep each venue's top 120 terms; the study scores larger cuts, a floor
+for specific terms and selection by specificity with the repository module, on the same split.
+
+1. `extract.py` (area map from `data/conferences.json` and the counts folder) and `train.py` on the
+   current DBLP dump.
+2. `truncation_run.py`: all candidates on validation, the pre-registered choice, one read of the test
+   half (`--validation-only` skips it).
+3. Probes on validation only (they select nothing): `truncation_probe.py` (unrounded margin, probe
+   decomposed by channel and term), `truncation_subset_probe.py` (queries truncation can act on),
+   `coord_probe.py` (coordination factor), `floor_norm_probe.py` (renormalization).
+4. `truncation_report.py`: the result file, assembled from the saved outputs and run records.
