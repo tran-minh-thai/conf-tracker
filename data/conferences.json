@@ -1,19 +1,19 @@
 {
  "schema_version": 2,
- "last_updated": "2026-12-18T04:52:49+00:00",
- "total": 651,
+ "last_updated": "2026-12-19T04:44:27+00:00",
+ "total": 645,
  "counts": {
-  "total": 651,
-  "open_confirmed": 258,
+  "total": 645,
+  "open_confirmed": 252,
   "estimated": 283,
-  "ranked": 447,
-  "ccfddl": 484,
-  "wikicfp": 150
+  "ranked": 448,
+  "ccfddl": 485,
+  "wikicfp": 144
  },
  "source_stats": {
   "ccfddl": {
    "series": 391,
-   "confirmed": 211,
+   "confirmed": 212,
    "estimated": 273,
    "unknown_tz": []
   },
@@ -24,16 +24,16 @@
   },
   "curated": {
    "entries": 11,
-   "kept": 7,
-   "past": 4,
+   "kept": 6,
+   "past": 5,
    "estimated": 10
   },
   "merge": {
-   "wikicfp_dup": 99,
+   "wikicfp_dup": 89,
    "wikicfp_inherited": 0,
    "wikicfp_replaced_estimate": 0,
-   "wikicfp_added": 150,
-   "curated_added": 17,
+   "wikicfp_added": 144,
+   "curated_added": 16,
    "curated_replaced_estimate": 0,
    "curated_skipped_confirmed": 0,
    "fees_attached": 0
@@ -4017,59 +4017,6 @@
    "keywords": [],
    "publisher": null,
    "checked": null
-  },
-  {
-   "id": "curated_soict2026",
-   "acronym": "SoICT",
-   "full_name": "International Symposium on Information and Communication Technology",
-   "year": 2026,
-   "kind": "conference",
-   "sub": "MX",
-   "topic": "Interdisciplinary / Emerging",
-   "rank": {
-    "ccf": null,
-    "core": null,
-    "thcpl": null
-   },
-   "dblp": null,
-   "url": "https://soict.org/",
-   "timezone": "AoE",
-   "tz_known": false,
-   "deadlines": [
-    {
-     "type": "abstract",
-     "iso": "2026-09-21T11:59:59Z",
-     "comment": "extended from 2026-09-09",
-     "comment_vi": "đã gia hạn từ 2026-09-09"
-    },
-    {
-     "type": "paper",
-     "iso": "2026-09-21T11:59:59Z",
-     "comment": "extended from 2026-09-16",
-     "comment_vi": "đã gia hạn từ 2026-09-16"
-    },
-    {
-     "type": "notification",
-     "iso": "2026-10-19T11:59:59Z",
-     "comment": ""
-    }
-   ],
-   "date": "Dec 4-5, 2026",
-   "event_start": "2026-12-04",
-   "event_end": "2026-12-05",
-   "place": "Ho Chi Minh City, Vietnam",
-   "city": "Ho Chi Minh City",
-   "country": "Vietnam",
-   "mode": "in-person",
-   "status": "confirmed",
-   "estimated_from": null,
-   "accept_rates": [],
-   "source": "curated",
-   "scope": "international",
-   "publisher": null,
-   "checked": "2026-11-22",
-   "fees": null,
-   "keywords": []
   },
   {
    "id": "ecir27",
@@ -10641,258 +10588,6 @@
    "checked": null
   },
   {
-   "id": "wikicfp_hiij2026",
-   "acronym": "HIIJ",
-   "full_name": "Health Informatics: An International Journal",
-   "year": 2026,
-   "kind": "journal",
-   "sub": "MX",
-   "topic": "Interdisciplinary / Emerging",
-   "rank": {
-    "ccf": null,
-    "core": null,
-    "thcpl": null
-   },
-   "dblp": null,
-   "url": "http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=194438&copyownerid=33993",
-   "timezone": "AoE",
-   "tz_known": false,
-   "deadlines": [
-    {
-     "type": "paper",
-     "iso": "2026-12-18T11:59:59Z",
-     "comment": ""
-    }
-   ],
-   "date": "N/A",
-   "event_start": null,
-   "event_end": null,
-   "place": "N/A",
-   "city": "",
-   "country": "TBD",
-   "mode": "tbd",
-   "status": "confirmed",
-   "estimated_from": null,
-   "accept_rates": [],
-   "source": "wikicfp",
-   "wikicfp_category": "data mining",
-   "scope": "international",
-   "fees": null,
-   "keywords": [],
-   "publisher": null,
-   "checked": null
-  },
-  {
-   "id": "wikicfp_ijcsity2026",
-   "acronym": "IJCSITY",
-   "full_name": "International Journal of Computational Science and Information Technology",
-   "year": 2026,
-   "kind": "journal",
-   "sub": "MX",
-   "topic": "Interdisciplinary / Emerging",
-   "rank": {
-    "ccf": null,
-    "core": null,
-    "thcpl": null
-   },
-   "dblp": null,
-   "url": "http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=191647&copyownerid=46167",
-   "timezone": "AoE",
-   "tz_known": false,
-   "deadlines": [
-    {
-     "type": "paper",
-     "iso": "2026-12-18T11:59:59Z",
-     "comment": ""
-    }
-   ],
-   "date": "N/A",
-   "event_start": null,
-   "event_end": null,
-   "place": "N/A",
-   "city": "",
-   "country": "TBD",
-   "mode": "tbd",
-   "status": "confirmed",
-   "estimated_from": null,
-   "accept_rates": [],
-   "source": "wikicfp",
-   "wikicfp_category": "data mining",
-   "scope": "international",
-   "fees": null,
-   "keywords": [],
-   "publisher": null,
-   "checked": null
-  },
-  {
-   "id": "wikicfp_ijsc2026",
-   "acronym": "IJSC",
-   "full_name": "International Journal on Soft Computing - H Index:26",
-   "year": 2026,
-   "kind": "journal",
-   "sub": "AI",
-   "topic": "Artificial Intelligence",
-   "rank": {
-    "ccf": null,
-    "core": null,
-    "thcpl": null
-   },
-   "dblp": null,
-   "url": "http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=199639&copyownerid=33993",
-   "timezone": "AoE",
-   "tz_known": false,
-   "deadlines": [
-    {
-     "type": "paper",
-     "iso": "2026-12-18T11:59:59Z",
-     "comment": ""
-    }
-   ],
-   "date": "N/A",
-   "event_start": null,
-   "event_end": null,
-   "place": "N/A",
-   "city": "",
-   "country": "TBD",
-   "mode": "tbd",
-   "status": "confirmed",
-   "estimated_from": null,
-   "accept_rates": [],
-   "source": "wikicfp",
-   "wikicfp_category": "artificial intelligence",
-   "scope": "international",
-   "fees": null,
-   "keywords": [],
-   "publisher": null,
-   "checked": null
-  },
-  {
-   "id": "wikicfp_ijscai2026",
-   "acronym": "IJSCAI",
-   "full_name": "International Journal on Soft Computing, Artificial Intelligence and Applications",
-   "year": 2026,
-   "kind": "journal",
-   "sub": "AI",
-   "topic": "Artificial Intelligence",
-   "rank": {
-    "ccf": null,
-    "core": null,
-    "thcpl": null
-   },
-   "dblp": null,
-   "url": "http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=199700&copyownerid=33993",
-   "timezone": "AoE",
-   "tz_known": false,
-   "deadlines": [
-    {
-     "type": "paper",
-     "iso": "2026-12-18T11:59:59Z",
-     "comment": ""
-    }
-   ],
-   "date": "N/A",
-   "event_start": null,
-   "event_end": null,
-   "place": "N/A",
-   "city": "",
-   "country": "TBD",
-   "mode": "tbd",
-   "status": "confirmed",
-   "estimated_from": null,
-   "accept_rates": [],
-   "source": "wikicfp",
-   "wikicfp_category": "artificial intelligence",
-   "scope": "international",
-   "fees": null,
-   "keywords": [],
-   "publisher": null,
-   "checked": null
-  },
-  {
-   "id": "wikicfp_ijsptm2026",
-   "acronym": "IJSPTM",
-   "full_name": "International Journal of Security, Privacy and Trust Management",
-   "year": 2026,
-   "kind": "journal",
-   "sub": "SC",
-   "topic": "Security & Privacy",
-   "rank": {
-    "ccf": null,
-    "core": null,
-    "thcpl": null
-   },
-   "dblp": null,
-   "url": "http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=195010&copyownerid=33993",
-   "timezone": "AoE",
-   "tz_known": false,
-   "deadlines": [
-    {
-     "type": "paper",
-     "iso": "2026-12-18T11:59:59Z",
-     "comment": ""
-    }
-   ],
-   "date": "N/A",
-   "event_start": null,
-   "event_end": null,
-   "place": "N/A",
-   "city": "",
-   "country": "TBD",
-   "mode": "tbd",
-   "status": "confirmed",
-   "estimated_from": null,
-   "accept_rates": [],
-   "source": "wikicfp",
-   "wikicfp_category": "artificial intelligence",
-   "scope": "international",
-   "fees": null,
-   "keywords": [],
-   "publisher": null,
-   "checked": null
-  },
-  {
-   "id": "wikicfp_ai4rails2027",
-   "acronym": "AI4RAILS",
-   "full_name": "8th International Workshop on âArtificial Intelligence for RAILwaySâ",
-   "year": 2027,
-   "kind": "conference",
-   "sub": "AI",
-   "topic": "Artificial Intelligence",
-   "rank": {
-    "ccf": null,
-    "core": null,
-    "thcpl": null
-   },
-   "dblp": null,
-   "url": "http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=204148&copyownerid=190061",
-   "timezone": "AoE",
-   "tz_known": false,
-   "deadlines": [
-    {
-     "type": "paper",
-     "iso": "2026-12-19T11:59:59Z",
-     "comment": ""
-    }
-   ],
-   "date": "Apr 6, 2027 - Apr 6, 2027",
-   "event_start": "2027-04-06",
-   "event_end": "2027-04-06",
-   "place": "Trondheim, Norway",
-   "city": "Trondheim",
-   "country": "Norway",
-   "mode": "in-person",
-   "status": "confirmed",
-   "estimated_from": null,
-   "accept_rates": [],
-   "source": "wikicfp",
-   "wikicfp_category": "artificial intelligence",
-   "scope": "international",
-   "fees": null,
-   "keywords": [],
-   "publisher": null,
-   "checked": null
-  },
-  {
    "id": "wikicfp_aisis2027",
    "acronym": "AISIS",
    "full_name": "2027 2nd International Conference on Artificial Intelligence, Intelligent Systems and Information Security",
@@ -12901,7 +12596,7 @@
    "estimated_from": null,
    "accept_rates": [],
    "source": "wikicfp",
-   "wikicfp_category": "machine learning",
+   "wikicfp_category": "artificial intelligence",
    "scope": "international",
    "fees": null,
    "keywords": [],
@@ -15452,6 +15147,11 @@
     {
      "type": "paper",
      "iso": "2027-01-05T11:59:59Z",
+     "comment": "ARR Submission"
+    },
+    {
+     "type": "rebuttal",
+     "iso": "2027-02-19T11:59:59Z",
      "comment": "ARR Submission"
     },
     {
@@ -22999,48 +22699,6 @@
    "checked": null
   },
   {
-   "id": "wikicfp_iccsa2027",
-   "acronym": "ICCSA",
-   "full_name": "International Conference on Cyber Security and Applications",
-   "year": 2027,
-   "kind": "conference",
-   "sub": "SC",
-   "topic": "Security & Privacy",
-   "rank": {
-    "ccf": null,
-    "core": null,
-    "thcpl": null
-   },
-   "dblp": null,
-   "url": "http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=204733&copyownerid=201568",
-   "timezone": "AoE",
-   "tz_known": false,
-   "deadlines": [
-    {
-     "type": "paper",
-     "iso": "2027-03-16T11:59:59Z",
-     "comment": ""
-    }
-   ],
-   "date": "Jul 15, 2027 - Jul 16, 2027",
-   "event_start": "2027-07-15",
-   "event_end": "2027-07-16",
-   "place": "Seoul, South Korea",
-   "city": "Seoul",
-   "country": "South Korea",
-   "mode": "in-person",
-   "status": "confirmed",
-   "estimated_from": null,
-   "accept_rates": [],
-   "source": "wikicfp",
-   "wikicfp_category": "security",
-   "scope": "international",
-   "fees": null,
-   "keywords": [],
-   "publisher": null,
-   "checked": null
-  },
-  {
    "id": "icic27",
    "acronym": "ICIC",
    "full_name": "International Conference on Intelligent Computing",
@@ -23117,6 +22775,48 @@
     }
    ],
    "source": "ccfddl",
+   "scope": "international",
+   "fees": null,
+   "keywords": [],
+   "publisher": null,
+   "checked": null
+  },
+  {
+   "id": "wikicfp_icssa2027",
+   "acronym": "ICSSA",
+   "full_name": "International Conference on Software Security and Assurance",
+   "year": 2027,
+   "kind": "conference",
+   "sub": "SC",
+   "topic": "Security & Privacy",
+   "rank": {
+    "ccf": null,
+    "core": null,
+    "thcpl": null
+   },
+   "dblp": null,
+   "url": "http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=204733&copyownerid=201568",
+   "timezone": "AoE",
+   "tz_known": false,
+   "deadlines": [
+    {
+     "type": "paper",
+     "iso": "2027-03-16T11:59:59Z",
+     "comment": ""
+    }
+   ],
+   "date": "Jul 15, 2027 - Jul 16, 2027",
+   "event_start": "2027-07-15",
+   "event_end": "2027-07-16",
+   "place": "Seoul, South Korea",
+   "city": "Seoul",
+   "country": "South Korea",
+   "mode": "in-person",
+   "status": "confirmed",
+   "estimated_from": null,
+   "accept_rates": [],
+   "source": "wikicfp",
+   "wikicfp_category": "security",
    "scope": "international",
    "fees": null,
    "keywords": [],
@@ -29616,89 +29316,6 @@
    "checked": null
   },
   {
-   "id": "pods28-est",
-   "acronym": "PODS",
-   "full_name": "ACM Symposium on Principles of Database Systems",
-   "year": 2028,
-   "kind": "conference",
-   "sub": "DB",
-   "topic": "Data Mining & Databases",
-   "rank": {
-    "ccf": "B",
-    "core": "A*",
-    "thcpl": "A"
-   },
-   "dblp": "pods",
-   "url": "https://2027.sigmod.org/",
-   "timezone": "AoE",
-   "tz_known": true,
-   "deadlines": [
-    {
-     "type": "abstract",
-     "iso": "2027-05-24T11:59:59Z",
-     "comment": "First Submission Cycle"
-    },
-    {
-     "type": "paper",
-     "iso": "2027-05-31T11:59:59Z",
-     "comment": "First Submission Cycle"
-    },
-    {
-     "type": "rebuttal",
-     "iso": "2027-08-02T11:59:59Z",
-     "comment": "First Submission Cycle"
-    },
-    {
-     "type": "notification",
-     "iso": "2027-09-02T11:59:59Z",
-     "comment": "First Submission Cycle"
-    },
-    {
-     "type": "abstract",
-     "iso": "2027-12-04T11:59:59Z",
-     "comment": "Second Submission Cycle"
-    },
-    {
-     "type": "paper",
-     "iso": "2027-12-11T11:59:59Z",
-     "comment": "Second Submission Cycle"
-    },
-    {
-     "type": "rebuttal",
-     "iso": "2028-01-30T11:59:59Z",
-     "comment": "Second Submission Cycle"
-    },
-    {
-     "type": "notification",
-     "iso": "2028-03-02T11:59:59Z",
-     "comment": "Second Submission Cycle"
-    }
-   ],
-   "date": "TBD",
-   "event_start": null,
-   "event_end": null,
-   "place": "TBD",
-   "city": "",
-   "country": "TBD",
-   "mode": "tbd",
-   "status": "estimated",
-   "estimated_from": 2027,
-   "accept_rates": [
-    {
-     "year": 2025,
-     "rate": 0.3543,
-     "accepted": 45,
-     "submitted": 127
-    }
-   ],
-   "source": "ccfddl",
-   "scope": "international",
-   "fees": null,
-   "keywords": [],
-   "publisher": null,
-   "checked": null
-  },
-  {
    "id": "setta27-est",
    "acronym": "SETTA",
    "full_name": "Symposium on Dependable Software Engineering: Theories, Tools and Applications",
@@ -30193,6 +29810,89 @@
      "rate": 0.1883,
      "accepted": 84,
      "submitted": 446
+    }
+   ],
+   "source": "ccfddl",
+   "scope": "international",
+   "fees": null,
+   "keywords": [],
+   "publisher": null,
+   "checked": null
+  },
+  {
+   "id": "pods28",
+   "acronym": "PODS",
+   "full_name": "ACM Symposium on Principles of Database Systems",
+   "year": 2028,
+   "kind": "conference",
+   "sub": "DB",
+   "topic": "Data Mining & Databases",
+   "rank": {
+    "ccf": "B",
+    "core": "A*",
+    "thcpl": "A"
+   },
+   "dblp": "pods",
+   "url": "https://2028.sigmod.org/calls/pods-research/",
+   "timezone": "AoE",
+   "tz_known": true,
+   "deadlines": [
+    {
+     "type": "abstract",
+     "iso": "2027-05-27T11:59:59Z",
+     "comment": "First Submission Cycle"
+    },
+    {
+     "type": "paper",
+     "iso": "2027-06-03T11:59:59Z",
+     "comment": "First Submission Cycle"
+    },
+    {
+     "type": "rebuttal",
+     "iso": "2027-07-30T11:59:59Z",
+     "comment": "First Submission Cycle"
+    },
+    {
+     "type": "notification",
+     "iso": "2027-09-02T11:59:59Z",
+     "comment": "First Submission Cycle"
+    },
+    {
+     "type": "abstract",
+     "iso": "2027-12-02T11:59:59Z",
+     "comment": "Second Submission Cycle"
+    },
+    {
+     "type": "paper",
+     "iso": "2027-12-09T11:59:59Z",
+     "comment": "Second Submission Cycle"
+    },
+    {
+     "type": "rebuttal",
+     "iso": "2028-01-28T11:59:59Z",
+     "comment": "Second Submission Cycle"
+    },
+    {
+     "type": "notification",
+     "iso": "2028-03-02T11:59:59Z",
+     "comment": "Second Submission Cycle"
+    }
+   ],
+   "date": "June 17-23, 2028",
+   "event_start": "2028-06-17",
+   "event_end": "2028-06-23",
+   "place": "Seoul, South Korea",
+   "city": "Seoul",
+   "country": "South Korea",
+   "mode": "in-person",
+   "status": "confirmed",
+   "estimated_from": null,
+   "accept_rates": [
+    {
+     "year": 2025,
+     "rate": 0.3543,
+     "accepted": 45,
+     "submitted": 127
     }
    ],
    "source": "ccfddl",
@@ -41448,6 +41148,62 @@
      "submitted": 397
     }
    ],
+   "source": "ccfddl",
+   "scope": "international",
+   "fees": null,
+   "keywords": [],
+   "publisher": null,
+   "checked": null
+  },
+  {
+   "id": "eswc28-est",
+   "acronym": "ESWC",
+   "full_name": "European Semantic Web Conference",
+   "year": 2028,
+   "kind": "conference",
+   "sub": "DB",
+   "topic": "Data Mining & Databases",
+   "rank": {
+    "ccf": "C",
+    "core": "B",
+    "thcpl": null
+   },
+   "dblp": "esws",
+   "url": "https://2027.eswc-conferences.org/",
+   "timezone": "AoE",
+   "tz_known": true,
+   "deadlines": [
+    {
+     "type": "abstract",
+     "iso": "2027-12-11T11:59:59Z",
+     "comment": "Research track; rebuttal period January 26-29, 2027"
+    },
+    {
+     "type": "paper",
+     "iso": "2027-12-18T11:59:59Z",
+     "comment": "Research track; rebuttal period January 26-29, 2027"
+    },
+    {
+     "type": "rebuttal",
+     "iso": "2028-01-30T11:59:59Z",
+     "comment": "Research track; rebuttal period January 26-29, 2027"
+    },
+    {
+     "type": "notification",
+     "iso": "2028-02-20T11:59:59Z",
+     "comment": "Research track; rebuttal period January 26-29, 2027"
+    }
+   ],
+   "date": "TBD",
+   "event_start": null,
+   "event_end": null,
+   "place": "TBD",
+   "city": "",
+   "country": "TBD",
+   "mode": "tbd",
+   "status": "estimated",
+   "estimated_from": 2027,
+   "accept_rates": [],
    "source": "ccfddl",
    "scope": "international",
    "fees": null,
