@@ -1,7 +1,51 @@
 {
- "checked_at": "2026-12-14T16:42:08+00:00",
+ "checked_at": "2026-12-21T08:14:56+00:00",
  "pages": 15,
  "changed": [
+  {
+   "series": "soict",
+   "acronym": "SoICT",
+   "url": "https://soict.org/",
+   "title": "SOICT 2026",
+   "first_seen": false,
+   "dates": [
+    {
+     "date": "2026-09-09",
+     "label": "abstract",
+     "evidence": "s and Applications (Q1 Journal). Important Dates Abstract Submission: 09 September 2026 20 September 2026 Full Paper"
+    },
+    {
+     "date": "2026-09-20",
+     "label": "abstract",
+     "evidence": "(Q1 Journal). Important Dates Abstract Submission: 09 September 2026 20 September 2026 Full Paper Submission: 16 Sep"
+    },
+    {
+     "date": "2026-09-16",
+     "label": "paper",
+     "evidence": "ubmission: 09 September 2026 20 September 2026 Full Paper Submission: 16 September 2026 20 September 2026 Author Noti"
+    },
+    {
+     "date": "2026-09-20",
+     "label": "paper",
+     "evidence": "ember 2026 20 September 2026 Full Paper Submission: 16 September 2026 20 September 2026 Author Notification: 18 Octob"
+    },
+    {
+     "date": "2026-10-18",
+     "label": "notification",
+     "evidence": "Submission: 16 September 2026 20 September 2026 Author Notification: 18 October 2026 Camera-Ready Submission: 30 O"
+    },
+    {
+     "date": "2026-10-30",
+     "label": "paper",
+     "evidence": "er 2026 Author Notification: 18 October 2026 Camera-Ready Submission: 30 October 2026 Conference Dates: 4-5 Decembe"
+    },
+    {
+     "date": "2026-12-05",
+     "label": "event",
+     "evidence": "ber 2026 Camera-Ready Submission: 30 October 2026 Conference Dates: 4-5 December 2026 FOLLOW US Tweets by SOICTConf"
+    }
+   ]
+  },
   {
    "series": "rivf",
    "acronym": "RIVF",
@@ -22,10 +66,117 @@
     {
      "date": "2026-08-31",
      "label": "paper",
-     "evidence": "026. Important Dates (Tentative) Paper Submission Deadline (Extended) August 31, 2026 September 15, 2026 Acceptance"
+     "evidence": "ber 18–20, 2026. Important Dates Paper Submission Deadline (Extended) August 31, 2026 September 15, 2026 Acceptance"
+    }
+   ]
+  },
+  {
+   "series": "rev-ecit",
+   "acronym": "REV-ECIT",
+   "url": "https://rev-ecit.vn/",
+   "title": "Trang chủ | Hội nghị Quốc gia lần thứ 29 về Điện tử, Truyền thông và Công nghệ Thông tin",
+   "first_seen": false,
+   "dates": [
+    {
+     "date": "2026-10-15",
+     "label": "paper",
+     "evidence": "chiến lược-Kiến tạo tương lai số Việt Nam CÁC MỐC THỜI GIAN: Hạn nộp: 15/10/2026 - Hạn thông báo kết quả: 20/1"
+    },
+    {
+     "date": "2026-11-20",
+     "label": "notification",
+     "evidence": "t Nam CÁC MỐC THỜI GIAN: Hạn nộp: 15/10/2026 - Hạn thông báo kết quả: 20/11/2026 - Hạn nộp bản in: 26/11/2026"
+    },
+    {
+     "date": "2026-11-26",
+     "label": "paper",
+     "evidence": "nộp: 15/10/2026 - Hạn thông báo kết quả: 20/11/2026 - Hạn nộp bản in: 26/11/2026 - Ngày diễn ra Hội nghị: 19/1"
+    },
+    {
+     "date": "2026-12-19",
+     "label": "event",
+     "evidence": "quả: 20/11/2026 - Hạn nộp bản in: 26/11/2026 - Ngày diễn ra Hội nghị: 19/12/2026 - Nộp bài TẠI ĐÂY! LÀM CHỦ CÔ"
+    }
+   ]
+  },
+  {
+   "series": "iciit",
+   "acronym": "ICIIT",
+   "url": "https://www.iciit.org/",
+   "title": "ICIIT2027丨Intelligent Information Technology",
+   "first_seen": false,
+   "dates": [
+    {
+     "date": "2026-12-20",
+     "label": "paper",
+     "evidence": "March 04-07, 2027 Venue Ho Chi Minh City, Vietnam Submission Deadline Dec. 20, 2026 (Full Paper) With our great p"
+    },
+    {
+     "date": "2024-05-15",
+     "label": "paper",
+     "evidence": "2024 papers have been indexed by Ei Compendex and Scopus . ( Click ) 15/05/2024 news! Official website of ICI"
+    },
+    {
+     "date": "2024-03-01",
+     "label": "paper",
+     "evidence": "te of ICIIT 2025 is onlined and paper submission is opened. ( Click ) 01/03/2024 news! ICIIT 2024 has been hel"
+    },
+    {
+     "date": "2023-08-31",
+     "label": "proceedings",
+     "evidence": "n the ACM Conference Proceedings (ISBN: 979-8-4007-1671-3). ( Click ) 31/08/2023 news! ICIIT 2023 papers have"
+    },
+    {
+     "date": "2023-07-13",
+     "label": "paper",
+     "evidence": "ews! ICIIT 2023 papers have been indexed by Ei Compendex and Scopus . 13/07/2023 news! ICIIT 2023 papers have"
+    }
+   ]
+  },
+  {
+   "series": "raids",
+   "acronym": "RAIDS",
+   "url": "https://raids.eai-conferences.org/2027/",
+   "title": "RAIDS 2027 – 3rd EAI International Conference on Responsible Artificial Intelligence and Data Science",
+   "first_seen": false,
+   "dates": [
+    {
+     "date": "2027-01-01",
+     "label": "paper",
+     "evidence": "lendar Submit Now Add to Calendar Important Dates Submission deadline 01 January 2027 Notification deadline 07 Febr"
+    },
+    {
+     "date": "2027-02-07",
+     "label": "paper",
+     "evidence": "rtant Dates Submission deadline 01 January 2027 Notification deadline 07 February 2027 Camera-ready deadline 16 Febr"
+    },
+    {
+     "date": "2027-02-16",
+     "label": "paper",
+     "evidence": "ary 2027 Notification deadline 07 February 2027 Camera-ready deadline 16 February 2027 Indexed in Hear from the part"
+    },
+    {
+     "date": "2027-03-12",
+     "label": "paper",
+     "evidence": "posters session About Proceedings Deadlines Venue EAI RAIDS 2027 10 – 12 March 2027 Danang city, Vietnam We are c"
+    },
+    {
+     "date": "2024-07-10",
+     "label": "paper",
+     "evidence": "deadline 16 February 2027 Poster Track Full Paper Submission deadline 10th July 2024 Submission closed Notificatio"
+    },
+    {
+     "date": "2024-08-01",
+     "label": "paper",
+     "evidence": "ssion deadline 10th July 2024 Submission closed Notification deadline 1st August 2024 Camera-ready deadline 20th Au"
+    },
+    {
+     "date": "2024-08-20",
+     "label": "paper",
+     "evidence": "on closed Notification deadline 1st August 2024 Camera-ready deadline 20th August 2024 Late Track Full Paper Submiss"
     }
    ]
   }
  ],
- "errors": 3
+ "errors": 2
 }

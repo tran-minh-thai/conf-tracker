@@ -4,7 +4,7 @@
   "pages": {
    "https://atc-conf.org/": {
     "last_changed": "2026-11-22T14:20:31+00:00",
-    "last_checked": "2026-12-14T16:42:08+00:00",
+    "last_checked": "2026-12-21T08:14:56+00:00",
     "signature": [
      200,
      "https://atc-conf.org/",
@@ -21,7 +21,7 @@
   "pages": {
    "https://fair.conf.vn/": {
     "last_changed": "2026-11-22T14:20:31+00:00",
-    "last_checked": "2026-12-14T16:42:08+00:00",
+    "last_checked": "2026-12-21T08:14:56+00:00",
     "signature": [
      200,
      "https://fair.conf.vn/",
@@ -38,7 +38,7 @@
   "pages": {
    "https://fjcai.vn/": {
     "last_changed": "2026-11-22T14:20:31+00:00",
-    "last_checked": "2026-12-14T16:42:08+00:00",
+    "last_checked": "2026-12-21T08:14:56+00:00",
     "signature": [
      200,
      "https://fjcai.vn/",
@@ -55,7 +55,7 @@
   "pages": {
    "https://icetai.neu.edu.vn/2026/important-dates": {
     "last_changed": "2026-11-22T14:20:31+00:00",
-    "last_checked": "2026-12-14T16:42:08+00:00",
+    "last_checked": "2026-12-21T08:14:56+00:00",
     "signature": [
      404,
      "https://icetai.neu.edu.vn/2026/important-dates",
@@ -67,7 +67,7 @@
    },
    "https://icetai.neu.edu.vn/2027/important-dates": {
     "last_changed": "2026-11-30T10:53:36+00:00",
-    "last_checked": "2026-12-14T16:42:08+00:00",
+    "last_checked": "2026-12-21T08:14:56+00:00",
     "signature": [
      200,
      "https://icetai.neu.edu.vn/2027/important-dates",
@@ -83,12 +83,12 @@
   "acronym": "ICIIT",
   "pages": {
    "https://www.iciit.org/": {
-    "last_changed": "2026-12-07T10:50:48+00:00",
-    "last_checked": "2026-12-14T16:42:08+00:00",
+    "last_changed": "2026-12-21T08:14:56+00:00",
+    "last_checked": "2026-12-21T08:14:56+00:00",
     "signature": [
      200,
      "https://www.iciit.org/",
-     "fd931a21bd0cdf4009b5cf7c851e2673fc65024e13473cb6d064ebb9f611b16c",
+     "6fcfb189eeea4e34bb346397d2c87d16e47a56a1323f2672676872021c885ea7",
      false
     ],
     "status": 200,
@@ -101,7 +101,7 @@
   "pages": {
    "https://ismsi.org/": {
     "last_changed": "2026-11-30T10:53:36+00:00",
-    "last_checked": "2026-12-14T16:42:08+00:00",
+    "last_checked": "2026-12-21T08:14:56+00:00",
     "signature": [
      200,
      "https://ismsi.org/",
@@ -118,7 +118,7 @@
   "pages": {
    "https://mapr.uit.edu.vn/": {
     "last_changed": "2026-11-22T14:20:31+00:00",
-    "last_checked": "2026-12-14T16:42:08+00:00",
+    "last_checked": "2026-12-21T08:14:56+00:00",
     "signature": [
      200,
      "https://mapr.uit.edu.vn/",
@@ -135,7 +135,7 @@
   "pages": {
    "https://raids.eai-conferences.org/2026/": {
     "last_changed": "2026-11-22T14:20:31+00:00",
-    "last_checked": "2026-12-14T16:42:08+00:00",
+    "last_checked": "2026-12-21T08:14:56+00:00",
     "signature": [
      200,
      "https://raids.eai-conferences.org/2026/",
@@ -146,12 +146,12 @@
     "title": "Raids 2026 – Second Raids 2026"
    },
    "https://raids.eai-conferences.org/2027/": {
-    "last_changed": "2026-12-07T10:50:48+00:00",
-    "last_checked": "2026-12-14T16:42:08+00:00",
+    "last_changed": "2026-12-21T08:14:56+00:00",
+    "last_checked": "2026-12-21T08:14:56+00:00",
     "signature": [
      200,
      "https://raids.eai-conferences.org/2027/",
-     "792dbe13fc56978a807699e83eb1f1b19022861d483ea1f274eb76a063dc70d3",
+     "a7a3e86497bf1439bdd6fef82a1ac35c41ff005820c55255475f608168dbda28",
      false
     ],
     "status": 200,
@@ -163,12 +163,12 @@
   "acronym": "REV-ECIT",
   "pages": {
    "https://rev-ecit.vn/": {
-    "last_changed": "2026-11-30T10:53:36+00:00",
-    "last_checked": "2026-12-14T16:42:08+00:00",
+    "last_changed": "2026-12-21T08:14:56+00:00",
+    "last_checked": "2026-12-21T08:14:56+00:00",
     "signature": [
      200,
      "https://rev-ecit.vn/",
-     "5e795fe67aec5185740f22124794ee75b460c4458348c03805d50b2fc84c5d96",
+     "7fb7306d60e6b9872d9ce3da77afd23cf0a923ce4848e7e55742c7d190a9967f",
      false
     ],
     "status": 200,
@@ -180,12 +180,12 @@
   "acronym": "RIVF",
   "pages": {
    "https://rivf2026.org/": {
-    "last_changed": "2026-12-14T16:42:08+00:00",
-    "last_checked": "2026-12-14T16:42:08+00:00",
+    "last_changed": "2026-12-21T08:14:56+00:00",
+    "last_checked": "2026-12-21T08:14:56+00:00",
     "signature": [
      200,
      "https://rivf2026.org/",
-     "c2e468ed85c8ee14a94114921d85e8bff5d22af1dcd2bc1e17111eebf2e4c07f",
+     "60581cd600cfd7dc156a3e66698a2cfb9840f893bf1a2978070243d64978b947",
      false
     ],
     "status": 200,
@@ -193,7 +193,7 @@
    },
    "https://rivf2027.org/": {
     "last_changed": "2026-11-22T14:20:31+00:00",
-    "last_checked": "2026-12-14T16:42:08+00:00",
+    "last_checked": "2026-12-21T08:14:56+00:00",
     "signature": [
      null,
      null,
@@ -209,16 +209,16 @@
   "acronym": "SoICT",
   "pages": {
    "https://soict.org/": {
-    "last_changed": "2026-12-14T16:42:08+00:00",
-    "last_checked": "2026-12-14T16:42:08+00:00",
+    "last_changed": "2026-12-21T08:14:56+00:00",
+    "last_checked": "2026-12-21T08:14:56+00:00",
     "signature": [
-     null,
-     null,
-     null,
-     true
+     200,
+     "https://soict.org/",
+     "0ea63826421ca77f7465ffd8f9f5c6a7d7693153dacf4afdcdb758b346c03c09",
+     false
     ],
-    "status": null,
-    "title": ""
+    "status": 200,
+    "title": "SOICT 2026"
    }
   }
  },
@@ -227,7 +227,7 @@
   "pages": {
    "https://vnict.vn/": {
     "last_changed": "2026-11-22T14:20:31+00:00",
-    "last_checked": "2026-12-14T16:42:08+00:00",
+    "last_checked": "2026-12-21T08:14:56+00:00",
     "signature": [
      200,
      "https://vnict.vn/",
