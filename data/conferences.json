@@ -1,20 +1,20 @@
 {
  "schema_version": 2,
- "last_updated": "2026-12-24T05:41:34+00:00",
- "total": 656,
+ "last_updated": "2026-12-25T05:30:10+00:00",
+ "total": 658,
  "counts": {
-  "total": 656,
-  "open_confirmed": 265,
-  "estimated": 283,
-  "ranked": 449,
-  "ccfddl": 484,
+  "total": 658,
+  "open_confirmed": 264,
+  "estimated": 284,
+  "ranked": 451,
+  "ccfddl": 486,
   "wikicfp": 156
  },
  "source_stats": {
   "ccfddl": {
    "series": 391,
-   "confirmed": 211,
-   "estimated": 273,
+   "confirmed": 212,
+   "estimated": 274,
    "unknown_tz": []
   },
   "wikicfp": {
@@ -945,6 +945,11 @@
      "comment": "Spring Submission Deadline"
     },
     {
+     "type": "notification",
+     "iso": "2026-08-22T11:59:59Z",
+     "comment": "Spring Submission Deadline"
+    },
+    {
      "type": "abstract",
      "iso": "2026-09-18T11:59:59Z",
      "comment": "Fall Submission Deadline"
@@ -958,11 +963,16 @@
      "type": "rebuttal",
      "iso": "2027-01-09T11:59:59Z",
      "comment": "Fall Submission Deadline"
+    },
+    {
+     "type": "notification",
+     "iso": "2027-01-30T11:59:59Z",
+     "comment": "Fall Submission Deadline"
     }
    ],
-   "date": "April 19-23, 2027",
+   "date": "April 19-22, 2027",
    "event_start": "2027-04-19",
-   "event_end": "2027-04-23",
+   "event_end": "2027-04-22",
    "place": "Rabat, Morocco",
    "city": "Rabat",
    "country": "Morocco",
@@ -3035,6 +3045,16 @@
     {
      "type": "paper",
      "iso": "2026-09-02T11:59:59Z",
+     "comment": "ToSC, Volume 2026, Issue 4 Submission deadline"
+    },
+    {
+     "type": "rebuttal",
+     "iso": "2026-10-09T11:59:59Z",
+     "comment": "ToSC, Volume 2026, Issue 4 Submission deadline"
+    },
+    {
+     "type": "notification",
+     "iso": "2026-11-02T11:59:59Z",
      "comment": "ToSC, Volume 2026, Issue 4 Submission deadline"
     },
     {
@@ -10308,48 +10328,6 @@
    "checked": null
   },
   {
-   "id": "wikicfp_icmlm2027",
-   "acronym": "ICMLM",
-   "full_name": "2027 International Conference on Machine Learning and Large Models",
-   "year": 2027,
-   "kind": "conference",
-   "sub": "AI",
-   "topic": "Artificial Intelligence",
-   "rank": {
-    "ccf": null,
-    "core": null,
-    "thcpl": null
-   },
-   "dblp": null,
-   "url": "http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=204456&copyownerid=163220",
-   "timezone": "AoE",
-   "tz_known": false,
-   "deadlines": [
-    {
-     "type": "paper",
-     "iso": "2026-12-24T11:59:59Z",
-     "comment": ""
-    }
-   ],
-   "date": "Jan 8, 2027 - Jan 10, 2027",
-   "event_start": "2027-01-08",
-   "event_end": "2027-01-10",
-   "place": "Qingyang, China",
-   "city": "Qingyang",
-   "country": "China",
-   "mode": "in-person",
-   "status": "confirmed",
-   "estimated_from": null,
-   "accept_rates": [],
-   "source": "wikicfp",
-   "wikicfp_category": "machine learning",
-   "scope": "international",
-   "fees": null,
-   "keywords": [],
-   "publisher": null,
-   "checked": null
-  },
-  {
    "id": "wikicfp_aisec2027",
    "acronym": "AI-SEC",
    "full_name": "The 3rd International Workshop on Artificial Intelligence for Cybersecurity",
@@ -11309,6 +11287,48 @@
    "accept_rates": [],
    "source": "wikicfp",
    "wikicfp_category": "data mining",
+   "scope": "international",
+   "fees": null,
+   "keywords": [],
+   "publisher": null,
+   "checked": null
+  },
+  {
+   "id": "wikicfp_aisca2027",
+   "acronym": "AISCA",
+   "full_name": "11th International Conference on Artificial Intelligence, Soft Computing and Applications",
+   "year": 2027,
+   "kind": "conference",
+   "sub": "AI",
+   "topic": "Artificial Intelligence",
+   "rank": {
+    "ccf": null,
+    "core": null,
+    "thcpl": null
+   },
+   "dblp": null,
+   "url": "http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=201239&copyownerid=33993",
+   "timezone": "AoE",
+   "tz_known": false,
+   "deadlines": [
+    {
+     "type": "paper",
+     "iso": "2026-12-27T11:59:59Z",
+     "comment": ""
+    }
+   ],
+   "date": "Jan 23, 2027 - Jan 24, 2027",
+   "event_start": "2027-01-23",
+   "event_end": "2027-01-24",
+   "place": "Zurich, Switzerland",
+   "city": "Zurich",
+   "country": "Switzerland",
+   "mode": "in-person",
+   "status": "confirmed",
+   "estimated_from": null,
+   "accept_rates": [],
+   "source": "wikicfp",
+   "wikicfp_category": "machine learning",
    "scope": "international",
    "fees": null,
    "keywords": [],
@@ -27924,6 +27944,11 @@
      "comment": "Spring Submission Deadline"
     },
     {
+     "type": "notification",
+     "iso": "2027-08-22T11:59:59Z",
+     "comment": "Spring Submission Deadline"
+    },
+    {
      "type": "abstract",
      "iso": "2027-09-18T11:59:59Z",
      "comment": "Fall Submission Deadline"
@@ -27936,6 +27961,11 @@
     {
      "type": "rebuttal",
      "iso": "2028-01-09T11:59:59Z",
+     "comment": "Fall Submission Deadline"
+    },
+    {
+     "type": "notification",
+     "iso": "2028-01-30T11:59:59Z",
      "comment": "Fall Submission Deadline"
     }
    ],
@@ -28474,7 +28504,7 @@
     "thcpl": null
    },
    "dblp": "er",
-   "url": "https://www.er2026.org/",
+   "url": "https://er2027.dsi.uminho.pt/",
    "timezone": "AoE",
    "tz_known": true,
    "deadlines": [
@@ -28494,13 +28524,13 @@
      "comment": "Main conference full and short papers; extended deadlines; abstract mandatory"
     }
    ],
-   "date": "TBD",
-   "event_start": null,
-   "event_end": null,
-   "place": "TBD",
-   "city": "",
-   "country": "TBD",
-   "mode": "tbd",
+   "date": "October 19-22, 2027",
+   "event_start": "2027-10-19",
+   "event_end": "2027-10-22",
+   "place": "Guimarães, Portugal",
+   "city": "Guimarães",
+   "country": "Portugal",
+   "mode": "in-person",
    "status": "estimated",
    "estimated_from": 2026,
    "accept_rates": [
@@ -29145,6 +29175,52 @@
    "checked": null
   },
   {
+   "id": "clef27",
+   "acronym": "CLEF",
+   "full_name": "Conference and Labs of the Evaluation Forum",
+   "year": 2027,
+   "kind": "conference",
+   "sub": "DB",
+   "topic": "Data Mining & Databases",
+   "rank": {
+    "ccf": null,
+    "core": null,
+    "thcpl": null
+   },
+   "dblp": "clef",
+   "url": "https://clef2027.clef-initiative.eu/",
+   "timezone": "AoE",
+   "tz_known": true,
+   "deadlines": [
+    {
+     "type": "paper",
+     "iso": "2027-05-19T11:59:59Z",
+     "comment": ""
+    },
+    {
+     "type": "notification",
+     "iso": "2027-06-19T11:59:59Z",
+     "comment": ""
+    }
+   ],
+   "date": "September 7-10, 2027",
+   "event_start": "2027-09-07",
+   "event_end": "2027-09-10",
+   "place": "Bucharest, Romania",
+   "city": "Bucharest",
+   "country": "Romania",
+   "mode": "in-person",
+   "status": "confirmed",
+   "estimated_from": null,
+   "accept_rates": [],
+   "source": "ccfddl",
+   "scope": "international",
+   "fees": null,
+   "keywords": [],
+   "publisher": null,
+   "checked": null
+  },
+  {
    "id": "cns27-est",
    "acronym": "CNS",
    "full_name": "IEEE Conference on Communications and Network Security",
@@ -29716,47 +29792,6 @@
      "submitted": 46
     }
    ],
-   "source": "ccfddl",
-   "scope": "international",
-   "fees": null,
-   "keywords": [],
-   "publisher": null,
-   "checked": null
-  },
-  {
-   "id": "clef27-est",
-   "acronym": "CLEF",
-   "full_name": "Conference and Labs of the Evaluation Forum",
-   "year": 2027,
-   "kind": "conference",
-   "sub": "DB",
-   "topic": "Data Mining & Databases",
-   "rank": {
-    "ccf": null,
-    "core": null,
-    "thcpl": null
-   },
-   "dblp": "clef",
-   "url": "https://clef2027.clef-initiative.eu/",
-   "timezone": "AoE",
-   "tz_known": true,
-   "deadlines": [
-    {
-     "type": "paper",
-     "iso": "2027-05-26T11:59:59Z",
-     "comment": ""
-    }
-   ],
-   "date": "September 14-17, 2027",
-   "event_start": "2027-09-14",
-   "event_end": "2027-09-17",
-   "place": "Bucharest, Romania",
-   "city": "Bucharest",
-   "country": "Romania",
-   "mode": "in-person",
-   "status": "estimated",
-   "estimated_from": 2026,
-   "accept_rates": [],
    "source": "ccfddl",
    "scope": "international",
    "fees": null,
@@ -35476,6 +35511,16 @@
      "comment": "ToSC, Volume 2026, Issue 4 Submission deadline"
     },
     {
+     "type": "rebuttal",
+     "iso": "2027-10-09T11:59:59Z",
+     "comment": "ToSC, Volume 2026, Issue 4 Submission deadline"
+    },
+    {
+     "type": "notification",
+     "iso": "2027-11-02T11:59:59Z",
+     "comment": "ToSC, Volume 2026, Issue 4 Submission deadline"
+    },
+    {
      "type": "paper",
      "iso": "2027-12-02T11:59:59Z",
      "comment": "ToSC, Volume 2027, Issue 1 Submission deadline"
@@ -37943,6 +37988,150 @@
      "rate": 0.3542,
      "accepted": 51,
      "submitted": 144
+    }
+   ],
+   "source": "ccfddl",
+   "scope": "international",
+   "fees": null,
+   "keywords": [],
+   "publisher": null,
+   "checked": null
+  },
+  {
+   "id": "coling28-est",
+   "acronym": "COLING",
+   "full_name": "International Conference on Computational Linguistics",
+   "year": 2028,
+   "kind": "conference",
+   "sub": "AI",
+   "topic": "Artificial Intelligence",
+   "rank": {
+    "ccf": "B",
+    "core": "B",
+    "thcpl": "B"
+   },
+   "dblp": "coling",
+   "url": "https://2027.coling-iccl.org/",
+   "timezone": "UTC-12",
+   "tz_known": true,
+   "deadlines": [
+    {
+     "type": "paper",
+     "iso": "2027-10-13T11:59:59Z",
+     "comment": ""
+    },
+    {
+     "type": "rebuttal",
+     "iso": "2027-12-01T11:59:59Z",
+     "comment": ""
+    },
+    {
+     "type": "paper",
+     "iso": "2027-12-24T11:59:59Z",
+     "comment": "Commitment deadline for long research papers reviewed by ARR"
+    },
+    {
+     "type": "notification",
+     "iso": "2028-02-11T11:59:59Z",
+     "comment": ""
+    }
+   ],
+   "date": "TBD",
+   "event_start": null,
+   "event_end": null,
+   "place": "TBD",
+   "city": "",
+   "country": "TBD",
+   "mode": "tbd",
+   "status": "estimated",
+   "estimated_from": 2027,
+   "accept_rates": [
+    {
+     "year": 2022,
+     "rate": 0.2805,
+     "accepted": 632,
+     "submitted": 2253
+    },
+    {
+     "year": 2024,
+     "rate": 0.4483,
+     "accepted": 1556,
+     "submitted": 3471
+    },
+    {
+     "year": 2025,
+     "rate": 0.2791,
+     "accepted": 760,
+     "submitted": 2723
+    }
+   ],
+   "source": "ccfddl",
+   "scope": "international",
+   "fees": null,
+   "keywords": [],
+   "publisher": null,
+   "checked": null
+  },
+  {
+   "id": "naacl28-est",
+   "acronym": "NAACL",
+   "full_name": "The Annual Conference of the North American Chapter of the Association for Computational Linguistics",
+   "year": 2028,
+   "kind": "conference",
+   "sub": "AI",
+   "topic": "Artificial Intelligence",
+   "rank": {
+    "ccf": "B",
+    "core": "A",
+    "thcpl": "B"
+   },
+   "dblp": "naacl",
+   "url": "https://2027.naacl.org/",
+   "timezone": "UTC-12",
+   "tz_known": true,
+   "deadlines": [
+    {
+     "type": "paper",
+     "iso": "2027-10-13T11:59:59Z",
+     "comment": "ARR Submission"
+    },
+    {
+     "type": "rebuttal",
+     "iso": "2027-12-01T11:59:59Z",
+     "comment": "ARR Submission"
+    },
+    {
+     "type": "paper",
+     "iso": "2027-12-24T11:59:59Z",
+     "comment": "NAACL commitment after ARR meta-reviews; reviewed papers only"
+    },
+    {
+     "type": "notification",
+     "iso": "2028-02-11T11:59:59Z",
+     "comment": "NAACL commitment after ARR meta-reviews; reviewed papers only"
+    }
+   ],
+   "date": "TBD",
+   "event_start": null,
+   "event_end": null,
+   "place": "TBD",
+   "city": "",
+   "country": "TBD",
+   "mode": "tbd",
+   "status": "estimated",
+   "estimated_from": 2027,
+   "accept_rates": [
+    {
+     "year": 2021,
+     "rate": 0.2654,
+     "accepted": 477,
+     "submitted": 1797
+    },
+    {
+     "year": 2024,
+     "rate": 0.2321,
+     "accepted": 565,
+     "submitted": 2434
     }
    ],
    "source": "ccfddl",
