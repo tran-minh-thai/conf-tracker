@@ -133,6 +133,22 @@ ISO_Z = re.compile(r"^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}:\d{2}Z$")
 DAY = re.compile(r"^\d{4}-\d{2}-\d{2}$")
 
 
+def drop_reversed_dates(editions) -> list[str]:
+    """Clear event dates that end before they start; return a label for each one.
+
+    For the outside sources only: a typo in one of their listings must not stop the
+    whole update. Which of the two dates is wrong is unknown, so neither is kept; the
+    source's own wording stays in "date". Curated entries stay strict (see validate).
+    """
+    dropped = []
+    for e in editions:
+        start, end = e.get("event_start"), e.get("event_end")
+        if start and end and end < start:
+            e["event_start"] = e["event_end"] = None
+            dropped.append(f"{e['source']} {e['acronym']} {e['year']}: {e['date']}")
+    return dropped
+
+
 def validate(payload: dict) -> list[str]:
     """Return a list of problems; empty means the payload is publishable."""
     problems = []

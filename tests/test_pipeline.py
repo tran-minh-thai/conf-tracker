@@ -155,9 +155,9 @@ def test_merge_wikicfp_dedup_inherit_and_replace():
     assert len(others) == 1 and others[0]["rank"]["ccf"] is None
 
 
-def wiki_row(event, name, deadline="Jan 20, 2027"):
+def wiki_row(event, name, deadline="Jan 20, 2027", date="Jun 1, 2027 - Jun 3, 2027"):
     row = {"event": event, "url": "http://www.wikicfp.com/x", "full_name": name,
-           "date": "Jun 1, 2027 - Jun 3, 2027", "place": "Hanoi, Vietnam", "deadline": deadline}
+           "date": date, "place": "Hanoi, Vietnam", "deadline": deadline}
     return wikicfp.row_to_edition(row, "machine learning", NOW)
 
 
@@ -210,6 +210,30 @@ def test_validator_catches_duplicate_ids_and_empty():
     p["conferences"].append(copy.deepcopy(p["conferences"][0]))
     assert any("duplicate id" in x for x in build.validate(p))
     assert build.validate({**payload(), "conferences": []})
+
+
+def test_reversed_dates_from_a_source_are_dropped_not_fatal():
+    good = wiki_row("NEWC 2027", "International Conference on Machine Learning Things")
+    bad = wiki_row("SPIE-CSITC 2027", "International Conference on Computer Science",
+                   date="Apr 28, 2027 - Apr 30, 2026")
+    one_day = wiki_row("ODAY 2027", "One Day Workshop", date="Jun 1, 2027 - Jun 1, 2027")
+    assert bad["event_end"] < bad["event_start"]
+    eds, _ = editions()
+    assert any("event_end before event_start" in p for p in problems_with(eds + [bad]))
+
+    dropped = build.drop_reversed_dates([good, bad, one_day])
+    assert dropped == ["wikicfp SPIE-CSITC 2027: Apr 28, 2027 - Apr 30, 2026"]
+    assert (bad["event_start"], bad["event_end"]) == (None, None)
+    assert bad["date"] == "Apr 28, 2027 - Apr 30, 2026"
+    assert (good["event_start"], good["event_end"]) == ("2027-06-01", "2027-06-03")
+    assert one_day["event_start"] == one_day["event_end"] == "2027-06-01"
+    assert problems_with(editions()[0] + [good, bad, one_day]) == []
+
+
+def problems_with(eds):
+    merged, _ = build.merge([e for e in eds if e["source"] != "wikicfp"],
+                            copy.deepcopy([e for e in eds if e["source"] == "wikicfp"]))
+    return build.validate(build.build_payload(merged, NOW, {}))
 
 
 def test_shrink_guard(tmp_path):

@@ -62,6 +62,9 @@ def main(argv=None) -> int:
     else:
         print("2. WikiCFP: skipped (--no-wikicfp)")
 
+    for label in build.drop_reversed_dates(ccf_eds + wiki_eds):
+        print(f"   [warn] event ends before it starts, dates dropped: {label}")
+
     curated_dir = args.out / "curated"
     try:
         cur_eds, cur_stats = curated.load_venues(curated_dir / "venues.yml", now)
