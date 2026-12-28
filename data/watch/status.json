@@ -4,7 +4,7 @@
   "pages": {
    "https://atc-conf.org/": {
     "last_changed": "2026-11-22T14:20:31+00:00",
-    "last_checked": "2026-12-21T08:14:56+00:00",
+    "last_checked": "2026-12-28T09:09:21+00:00",
     "signature": [
      200,
      "https://atc-conf.org/",
@@ -21,7 +21,7 @@
   "pages": {
    "https://fair.conf.vn/": {
     "last_changed": "2026-11-22T14:20:31+00:00",
-    "last_checked": "2026-12-21T08:14:56+00:00",
+    "last_checked": "2026-12-28T09:09:21+00:00",
     "signature": [
      200,
      "https://fair.conf.vn/",
@@ -38,7 +38,7 @@
   "pages": {
    "https://fjcai.vn/": {
     "last_changed": "2026-11-22T14:20:31+00:00",
-    "last_checked": "2026-12-21T08:14:56+00:00",
+    "last_checked": "2026-12-28T09:09:21+00:00",
     "signature": [
      200,
      "https://fjcai.vn/",
@@ -55,7 +55,7 @@
   "pages": {
    "https://icetai.neu.edu.vn/2026/important-dates": {
     "last_changed": "2026-11-22T14:20:31+00:00",
-    "last_checked": "2026-12-21T08:14:56+00:00",
+    "last_checked": "2026-12-28T09:09:21+00:00",
     "signature": [
      404,
      "https://icetai.neu.edu.vn/2026/important-dates",
@@ -67,7 +67,7 @@
    },
    "https://icetai.neu.edu.vn/2027/important-dates": {
     "last_changed": "2026-11-30T10:53:36+00:00",
-    "last_checked": "2026-12-21T08:14:56+00:00",
+    "last_checked": "2026-12-28T09:09:21+00:00",
     "signature": [
      200,
      "https://icetai.neu.edu.vn/2027/important-dates",
@@ -84,7 +84,7 @@
   "pages": {
    "https://www.iciit.org/": {
     "last_changed": "2026-12-21T08:14:56+00:00",
-    "last_checked": "2026-12-21T08:14:56+00:00",
+    "last_checked": "2026-12-28T09:09:21+00:00",
     "signature": [
      200,
      "https://www.iciit.org/",
@@ -101,7 +101,7 @@
   "pages": {
    "https://ismsi.org/": {
     "last_changed": "2026-11-30T10:53:36+00:00",
-    "last_checked": "2026-12-21T08:14:56+00:00",
+    "last_checked": "2026-12-28T09:09:21+00:00",
     "signature": [
      200,
      "https://ismsi.org/",
@@ -118,7 +118,7 @@
   "pages": {
    "https://mapr.uit.edu.vn/": {
     "last_changed": "2026-11-22T14:20:31+00:00",
-    "last_checked": "2026-12-21T08:14:56+00:00",
+    "last_checked": "2026-12-28T09:09:21+00:00",
     "signature": [
      200,
      "https://mapr.uit.edu.vn/",
@@ -135,7 +135,7 @@
   "pages": {
    "https://raids.eai-conferences.org/2026/": {
     "last_changed": "2026-11-22T14:20:31+00:00",
-    "last_checked": "2026-12-21T08:14:56+00:00",
+    "last_checked": "2026-12-28T09:09:21+00:00",
     "signature": [
      200,
      "https://raids.eai-conferences.org/2026/",
@@ -147,7 +147,7 @@
    },
    "https://raids.eai-conferences.org/2027/": {
     "last_changed": "2026-12-21T08:14:56+00:00",
-    "last_checked": "2026-12-21T08:14:56+00:00",
+    "last_checked": "2026-12-28T09:09:21+00:00",
     "signature": [
      200,
      "https://raids.eai-conferences.org/2027/",
@@ -164,7 +164,7 @@
   "pages": {
    "https://rev-ecit.vn/": {
     "last_changed": "2026-12-21T08:14:56+00:00",
-    "last_checked": "2026-12-21T08:14:56+00:00",
+    "last_checked": "2026-12-28T09:09:21+00:00",
     "signature": [
      200,
      "https://rev-ecit.vn/",
@@ -181,7 +181,7 @@
   "pages": {
    "https://rivf2026.org/": {
     "last_changed": "2026-12-21T08:14:56+00:00",
-    "last_checked": "2026-12-21T08:14:56+00:00",
+    "last_checked": "2026-12-28T09:09:21+00:00",
     "signature": [
      200,
      "https://rivf2026.org/",
@@ -193,7 +193,7 @@
    },
    "https://rivf2027.org/": {
     "last_changed": "2026-11-22T14:20:31+00:00",
-    "last_checked": "2026-12-21T08:14:56+00:00",
+    "last_checked": "2026-12-28T09:09:21+00:00",
     "signature": [
      null,
      null,
@@ -210,7 +210,7 @@
   "pages": {
    "https://soict.org/": {
     "last_changed": "2026-12-21T08:14:56+00:00",
-    "last_checked": "2026-12-21T08:14:56+00:00",
+    "last_checked": "2026-12-28T09:09:21+00:00",
     "signature": [
      200,
      "https://soict.org/",
@@ -227,7 +227,7 @@
   "pages": {
    "https://vnict.vn/": {
     "last_changed": "2026-11-22T14:20:31+00:00",
-    "last_checked": "2026-12-21T08:14:56+00:00",
+    "last_checked": "2026-12-28T09:09:21+00:00",
     "signature": [
      200,
      "https://vnict.vn/",
