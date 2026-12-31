@@ -1,20 +1,20 @@
 {
  "schema_version": 2,
- "last_updated": "2026-12-30T05:49:31+00:00",
- "total": 653,
+ "last_updated": "2026-12-31T05:51:12+00:00",
+ "total": 652,
  "counts": {
-  "total": 653,
+  "total": 652,
   "open_confirmed": 269,
-  "estimated": 277,
-  "ranked": 448,
-  "ccfddl": 483,
-  "wikicfp": 154
+  "estimated": 275,
+  "ranked": 449,
+  "ccfddl": 484,
+  "wikicfp": 152
  },
  "source_stats": {
   "ccfddl": {
    "series": 391,
-   "confirmed": 216,
-   "estimated": 267,
+   "confirmed": 219,
+   "estimated": 265,
    "unknown_tz": []
   },
   "wikicfp": {
@@ -29,10 +29,10 @@
    "estimated": 10
   },
   "merge": {
-   "wikicfp_dup": 95,
+   "wikicfp_dup": 97,
    "wikicfp_inherited": 0,
    "wikicfp_replaced_estimate": 0,
-   "wikicfp_added": 154,
+   "wikicfp_added": 152,
    "curated_added": 16,
    "curated_replaced_estimate": 0,
    "curated_skipped_confirmed": 0,
@@ -5500,6 +5500,52 @@
    "checked": null
   },
   {
+   "id": "ispa26",
+   "acronym": "ISPA",
+   "full_name": "IEEE International Symposium on Parallel and Distributed Processing with Applications",
+   "year": 2026,
+   "kind": "conference",
+   "sub": "DS",
+   "topic": "Computer Architecture & Systems",
+   "rank": {
+    "ccf": "C",
+    "core": "C",
+    "thcpl": null
+   },
+   "dblp": "ispa",
+   "url": "https://ieee-ai-for-science.org/2026/ispa/",
+   "timezone": "AoE",
+   "tz_known": true,
+   "deadlines": [
+    {
+     "type": "paper",
+     "iso": "2026-10-16T11:59:59Z",
+     "comment": ""
+    },
+    {
+     "type": "notification",
+     "iso": "2026-11-11T11:59:59Z",
+     "comment": ""
+    }
+   ],
+   "date": "December 27-31, 2026",
+   "event_start": "2026-12-27",
+   "event_end": "2026-12-31",
+   "place": "Kuala Lumpur, Malaysia",
+   "city": "Kuala Lumpur",
+   "country": "Malaysia",
+   "mode": "in-person",
+   "status": "confirmed",
+   "estimated_from": null,
+   "accept_rates": [],
+   "source": "ccfddl",
+   "scope": "international",
+   "fees": null,
+   "keywords": [],
+   "publisher": null,
+   "checked": null
+  },
+  {
    "id": "curated_revecit2026",
    "acronym": "REV-ECIT",
    "full_name": "National Conference on Electronics, Communications and Information Technology",
@@ -5927,6 +5973,59 @@
    "checked": null
   },
   {
+   "id": "iscas27",
+   "acronym": "ISCAS",
+   "full_name": "IEEE International Symposium on Circuits and Systems",
+   "year": 2027,
+   "kind": "conference",
+   "sub": "DS",
+   "topic": "Computer Architecture & Systems",
+   "rank": {
+    "ccf": "B",
+    "core": "C",
+    "thcpl": "B"
+   },
+   "dblp": "iscas",
+   "url": "https://2027.ieee-iscas.org/",
+   "timezone": "UTC-5",
+   "tz_known": true,
+   "deadlines": [
+    {
+     "type": "paper",
+     "iso": "2026-10-27T04:59:59Z",
+     "comment": ""
+    },
+    {
+     "type": "notification",
+     "iso": "2027-01-21T05:59:59Z",
+     "comment": ""
+    }
+   ],
+   "date": "June 6-9, 2027",
+   "event_start": "2027-06-06",
+   "event_end": "2027-06-09",
+   "place": "Bordeaux, France",
+   "city": "Bordeaux",
+   "country": "France",
+   "mode": "in-person",
+   "status": "confirmed",
+   "estimated_from": null,
+   "accept_rates": [
+    {
+     "year": 2026,
+     "rate": 0.5194,
+     "accepted": 869,
+     "submitted": 1673
+    }
+   ],
+   "source": "ccfddl",
+   "scope": "international",
+   "fees": null,
+   "keywords": [],
+   "publisher": null,
+   "checked": null
+  },
+  {
    "id": "recomb27",
    "acronym": "RECOMB",
    "full_name": "International Conference on Research inComputational Molecular Biology",
@@ -6145,72 +6244,6 @@
      "rate": 0.2679,
      "accepted": 135,
      "submitted": 504
-    }
-   ],
-   "source": "ccfddl",
-   "scope": "international",
-   "fees": null,
-   "keywords": [],
-   "publisher": null,
-   "checked": null
-  },
-  {
-   "id": "icc27",
-   "acronym": "ICC",
-   "full_name": "IEEE International Conference on Communications",
-   "year": 2027,
-   "kind": "conference",
-   "sub": "NW",
-   "topic": "Computer Networks",
-   "rank": {
-    "ccf": "C",
-    "core": null,
-    "thcpl": "B"
-   },
-   "dblp": "icc",
-   "url": "https://icc2027.ieee-icc.org",
-   "timezone": "UTC-7",
-   "tz_known": true,
-   "deadlines": [
-    {
-     "type": "paper",
-     "iso": "2026-10-31T06:59:59Z",
-     "comment": ""
-    }
-   ],
-   "date": "May 30 - June 3, 2027",
-   "event_start": "2027-05-30",
-   "event_end": "2027-06-03",
-   "place": "Washington, DC, USA",
-   "city": "Washington",
-   "country": "USA",
-   "mode": "in-person",
-   "status": "confirmed",
-   "estimated_from": null,
-   "accept_rates": [
-    {
-     "year": 2021,
-     "rate": 0.403,
-     "accepted": 758,
-     "submitted": 1881
-    },
-    {
-     "year": 2022,
-     "rate": 0.3804,
-     "accepted": 962,
-     "submitted": 2529
-    },
-    {
-     "year": 2023,
-     "rate": 0.3952,
-     "accepted": 1098,
-     "submitted": 2778
-    },
-    {
-     "year": 2024,
-     "rate": 0.3972,
-     "accepted": 939,
-     "submitted": 2364
     }
    ],
    "source": "ccfddl",
@@ -10521,9 +10554,9 @@
      "comment": ""
     }
    ],
-   "date": "Mar 19, 2027 - Mar 21, 2027",
-   "event_start": "2027-03-19",
-   "event_end": "2027-03-21",
+   "date": "Apr 24, 2027 - Apr 26, 2027",
+   "event_start": "2027-04-24",
+   "event_end": "2027-04-26",
    "place": "Chongqing, China",
    "city": "Chongqing",
    "country": "China",
@@ -10906,48 +10939,6 @@
    "city": "",
    "country": "TBD",
    "mode": "tbd",
-   "status": "confirmed",
-   "estimated_from": null,
-   "accept_rates": [],
-   "source": "wikicfp",
-   "wikicfp_category": "artificial intelligence",
-   "scope": "international",
-   "fees": null,
-   "keywords": [],
-   "publisher": null,
-   "checked": null
-  },
-  {
-   "id": "wikicfp_rpic2027",
-   "acronym": "RPIC",
-   "full_name": "2027 2nd International Conference on Robot Perception and Intelligent Control",
-   "year": 2027,
-   "kind": "conference",
-   "sub": "AI",
-   "topic": "Artificial Intelligence",
-   "rank": {
-    "ccf": null,
-    "core": null,
-    "thcpl": null
-   },
-   "dblp": null,
-   "url": "http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=204351&copyownerid=182680",
-   "timezone": "AoE",
-   "tz_known": false,
-   "deadlines": [
-    {
-     "type": "paper",
-     "iso": "2027-01-01T11:59:59Z",
-     "comment": ""
-    }
-   ],
-   "date": "Jan 22, 2027 - Jan 24, 2027",
-   "event_start": "2027-01-22",
-   "event_end": "2027-01-24",
-   "place": "Tokyo, Japan",
-   "city": "Tokyo",
-   "country": "Japan",
-   "mode": "in-person",
    "status": "confirmed",
    "estimated_from": null,
    "accept_rates": [],
@@ -12296,7 +12287,7 @@
    "estimated_from": null,
    "accept_rates": [],
    "source": "wikicfp",
-   "wikicfp_category": "machine learning",
+   "wikicfp_category": "artificial intelligence",
    "scope": "international",
    "fees": null,
    "keywords": [],
@@ -16958,48 +16949,6 @@
    "checked": null
   },
   {
-   "id": "wikicfp_icccm2027",
-   "acronym": "ICCCM",
-   "full_name": "2027 The 15th International Conference on Computer and Communications Management (ICCCM 2027)",
-   "year": 2027,
-   "kind": "conference",
-   "sub": "NW",
-   "topic": "Computer Networks",
-   "rank": {
-    "ccf": null,
-    "core": null,
-    "thcpl": null
-   },
-   "dblp": null,
-   "url": "http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=203169&copyownerid=13881",
-   "timezone": "AoE",
-   "tz_known": false,
-   "deadlines": [
-    {
-     "type": "paper",
-     "iso": "2027-01-16T11:59:59Z",
-     "comment": ""
-    }
-   ],
-   "date": "Jul 9, 2027 - Jul 11, 2027",
-   "event_start": "2027-07-09",
-   "event_end": "2027-07-11",
-   "place": "Tokyo, Japan",
-   "city": "Tokyo",
-   "country": "Japan",
-   "mode": "in-person",
-   "status": "confirmed",
-   "estimated_from": null,
-   "accept_rates": [],
-   "source": "wikicfp",
-   "wikicfp_category": "software engineering",
-   "scope": "international",
-   "fees": null,
-   "keywords": [],
-   "publisher": null,
-   "checked": null
-  },
-  {
    "id": "wikicfp_icccbda2027",
    "acronym": "IEEE ICCCBDA",
    "full_name": "IEEE--2027 the 12th International Conference on Cloud Computing and Big Data Analytics (ICCCBDA 2027)",
@@ -18107,6 +18056,57 @@
      "submitted": 220
     }
    ],
+   "source": "ccfddl",
+   "scope": "international",
+   "fees": null,
+   "keywords": [],
+   "publisher": null,
+   "checked": null
+  },
+  {
+   "id": "jcc2027",
+   "acronym": "JCC",
+   "full_name": "International Conference on JointCloud Computing",
+   "year": 2027,
+   "kind": "conference",
+   "sub": "DS",
+   "topic": "Computer Architecture & Systems",
+   "rank": {
+    "ccf": "C",
+    "core": null,
+    "thcpl": null
+   },
+   "dblp": "N",
+   "url": "https://ieee-cisose-congress.org/2027/jcc/",
+   "timezone": "AoE",
+   "tz_known": true,
+   "deadlines": [
+    {
+     "type": "abstract",
+     "iso": "2027-01-26T11:59:59Z",
+     "comment": "Regular research papers"
+    },
+    {
+     "type": "paper",
+     "iso": "2027-02-02T11:59:59Z",
+     "comment": "Regular research papers"
+    },
+    {
+     "type": "notification",
+     "iso": "2027-04-16T11:59:59Z",
+     "comment": "Regular research papers"
+    }
+   ],
+   "date": "June 8-11, 2027",
+   "event_start": "2027-06-08",
+   "event_end": "2027-06-11",
+   "place": "Oxford Brookes University, Oxford, UK",
+   "city": "Oxford",
+   "country": "UK",
+   "mode": "in-person",
+   "status": "confirmed",
+   "estimated_from": null,
+   "accept_rates": [],
    "source": "ccfddl",
    "scope": "international",
    "fees": null,
@@ -22326,6 +22326,76 @@
    "checked": null
   },
   {
+   "id": "itc2027",
+   "acronym": "ITC",
+   "full_name": "International Test Conference",
+   "year": 2027,
+   "kind": "conference",
+   "sub": "DS",
+   "topic": "Computer Architecture & Systems",
+   "rank": {
+    "ccf": "B",
+    "core": "A",
+    "thcpl": null
+   },
+   "dblp": "itc",
+   "url": "https://www.itctestweek.org/",
+   "timezone": "AoE",
+   "tz_known": true,
+   "deadlines": [
+    {
+     "type": "abstract",
+     "iso": "2027-03-06T11:59:59Z",
+     "comment": ""
+    },
+    {
+     "type": "paper",
+     "iso": "2027-04-10T11:59:59Z",
+     "comment": ""
+    },
+    {
+     "type": "notification",
+     "iso": "2027-06-02T11:59:59Z",
+     "comment": ""
+    }
+   ],
+   "date": "October 10-15, 2027",
+   "event_start": "2027-10-10",
+   "event_end": "2027-10-15",
+   "place": "Grand Hyatt San Antonio Riverwalk, TX, USA",
+   "city": "Grand Hyatt San Antonio Riverwalk",
+   "country": "USA",
+   "mode": "in-person",
+   "status": "confirmed",
+   "estimated_from": null,
+   "accept_rates": [
+    {
+     "year": 2023,
+     "rate": 0.1852,
+     "accepted": 30,
+     "submitted": 162
+    },
+    {
+     "year": 2024,
+     "rate": 0.2323,
+     "accepted": 36,
+     "submitted": 155
+    },
+    {
+     "year": 2025,
+     "rate": 0.2439,
+     "accepted": 40,
+     "submitted": 164
+    }
+   ],
+   "source": "ccfddl",
+   "scope": "international",
+   "fees": null,
+   "keywords": [],
+   "publisher": null,
+   "checked": null
+  },
+  {
    "id": "europar27-est",
    "acronym": "Euro-Par",
    "full_name": "European Conference on Parallel and Distributed Computing",
@@ -23448,71 +23518,6 @@
      "rate": 0.4235,
      "accepted": 36,
      "submitted": 85
-    }
-   ],
-   "source": "ccfddl",
-   "scope": "international",
-   "fees": null,
-   "keywords": [],
-   "publisher": null,
-   "checked": null
-  },
-  {
-   "id": "itc27-est",
-   "acronym": "ITC",
-   "full_name": "International Test Conference",
-   "year": 2027,
-   "kind": "conference",
-   "sub": "DS",
-   "topic": "Computer Architecture & Systems",
-   "rank": {
-    "ccf": "B",
-    "core": "A",
-    "thcpl": null
-   },
-   "dblp": "itc",
-   "url": "https://www.itctestweek.org/",
-   "timezone": "AoE",
-   "tz_known": true,
-   "deadlines": [
-    {
-     "type": "abstract",
-     "iso": "2027-03-21T11:59:59Z",
-     "comment": ""
-    },
-    {
-     "type": "paper",
-     "iso": "2027-04-25T11:59:59Z",
-     "comment": ""
-    }
-   ],
-   "date": "TBD",
-   "event_start": null,
-   "event_end": null,
-   "place": "TBD",
-   "city": "",
-   "country": "TBD",
-   "mode": "tbd",
-   "status": "estimated",
-   "estimated_from": 2026,
-   "accept_rates": [
-    {
-     "year": 2023,
-     "rate": 0.1852,
-     "accepted": 30,
-     "submitted": 162
-    },
-    {
-     "year": 2024,
-     "rate": 0.2323,
-     "accepted": 36,
-     "submitted": 155
-    },
-    {
-     "year": 2025,
-     "rate": 0.2439,
-     "accepted": 40,
-     "submitted": 164
     }
    ],
    "source": "ccfddl",
@@ -25662,52 +25667,6 @@
    "checked": null
   },
   {
-   "id": "jcc27-est",
-   "acronym": "JCC",
-   "full_name": "International Conference on JointCloud Computing",
-   "year": 2027,
-   "kind": "conference",
-   "sub": "DS",
-   "topic": "Computer Architecture & Systems",
-   "rank": {
-    "ccf": "C",
-    "core": null,
-    "thcpl": null
-   },
-   "dblp": "N",
-   "url": "https://jointcloud.cloud",
-   "timezone": "AoE",
-   "tz_known": true,
-   "deadlines": [
-    {
-     "type": "abstract",
-     "iso": "2027-04-11T11:59:59Z",
-     "comment": ""
-    },
-    {
-     "type": "paper",
-     "iso": "2027-04-16T11:59:59Z",
-     "comment": ""
-    }
-   ],
-   "date": "TBD",
-   "event_start": null,
-   "event_end": null,
-   "place": "TBD",
-   "city": "",
-   "country": "TBD",
-   "mode": "tbd",
-   "status": "estimated",
-   "estimated_from": 2026,
-   "accept_rates": [],
-   "source": "ccfddl",
-   "scope": "international",
-   "fees": null,
-   "keywords": [],
-   "publisher": null,
-   "checked": null
-  },
-  {
    "id": "sdm27-est",
    "acronym": "SDM",
    "full_name": "SIAM International Conference on Data Mining",
@@ -26762,7 +26721,7 @@
     "thcpl": "B"
    },
    "dblp": "icpp",
-   "url": "https://icpp2026.github.io/",
+   "url": "https://icpp2027.github.io/",
    "timezone": "AoE",
    "tz_known": true,
    "deadlines": [
@@ -26777,13 +26736,13 @@
      "comment": ""
     }
    ],
-   "date": "TBD",
-   "event_start": null,
-   "event_end": null,
-   "place": "TBD",
-   "city": "",
-   "country": "TBD",
-   "mode": "tbd",
+   "date": "September 13-17, 2027",
+   "event_start": "2027-09-13",
+   "event_end": "2027-09-17",
+   "place": "Sapporo, Japan",
+   "city": "Sapporo",
+   "country": "Japan",
+   "mode": "in-person",
    "status": "estimated",
    "estimated_from": 2026,
    "accept_rates": [],
@@ -37233,47 +37192,6 @@
    "checked": null
   },
   {
-   "id": "ispa27-est",
-   "acronym": "ISPA",
-   "full_name": "IEEE International Symposium on Parallel and Distributed Processing with Applications",
-   "year": 2027,
-   "kind": "conference",
-   "sub": "DS",
-   "topic": "Computer Architecture & Systems",
-   "rank": {
-    "ccf": "C",
-    "core": "C",
-    "thcpl": null
-   },
-   "dblp": "ispa",
-   "url": "https://ieee-ai-for-science.org/2026/ispa/",
-   "timezone": "AoE",
-   "tz_known": true,
-   "deadlines": [
-    {
-     "type": "paper",
-     "iso": "2027-10-01T11:59:59Z",
-     "comment": ""
-    }
-   ],
-   "date": "TBD",
-   "event_start": null,
-   "event_end": null,
-   "place": "TBD",
-   "city": "",
-   "country": "TBD",
-   "mode": "tbd",
-   "status": "estimated",
-   "estimated_from": 2026,
-   "accept_rates": [],
-   "source": "ccfddl",
-   "scope": "international",
-   "fees": null,
-   "keywords": [],
-   "publisher": null,
-   "checked": null
-  },
-  {
    "id": "aamas28-est",
    "acronym": "AAMAS",
    "full_name": "International Conference on Autonomous Agents and Multiagent Systems",
@@ -37952,6 +37870,52 @@
    "checked": null
   },
   {
+   "id": "ispa27-est",
+   "acronym": "ISPA",
+   "full_name": "IEEE International Symposium on Parallel and Distributed Processing with Applications",
+   "year": 2027,
+   "kind": "conference",
+   "sub": "DS",
+   "topic": "Computer Architecture & Systems",
+   "rank": {
+    "ccf": "C",
+    "core": "C",
+    "thcpl": null
+   },
+   "dblp": "ispa",
+   "url": "https://ieee-ai-for-science.org/2026/ispa/",
+   "timezone": "AoE",
+   "tz_known": true,
+   "deadlines": [
+    {
+     "type": "paper",
+     "iso": "2027-10-16T11:59:59Z",
+     "comment": ""
+    },
+    {
+     "type": "notification",
+     "iso": "2027-11-11T11:59:59Z",
+     "comment": ""
+    }
+   ],
+   "date": "TBD",
+   "event_start": null,
+   "event_end": null,
+   "place": "TBD",
+   "city": "",
+   "country": "TBD",
+   "mode": "tbd",
+   "status": "estimated",
+   "estimated_from": 2026,
+   "accept_rates": [],
+   "source": "ccfddl",
+   "scope": "international",
+   "fees": null,
+   "keywords": [],
+   "publisher": null,
+   "checked": null
+  },
+  {
    "id": "curated_revecit2027-est",
    "acronym": "REV-ECIT",
    "full_name": "National Conference on Electronics, Communications and Information Technology",
@@ -38537,6 +38501,11 @@
     {
      "type": "paper",
      "iso": "2027-10-27T04:59:59Z",
+     "comment": ""
+    },
+    {
+     "type": "notification",
+     "iso": "2028-01-21T05:59:59Z",
      "comment": ""
     }
    ],
