@@ -1,20 +1,20 @@
 {
  "schema_version": 2,
- "last_updated": "2026-12-31T05:51:12+00:00",
- "total": 652,
+ "last_updated": "2027-01-01T06:14:35+00:00",
+ "total": 647,
  "counts": {
-  "total": 652,
+  "total": 647,
   "open_confirmed": 269,
-  "estimated": 275,
+  "estimated": 270,
   "ranked": 449,
   "ccfddl": 484,
-  "wikicfp": 152
+  "wikicfp": 147
  },
  "source_stats": {
   "ccfddl": {
    "series": 391,
-   "confirmed": 219,
-   "estimated": 265,
+   "confirmed": 224,
+   "estimated": 260,
    "unknown_tz": []
   },
   "wikicfp": {
@@ -29,10 +29,10 @@
    "estimated": 10
   },
   "merge": {
-   "wikicfp_dup": 97,
+   "wikicfp_dup": 102,
    "wikicfp_inherited": 0,
    "wikicfp_replaced_estimate": 0,
-   "wikicfp_added": 152,
+   "wikicfp_added": 147,
    "curated_added": 16,
    "curated_replaced_estimate": 0,
    "curated_skipped_confirmed": 0,
@@ -145,7 +145,8 @@
   "Vietnam": "VN"
  },
  "countries_without_code": [
-  "Washington DC"
+  "Washington DC",
+  "Wuxi. China"
  ],
  "conferences": [
   {
@@ -1037,6 +1038,11 @@
      "type": "paper",
      "iso": "2027-01-16T11:59:59Z",
      "comment": "3rd Full-paper Deadline"
+    },
+    {
+     "type": "notification",
+     "iso": "2027-03-16T11:59:59Z",
+     "comment": "3rd Full-paper Deadline"
     }
    ],
    "date": "TBD",
@@ -1920,13 +1926,18 @@
     },
     {
      "type": "paper",
-     "iso": "2027-01-16T11:59:59Z",
-     "comment": "Schedule for TCHES Volume 2027/3"
+     "iso": "2027-02-16T11:59:59Z",
+     "comment": "Schedule for TCHES Volume 2027/3 (final regular issue; Issue 4 submission cancelled; other dates tentative)"
     },
     {
-     "type": "paper",
-     "iso": "2027-04-16T11:59:59Z",
-     "comment": "Schedule for TCHES Volume 2027/4"
+     "type": "rebuttal",
+     "iso": "2027-04-25T11:59:59Z",
+     "comment": "Schedule for TCHES Volume 2027/3 (final regular issue; Issue 4 submission cancelled; other dates tentative)"
+    },
+    {
+     "type": "notification",
+     "iso": "2027-05-16T11:59:59Z",
+     "comment": "Schedule for TCHES Volume 2027/3 (final regular issue; Issue 4 submission cancelled; other dates tentative)"
     }
    ],
    "date": "September 6 - 9, 2027",
@@ -8940,6 +8951,87 @@
    ]
   },
   {
+   "id": "wisec27",
+   "acronym": "WiSec",
+   "full_name": "ACM Conference on Security and Privacy in Wireless and Mobile Networks",
+   "year": 2027,
+   "kind": "conference",
+   "sub": "SC",
+   "topic": "Security & Privacy",
+   "rank": {
+    "ccf": "C",
+    "core": "B",
+    "thcpl": "B"
+   },
+   "dblp": "wisec",
+   "url": "https://ntu-dtc.github.io/wisec2027/",
+   "timezone": "AoE",
+   "tz_known": true,
+   "deadlines": [
+    {
+     "type": "paper",
+     "iso": "2026-12-01T11:59:59Z",
+     "comment": "Round 1"
+    },
+    {
+     "type": "notification",
+     "iso": "2027-01-12T11:59:59Z",
+     "comment": "Round 1"
+    },
+    {
+     "type": "paper",
+     "iso": "2027-02-16T11:59:59Z",
+     "comment": "Round 2"
+    },
+    {
+     "type": "notification",
+     "iso": "2027-04-13T11:59:59Z",
+     "comment": "Round 2"
+    }
+   ],
+   "date": "June 29 - July 2, 2027",
+   "event_start": "2027-06-29",
+   "event_end": "2027-07-02",
+   "place": "Singapore",
+   "city": "Singapore",
+   "country": "Singapore",
+   "mode": "in-person",
+   "status": "confirmed",
+   "estimated_from": null,
+   "accept_rates": [
+    {
+     "year": 2021,
+     "rate": 0.281,
+     "accepted": 34,
+     "submitted": 121
+    },
+    {
+     "year": 2024,
+     "rate": 0.2014,
+     "accepted": 29,
+     "submitted": 144
+    },
+    {
+     "year": 2025,
+     "rate": 0.2276,
+     "accepted": 28,
+     "submitted": 123
+    },
+    {
+     "year": 2026,
+     "rate": 0.1901,
+     "accepted": 23,
+     "submitted": 121
+    }
+   ],
+   "source": "ccfddl",
+   "scope": "international",
+   "fees": null,
+   "keywords": [],
+   "publisher": null,
+   "checked": null
+  },
+  {
    "id": "osdi2027",
    "acronym": "OSDI",
    "full_name": "USENIX Symposium on Operating Systems Design and Implementation",
@@ -10279,384 +10371,6 @@
    "checked": null
   },
   {
-   "id": "wikicfp_cata2027",
-   "acronym": "CATA",
-   "full_name": "ISCA 42nd International Conference on Computers and Their Applications",
-   "year": 2027,
-   "kind": "conference",
-   "sub": "MX",
-   "topic": "Interdisciplinary / Emerging",
-   "rank": {
-    "ccf": null,
-    "core": null,
-    "thcpl": null
-   },
-   "dblp": null,
-   "url": "http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=204229&copyownerid=66802",
-   "timezone": "AoE",
-   "tz_known": false,
-   "deadlines": [
-    {
-     "type": "paper",
-     "iso": "2026-12-31T11:59:59Z",
-     "comment": ""
-    }
-   ],
-   "date": "Mar 22, 2027 - Mar 23, 2027",
-   "event_start": "2027-03-22",
-   "event_end": "2027-03-23",
-   "place": "New Orleans, Louisiana, USA",
-   "city": "New Orleans",
-   "country": "USA",
-   "mode": "in-person",
-   "status": "confirmed",
-   "estimated_from": null,
-   "accept_rates": [],
-   "source": "wikicfp",
-   "wikicfp_category": "artificial intelligence",
-   "scope": "international",
-   "fees": null,
-   "keywords": [],
-   "publisher": null,
-   "checked": null
-  },
-  {
-   "id": "wikicfp_icccs2027",
-   "acronym": "ICCCS",
-   "full_name": "IEEE--2027 12th International Conference on Computer and Communication Systems (ICCCS 2027)",
-   "year": 2027,
-   "kind": "conference",
-   "sub": "NW",
-   "topic": "Computer Networks",
-   "rank": {
-    "ccf": null,
-    "core": null,
-    "thcpl": null
-   },
-   "dblp": null,
-   "url": "http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=195317&copyownerid=13881",
-   "timezone": "AoE",
-   "tz_known": false,
-   "deadlines": [
-    {
-     "type": "paper",
-     "iso": "2026-12-31T11:59:59Z",
-     "comment": ""
-    }
-   ],
-   "date": "Apr 16, 2027 - Apr 19, 2027",
-   "event_start": "2027-04-16",
-   "event_end": "2027-04-19",
-   "place": "Shenzhen, China",
-   "city": "Shenzhen",
-   "country": "China",
-   "mode": "in-person",
-   "status": "confirmed",
-   "estimated_from": null,
-   "accept_rates": [],
-   "source": "wikicfp",
-   "wikicfp_category": "software engineering",
-   "scope": "international",
-   "fees": null,
-   "keywords": [],
-   "publisher": null,
-   "checked": null
-  },
-  {
-   "id": "wikicfp_iciea2027",
-   "acronym": "ICIEA",
-   "full_name": "Springer--2027 14th International Conference on Industrial Engineering and Applications (ICIEA 2027)",
-   "year": 2027,
-   "kind": "conference",
-   "sub": "MX",
-   "topic": "Interdisciplinary / Emerging",
-   "rank": {
-    "ccf": null,
-    "core": null,
-    "thcpl": null
-   },
-   "dblp": null,
-   "url": "http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=200162&copyownerid=13881",
-   "timezone": "AoE",
-   "tz_known": false,
-   "deadlines": [
-    {
-     "type": "paper",
-     "iso": "2026-12-31T11:59:59Z",
-     "comment": ""
-    }
-   ],
-   "date": "Apr 18, 2027 - Apr 21, 2027",
-   "event_start": "2027-04-18",
-   "event_end": "2027-04-21",
-   "place": "Bangkok, Thailand",
-   "city": "Bangkok",
-   "country": "Thailand",
-   "mode": "in-person",
-   "status": "confirmed",
-   "estimated_from": null,
-   "accept_rates": [],
-   "source": "wikicfp",
-   "wikicfp_category": "artificial intelligence",
-   "scope": "international",
-   "fees": null,
-   "keywords": [],
-   "publisher": null,
-   "checked": null
-  },
-  {
-   "id": "wikicfp_ieai2027",
-   "acronym": "IEAI",
-   "full_name": "2027 The 8th International Conference on Industrial Engineering and Artificial Intelligence (IEAI 2027)",
-   "year": 2027,
-   "kind": "conference",
-   "sub": "AI",
-   "topic": "Artificial Intelligence",
-   "rank": {
-    "ccf": null,
-    "core": null,
-    "thcpl": null
-   },
-   "dblp": null,
-   "url": "http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=203179&copyownerid=13881",
-   "timezone": "AoE",
-   "tz_known": false,
-   "deadlines": [
-    {
-     "type": "paper",
-     "iso": "2026-12-31T11:59:59Z",
-     "comment": ""
-    }
-   ],
-   "date": "Apr 28, 2027 - Apr 30, 2027",
-   "event_start": "2027-04-28",
-   "event_end": "2027-04-30",
-   "place": "Chiang Mai, Thailand",
-   "city": "Chiang Mai",
-   "country": "Thailand",
-   "mode": "in-person",
-   "status": "confirmed",
-   "estimated_from": null,
-   "accept_rates": [],
-   "source": "wikicfp",
-   "wikicfp_category": "artificial intelligence",
-   "scope": "international",
-   "fees": null,
-   "keywords": [],
-   "publisher": null,
-   "checked": null
-  },
-  {
-   "id": "wikicfp_aaiee2027",
-   "acronym": "IEEE AAIEE",
-   "full_name": "2027 IEEE 3rd International Symposium on the Application of Artificial Intelligence in Electrical Engineering (AAIEE 2027)",
-   "year": 2027,
-   "kind": "conference",
-   "sub": "AI",
-   "topic": "Artificial Intelligence",
-   "rank": {
-    "ccf": null,
-    "core": null,
-    "thcpl": null
-   },
-   "dblp": null,
-   "url": "http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=203675&copyownerid=13881",
-   "timezone": "AoE",
-   "tz_known": false,
-   "deadlines": [
-    {
-     "type": "paper",
-     "iso": "2026-12-31T11:59:59Z",
-     "comment": ""
-    }
-   ],
-   "date": "Apr 23, 2027 - Apr 26, 2027",
-   "event_start": "2027-04-23",
-   "event_end": "2027-04-26",
-   "place": "Guangzhou, China",
-   "city": "Guangzhou",
-   "country": "China",
-   "mode": "in-person",
-   "status": "confirmed",
-   "estimated_from": null,
-   "accept_rates": [],
-   "source": "wikicfp",
-   "wikicfp_category": "artificial intelligence",
-   "scope": "international",
-   "fees": null,
-   "keywords": [],
-   "publisher": null,
-   "checked": null
-  },
-  {
-   "id": "wikicfp_iscbi2027",
-   "acronym": "IEEE ISCBI",
-   "full_name": "IEEE--2027 9th International Symposium on Computational and Business Intelligence (ISCBI 2027)",
-   "year": 2027,
-   "kind": "conference",
-   "sub": "AI",
-   "topic": "Artificial Intelligence",
-   "rank": {
-    "ccf": null,
-    "core": null,
-    "thcpl": null
-   },
-   "dblp": null,
-   "url": "http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=195294&copyownerid=13881",
-   "timezone": "AoE",
-   "tz_known": false,
-   "deadlines": [
-    {
-     "type": "paper",
-     "iso": "2026-12-31T11:59:59Z",
-     "comment": ""
-    }
-   ],
-   "date": "Feb 26, 2027 - Feb 28, 2027",
-   "event_start": "2027-02-26",
-   "event_end": "2027-02-28",
-   "place": "Macau, China",
-   "city": "Macau",
-   "country": "China",
-   "mode": "in-person",
-   "status": "confirmed",
-   "estimated_from": null,
-   "accept_rates": [],
-   "source": "wikicfp",
-   "wikicfp_category": "artificial intelligence",
-   "scope": "international",
-   "fees": null,
-   "keywords": [],
-   "publisher": null,
-   "checked": null
-  },
-  {
-   "id": "wikicfp_mlcc2027",
-   "acronym": "IEEE MLCC",
-   "full_name": "IEEE--2027 International Conference on Machine Learning and Cognitive Computing (MLCC 2027)",
-   "year": 2027,
-   "kind": "conference",
-   "sub": "AI",
-   "topic": "Artificial Intelligence",
-   "rank": {
-    "ccf": null,
-    "core": null,
-    "thcpl": null
-   },
-   "dblp": null,
-   "url": "http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=195434&copyownerid=13881",
-   "timezone": "AoE",
-   "tz_known": false,
-   "deadlines": [
-    {
-     "type": "paper",
-     "iso": "2026-12-31T11:59:59Z",
-     "comment": ""
-    }
-   ],
-   "date": "Apr 24, 2027 - Apr 26, 2027",
-   "event_start": "2027-04-24",
-   "event_end": "2027-04-26",
-   "place": "Chongqing, China",
-   "city": "Chongqing",
-   "country": "China",
-   "mode": "in-person",
-   "status": "confirmed",
-   "estimated_from": null,
-   "accept_rates": [],
-   "source": "wikicfp",
-   "wikicfp_category": "artificial intelligence",
-   "scope": "international",
-   "fees": null,
-   "keywords": [],
-   "publisher": null,
-   "checked": null
-  },
-  {
-   "id": "wikicfp_msie2027",
-   "acronym": "MSIE",
-   "full_name": "2027 9th International Conference on Management Science and Industrial Engineering (MSIE 2027)",
-   "year": 2027,
-   "kind": "conference",
-   "sub": "OT",
-   "topic": "Outside Computing",
-   "rank": {
-    "ccf": null,
-    "core": null,
-    "thcpl": null
-   },
-   "dblp": null,
-   "url": "http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=203181&copyownerid=13881",
-   "timezone": "AoE",
-   "tz_known": false,
-   "deadlines": [
-    {
-     "type": "paper",
-     "iso": "2026-12-31T11:59:59Z",
-     "comment": ""
-    }
-   ],
-   "date": "Apr 28, 2027 - Apr 30, 2027",
-   "event_start": "2027-04-28",
-   "event_end": "2027-04-30",
-   "place": "Chiang Mai, Thailand",
-   "city": "Chiang Mai",
-   "country": "Thailand",
-   "mode": "in-person",
-   "status": "confirmed",
-   "estimated_from": null,
-   "accept_rates": [],
-   "source": "wikicfp",
-   "wikicfp_category": "artificial intelligence",
-   "scope": "international",
-   "fees": null,
-   "keywords": [],
-   "publisher": null,
-   "checked": null
-  },
-  {
-   "id": "wikicfp_icict2027",
-   "acronym": "Springer ICICT",
-   "full_name": "Springer--2027 The 10th International Conference on Information and Computer Technologies (ICICT 2027)",
-   "year": 2027,
-   "kind": "conference",
-   "sub": "MX",
-   "topic": "Interdisciplinary / Emerging",
-   "rank": {
-    "ccf": null,
-    "core": null,
-    "thcpl": null
-   },
-   "dblp": null,
-   "url": "http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=194960&copyownerid=13881",
-   "timezone": "AoE",
-   "tz_known": false,
-   "deadlines": [
-    {
-     "type": "paper",
-     "iso": "2026-12-31T11:59:59Z",
-     "comment": ""
-    }
-   ],
-   "date": "Mar 10, 2027 - Mar 12, 2027",
-   "event_start": "2027-03-10",
-   "event_end": "2027-03-12",
-   "place": "Hawaii-Honolulu, USA",
-   "city": "Hawaii-Honolulu",
-   "country": "USA",
-   "mode": "in-person",
-   "status": "confirmed",
-   "estimated_from": null,
-   "accept_rates": [],
-   "source": "wikicfp",
-   "wikicfp_category": "artificial intelligence",
-   "scope": "international",
-   "fees": null,
-   "keywords": [],
-   "publisher": null,
-   "checked": null
-  },
-  {
    "id": "wikicfp_caice2027",
    "acronym": "CAICE",
    "full_name": "2027 6th International Conference on Computer, Artificial Intelligence and Control Engineering",
@@ -11489,7 +11203,7 @@
    "estimated_from": null,
    "accept_rates": [],
    "source": "wikicfp",
-   "wikicfp_category": "machine learning",
+   "wikicfp_category": "artificial intelligence",
    "scope": "international",
    "fees": null,
    "keywords": [],
@@ -12245,7 +11959,7 @@
    "estimated_from": null,
    "accept_rates": [],
    "source": "wikicfp",
-   "wikicfp_category": "machine learning",
+   "wikicfp_category": "artificial intelligence",
    "scope": "international",
    "fees": null,
    "keywords": [],
@@ -12581,7 +12295,7 @@
    "estimated_from": null,
    "accept_rates": [],
    "source": "wikicfp",
-   "wikicfp_category": "machine learning",
+   "wikicfp_category": "software engineering",
    "scope": "international",
    "fees": null,
    "keywords": [],
@@ -13303,6 +13017,48 @@
    "checked": null
   },
   {
+   "id": "wikicfp_ijcseit2027",
+   "acronym": "IJCSEIT",
+   "full_name": "International Journal of Computer Science, Engineering and Information Technology",
+   "year": 2027,
+   "kind": "journal",
+   "sub": "MX",
+   "topic": "Interdisciplinary / Emerging",
+   "rank": {
+    "ccf": null,
+    "core": null,
+    "thcpl": null
+   },
+   "dblp": null,
+   "url": "http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=203478&copyownerid=33993",
+   "timezone": "AoE",
+   "tz_known": false,
+   "deadlines": [
+    {
+     "type": "paper",
+     "iso": "2027-01-04T11:59:59Z",
+     "comment": ""
+    }
+   ],
+   "date": "N/A",
+   "event_start": null,
+   "event_end": null,
+   "place": "N/A",
+   "city": "",
+   "country": "TBD",
+   "mode": "tbd",
+   "status": "confirmed",
+   "estimated_from": null,
+   "accept_rates": [],
+   "source": "wikicfp",
+   "wikicfp_category": "machine learning",
+   "scope": "international",
+   "fees": null,
+   "keywords": [],
+   "publisher": null,
+   "checked": null
+  },
+  {
    "id": "wikicfp_ijcses2027",
    "acronym": "IJCSES",
    "full_name": "International Journal of Computer Science and Engineering Survey",
@@ -13547,7 +13303,7 @@
    "estimated_from": null,
    "accept_rates": [],
    "source": "wikicfp",
-   "wikicfp_category": "security",
+   "wikicfp_category": "artificial intelligence",
    "scope": "international",
    "fees": null,
    "keywords": [],
@@ -13841,7 +13597,7 @@
    "estimated_from": null,
    "accept_rates": [],
    "source": "wikicfp",
-   "wikicfp_category": "machine learning",
+   "wikicfp_category": "artificial intelligence",
    "scope": "international",
    "fees": null,
    "keywords": [],
@@ -16949,6 +16705,48 @@
    "checked": null
   },
   {
+   "id": "wikicfp_icmlc2027",
+   "acronym": "ICMLC--EI",
+   "full_name": "2027 19th International Conference on Machine Learning and Computing (ICMLC 2027)",
+   "year": 2027,
+   "kind": "conference",
+   "sub": "AI",
+   "topic": "Artificial Intelligence",
+   "rank": {
+    "ccf": null,
+    "core": null,
+    "thcpl": null
+   },
+   "dblp": null,
+   "url": "http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=195415&copyownerid=13881",
+   "timezone": "AoE",
+   "tz_known": false,
+   "deadlines": [
+    {
+     "type": "paper",
+     "iso": "2027-01-16T11:59:59Z",
+     "comment": ""
+    }
+   ],
+   "date": "Feb 26, 2027 - Mar 1, 2027",
+   "event_start": "2027-02-26",
+   "event_end": "2027-03-01",
+   "place": "Shenzhen, China",
+   "city": "Shenzhen",
+   "country": "China",
+   "mode": "in-person",
+   "status": "confirmed",
+   "estimated_from": null,
+   "accept_rates": [],
+   "source": "wikicfp",
+   "wikicfp_category": "software engineering",
+   "scope": "international",
+   "fees": null,
+   "keywords": [],
+   "publisher": null,
+   "checked": null
+  },
+  {
    "id": "wikicfp_icccbda2027",
    "acronym": "IEEE ICCCBDA",
    "full_name": "IEEE--2027 the 12th International Conference on Cloud Computing and Big Data Analytics (ICCCBDA 2027)",
@@ -16984,6 +16782,48 @@
    "accept_rates": [],
    "source": "wikicfp",
    "wikicfp_category": "data mining",
+   "scope": "international",
+   "fees": null,
+   "keywords": [],
+   "publisher": null,
+   "checked": null
+  },
+  {
+   "id": "wikicfp_isai2027",
+   "acronym": "ISAI--EI",
+   "full_name": "2027 the 7th International Symposium on AI (ISAI 2027)",
+   "year": 2027,
+   "kind": "conference",
+   "sub": "AI",
+   "topic": "Artificial Intelligence",
+   "rank": {
+    "ccf": null,
+    "core": null,
+    "thcpl": null
+   },
+   "dblp": null,
+   "url": "http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=202632&copyownerid=13881",
+   "timezone": "AoE",
+   "tz_known": false,
+   "deadlines": [
+    {
+     "type": "paper",
+     "iso": "2027-01-16T11:59:59Z",
+     "comment": ""
+    }
+   ],
+   "date": "Apr 23, 2027 - Apr 25, 2027",
+   "event_start": "2027-04-23",
+   "event_end": "2027-04-25",
+   "place": "Chengdu, China",
+   "city": "Chengdu",
+   "country": "China",
+   "mode": "in-person",
+   "status": "confirmed",
+   "estimated_from": null,
+   "accept_rates": [],
+   "source": "wikicfp",
+   "wikicfp_category": "software engineering",
    "scope": "international",
    "fees": null,
    "keywords": [],
@@ -17101,6 +16941,48 @@
     }
    ],
    "source": "ccfddl",
+   "scope": "international",
+   "fees": null,
+   "keywords": [],
+   "publisher": null,
+   "checked": null
+  },
+  {
+   "id": "wikicfp_skima2027",
+   "acronym": "SKIMA",
+   "full_name": "17th International Conference on Software, Knowledge, Information Management and Applications",
+   "year": 2027,
+   "kind": "conference",
+   "sub": "SE",
+   "topic": "Software Engineering",
+   "rank": {
+    "ccf": null,
+    "core": null,
+    "thcpl": null
+   },
+   "dblp": null,
+   "url": "http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=195459&copyownerid=51048",
+   "timezone": "AoE",
+   "tz_known": false,
+   "deadlines": [
+    {
+     "type": "paper",
+     "iso": "2027-01-16T11:59:59Z",
+     "comment": ""
+    }
+   ],
+   "date": "May 26, 2027 - May 28, 2027",
+   "event_start": "2027-05-26",
+   "event_end": "2027-05-28",
+   "place": "Wuxi. China",
+   "city": "",
+   "country": "Wuxi. China",
+   "mode": "in-person",
+   "status": "confirmed",
+   "estimated_from": null,
+   "accept_rates": [],
+   "source": "wikicfp",
+   "wikicfp_category": "software engineering",
    "scope": "international",
    "fees": null,
    "keywords": [],
@@ -19082,6 +18964,59 @@
    "checked": null
   },
   {
+   "id": "podc27",
+   "acronym": "PODC",
+   "full_name": "ACM Symposium on Principles of Distributed Computing",
+   "year": 2027,
+   "kind": "conference",
+   "sub": "DS",
+   "topic": "Computer Architecture & Systems",
+   "rank": {
+    "ccf": "B",
+    "core": "A*",
+    "thcpl": "B"
+   },
+   "dblp": "podc",
+   "url": "https://www.podc.org/podc2027/",
+   "timezone": "AoE",
+   "tz_known": true,
+   "deadlines": [
+    {
+     "type": "abstract",
+     "iso": "2027-02-03T11:59:59Z",
+     "comment": ""
+    },
+    {
+     "type": "paper",
+     "iso": "2027-02-09T11:59:59Z",
+     "comment": ""
+    }
+   ],
+   "date": "June 21-25, 2027",
+   "event_start": "2027-06-21",
+   "event_end": "2027-06-25",
+   "place": "Reykjavik University, Reykjavik, Iceland",
+   "city": "Reykjavik",
+   "country": "Iceland",
+   "mode": "in-person",
+   "status": "confirmed",
+   "estimated_from": null,
+   "accept_rates": [
+    {
+     "year": 2021,
+     "rate": 0.2558,
+     "accepted": 44,
+     "submitted": 172
+    }
+   ],
+   "source": "ccfddl",
+   "scope": "international",
+   "fees": null,
+   "keywords": [],
+   "publisher": null,
+   "checked": null
+  },
+  {
    "id": "sac27-est",
    "acronym": "SAC",
    "full_name": "Selected Areas in Cryptography",
@@ -19951,59 +19886,6 @@
      "rate": 0.2651,
      "accepted": 1167,
      "submitted": 4402
-    }
-   ],
-   "source": "ccfddl",
-   "scope": "international",
-   "fees": null,
-   "keywords": [],
-   "publisher": null,
-   "checked": null
-  },
-  {
-   "id": "podc27-est",
-   "acronym": "PODC",
-   "full_name": "ACM Symposium on Principles of Distributed Computing",
-   "year": 2027,
-   "kind": "conference",
-   "sub": "DS",
-   "topic": "Computer Architecture & Systems",
-   "rank": {
-    "ccf": "B",
-    "core": "A*",
-    "thcpl": "B"
-   },
-   "dblp": "podc",
-   "url": "https://www.podc.org/podc2026/",
-   "timezone": "AoE",
-   "tz_known": true,
-   "deadlines": [
-    {
-     "type": "abstract",
-     "iso": "2027-02-12T11:59:59Z",
-     "comment": ""
-    },
-    {
-     "type": "paper",
-     "iso": "2027-02-17T11:59:59Z",
-     "comment": ""
-    }
-   ],
-   "date": "TBD",
-   "event_start": null,
-   "event_end": null,
-   "place": "TBD",
-   "city": "",
-   "country": "TBD",
-   "mode": "tbd",
-   "status": "estimated",
-   "estimated_from": 2026,
-   "accept_rates": [
-    {
-     "year": 2021,
-     "rate": 0.2558,
-     "accepted": 44,
-     "submitted": 172
     }
    ],
    "source": "ccfddl",
@@ -21836,6 +21718,65 @@
    "checked": null
   },
   {
+   "id": "cloud27",
+   "acronym": "Cloud",
+   "full_name": "IEEE International Conference on Cloud Computing",
+   "year": 2027,
+   "kind": "conference",
+   "sub": "MX",
+   "topic": "Interdisciplinary / Emerging",
+   "rank": {
+    "ccf": "C",
+    "core": "B",
+    "thcpl": "B"
+   },
+   "dblp": "IEEEcloud",
+   "url": "https://services.conferences.computer.org/2027/cloud-2027/",
+   "timezone": "AoE",
+   "tz_known": true,
+   "deadlines": [
+    {
+     "type": "paper",
+     "iso": "2027-03-04T11:59:59Z",
+     "comment": ""
+    },
+    {
+     "type": "notification",
+     "iso": "2027-05-11T11:59:59Z",
+     "comment": ""
+    }
+   ],
+   "date": "July 5-9, 2027",
+   "event_start": "2027-07-05",
+   "event_end": "2027-07-09",
+   "place": "Abu Dhabi, UAE",
+   "city": "Abu Dhabi",
+   "country": "UAE",
+   "mode": "in-person",
+   "status": "confirmed",
+   "estimated_from": null,
+   "accept_rates": [
+    {
+     "year": 2021,
+     "rate": 0.2381,
+     "accepted": 25,
+     "submitted": 105
+    },
+    {
+     "year": 2022,
+     "rate": 0.224,
+     "accepted": 43,
+     "submitted": 192
+    }
+   ],
+   "source": "ccfddl",
+   "scope": "international",
+   "fees": null,
+   "keywords": [],
+   "publisher": null,
+   "checked": null
+  },
+  {
    "id": "icdt28-est",
    "acronym": "ICDT",
    "full_name": "International Conference on Database Theory",
@@ -21944,62 +21885,73 @@
    "checked": null
   },
   {
-   "id": "wisec27-est",
-   "acronym": "WiSec",
-   "full_name": "ACM Conference on Security and Privacy in Wireless and Mobile Networks",
+   "id": "icws27",
+   "acronym": "ICWS",
+   "full_name": "IEEE International Conference on Web Services (Research Track)",
    "year": 2027,
    "kind": "conference",
-   "sub": "SC",
-   "topic": "Security & Privacy",
+   "sub": "SE",
+   "topic": "Software Engineering",
    "rank": {
-    "ccf": "C",
-    "core": "B",
+    "ccf": "B",
+    "core": "A",
     "thcpl": "B"
    },
-   "dblp": "wisec",
-   "url": "https://wisec26.events.cispa.de/",
+   "dblp": "icws",
+   "url": "https://services.conferences.computer.org/2027/icws-2027/",
    "timezone": "AoE",
    "tz_known": true,
    "deadlines": [
     {
      "type": "paper",
      "iso": "2027-03-04T11:59:59Z",
-     "comment": "Round 2"
+     "comment": ""
+    },
+    {
+     "type": "notification",
+     "iso": "2027-05-11T11:59:59Z",
+     "comment": ""
     }
    ],
-   "date": "TBD",
-   "event_start": null,
-   "event_end": null,
-   "place": "TBD",
-   "city": "",
-   "country": "TBD",
-   "mode": "tbd",
-   "status": "estimated",
-   "estimated_from": 2026,
+   "date": "July 5-9, 2027",
+   "event_start": "2027-07-05",
+   "event_end": "2027-07-09",
+   "place": "Abu Dhabi, UAE",
+   "city": "Abu Dhabi",
+   "country": "UAE",
+   "mode": "in-person",
+   "status": "confirmed",
+   "estimated_from": null,
    "accept_rates": [
     {
      "year": 2021,
-     "rate": 0.281,
-     "accepted": 34,
-     "submitted": 121
+     "rate": 0.2371,
+     "accepted": 46,
+     "submitted": 194
+    },
+    {
+     "year": 2022,
+     "rate": 0.1235,
+     "accepted": 21,
+     "submitted": 170
+    },
+    {
+     "year": 2023,
+     "rate": 0.1978,
+     "accepted": 53,
+     "submitted": 268
     },
     {
      "year": 2024,
-     "rate": 0.2014,
-     "accepted": 29,
-     "submitted": 144
+     "rate": 0.1956,
+     "accepted": 80,
+     "submitted": 409
     },
     {
      "year": 2025,
-     "rate": 0.2276,
-     "accepted": 28,
-     "submitted": 123
-    },
-    {
-     "year": 2026,
-     "rate": 0.1901,
-     "accepted": 23,
-     "submitted": 121
+     "rate": 0.185,
+     "accepted": 64,
+     "submitted": 346
     }
    ],
    "source": "ccfddl",
@@ -23687,60 +23639,6 @@
    "checked": null
   },
   {
-   "id": "cloud27-est",
-   "acronym": "Cloud",
-   "full_name": "IEEE International Conference on Cloud Computing",
-   "year": 2027,
-   "kind": "conference",
-   "sub": "MX",
-   "topic": "Interdisciplinary / Emerging",
-   "rank": {
-    "ccf": "C",
-    "core": "B",
-    "thcpl": "B"
-   },
-   "dblp": "IEEEcloud",
-   "url": "https://services.conferences.computer.org/2026/cloud/",
-   "timezone": "AoE",
-   "tz_known": true,
-   "deadlines": [
-    {
-     "type": "paper",
-     "iso": "2027-03-23T11:00:00Z",
-     "comment": ""
-    }
-   ],
-   "date": "TBD",
-   "event_start": null,
-   "event_end": null,
-   "place": "TBD",
-   "city": "",
-   "country": "TBD",
-   "mode": "tbd",
-   "status": "estimated",
-   "estimated_from": 2026,
-   "accept_rates": [
-    {
-     "year": 2021,
-     "rate": 0.2381,
-     "accepted": 25,
-     "submitted": 105
-    },
-    {
-     "year": 2022,
-     "rate": 0.224,
-     "accepted": 43,
-     "submitted": 192
-    }
-   ],
-   "source": "ccfddl",
-   "scope": "international",
-   "fees": null,
-   "keywords": [],
-   "publisher": null,
-   "checked": null
-  },
-  {
    "id": "codesisss27",
    "acronym": "CODES+ISSS",
    "full_name": "International Conference on Hardware/Software Co-design and System Synthesis",
@@ -23852,78 +23750,6 @@
      "rate": 0.2663,
      "accepted": 49,
      "submitted": 184
-    }
-   ],
-   "source": "ccfddl",
-   "scope": "international",
-   "fees": null,
-   "keywords": [],
-   "publisher": null,
-   "checked": null
-  },
-  {
-   "id": "icws27-est",
-   "acronym": "ICWS",
-   "full_name": "IEEE International Conference on Web Services (Research Track)",
-   "year": 2027,
-   "kind": "conference",
-   "sub": "SE",
-   "topic": "Software Engineering",
-   "rank": {
-    "ccf": "B",
-    "core": "A",
-    "thcpl": "B"
-   },
-   "dblp": "icws",
-   "url": "https://services.conferences.computer.org/2026/icws-2026/",
-   "timezone": "AoE",
-   "tz_known": true,
-   "deadlines": [
-    {
-     "type": "paper",
-     "iso": "2027-03-23T11:59:59Z",
-     "comment": ""
-    }
-   ],
-   "date": "TBD",
-   "event_start": null,
-   "event_end": null,
-   "place": "TBD",
-   "city": "",
-   "country": "TBD",
-   "mode": "tbd",
-   "status": "estimated",
-   "estimated_from": 2026,
-   "accept_rates": [
-    {
-     "year": 2021,
-     "rate": 0.2371,
-     "accepted": 46,
-     "submitted": 194
-    },
-    {
-     "year": 2022,
-     "rate": 0.1235,
-     "accepted": 21,
-     "submitted": 170
-    },
-    {
-     "year": 2023,
-     "rate": 0.1978,
-     "accepted": 53,
-     "submitted": 268
-    },
-    {
-     "year": 2024,
-     "rate": 0.1956,
-     "accepted": 80,
-     "submitted": 409
-    },
-    {
-     "year": 2025,
-     "rate": 0.185,
-     "accepted": 64,
-     "submitted": 346
     }
    ],
    "source": "ccfddl",
@@ -25225,6 +25051,94 @@
    "checked": null
   },
   {
+   "id": "qrs27",
+   "acronym": "QRS",
+   "full_name": "IEEE International Conference on Software Quality, Reliability and Security",
+   "year": 2027,
+   "kind": "conference",
+   "sub": "SE",
+   "topic": "Software Engineering",
+   "rank": {
+    "ccf": "C",
+    "core": "C",
+    "thcpl": null
+   },
+   "dblp": "qrs",
+   "url": "https://qrs27.techconf.org/",
+   "timezone": "AoE",
+   "tz_known": true,
+   "deadlines": [
+    {
+     "type": "abstract",
+     "iso": "2027-04-07T11:59:59Z",
+     "comment": ""
+    },
+    {
+     "type": "paper",
+     "iso": "2027-04-21T11:59:59Z",
+     "comment": ""
+    },
+    {
+     "type": "notification",
+     "iso": "2027-05-31T11:59:59Z",
+     "comment": ""
+    }
+   ],
+   "date": "July 20-22, 2027",
+   "event_start": "2027-07-20",
+   "event_end": "2027-07-22",
+   "place": "Paris, France",
+   "city": "Paris",
+   "country": "France",
+   "mode": "in-person",
+   "status": "confirmed",
+   "estimated_from": null,
+   "accept_rates": [
+    {
+     "year": 2021,
+     "rate": 0.251,
+     "accepted": 61,
+     "submitted": 243
+    },
+    {
+     "year": 2022,
+     "rate": 0.2747,
+     "accepted": 75,
+     "submitted": 273
+    },
+    {
+     "year": 2023,
+     "rate": 0.2348,
+     "accepted": 54,
+     "submitted": 230
+    },
+    {
+     "year": 2024,
+     "rate": 0.2646,
+     "accepted": 50,
+     "submitted": 189
+    },
+    {
+     "year": 2025,
+     "rate": 0.2416,
+     "accepted": 65,
+     "submitted": 269
+    },
+    {
+     "year": 2026,
+     "rate": 0.2554,
+     "accepted": 71,
+     "submitted": 278
+    }
+   ],
+   "source": "ccfddl",
+   "scope": "international",
+   "fees": null,
+   "keywords": [],
+   "publisher": null,
+   "checked": null
+  },
+  {
    "id": "iccad27-est",
    "acronym": "ICCAD",
    "full_name": "IEEE/ACM International Conference on Computer-Aided Design",
@@ -25394,89 +25308,6 @@
    "status": "estimated",
    "estimated_from": 2026,
    "accept_rates": [],
-   "source": "ccfddl",
-   "scope": "international",
-   "fees": null,
-   "keywords": [],
-   "publisher": null,
-   "checked": null
-  },
-  {
-   "id": "qrs27-est",
-   "acronym": "QRS",
-   "full_name": "IEEE International Conference on Software Quality, Reliability and Security",
-   "year": 2027,
-   "kind": "conference",
-   "sub": "SE",
-   "topic": "Software Engineering",
-   "rank": {
-    "ccf": "C",
-    "core": "C",
-    "thcpl": null
-   },
-   "dblp": "qrs",
-   "url": "https://qrs26.techconf.org/",
-   "timezone": "AoE",
-   "tz_known": true,
-   "deadlines": [
-    {
-     "type": "abstract",
-     "iso": "2027-04-09T11:59:59Z",
-     "comment": ""
-    },
-    {
-     "type": "paper",
-     "iso": "2027-04-23T11:59:59Z",
-     "comment": ""
-    }
-   ],
-   "date": "TBD",
-   "event_start": null,
-   "event_end": null,
-   "place": "TBD",
-   "city": "",
-   "country": "TBD",
-   "mode": "tbd",
-   "status": "estimated",
-   "estimated_from": 2026,
-   "accept_rates": [
-    {
-     "year": 2021,
-     "rate": 0.251,
-     "accepted": 61,
-     "submitted": 243
-    },
-    {
-     "year": 2022,
-     "rate": 0.2747,
-     "accepted": 75,
-     "submitted": 273
-    },
-    {
-     "year": 2023,
-     "rate": 0.2348,
-     "accepted": 54,
-     "submitted": 230
-    },
-    {
-     "year": 2024,
-     "rate": 0.2646,
-     "accepted": 50,
-     "submitted": 189
-    },
-    {
-     "year": 2025,
-     "rate": 0.2416,
-     "accepted": 65,
-     "submitted": 269
-    },
-    {
-     "year": 2026,
-     "rate": 0.2554,
-     "accepted": 71,
-     "submitted": 278
-    }
-   ],
    "source": "ccfddl",
    "scope": "international",
    "fees": null,
@@ -28048,7 +27879,7 @@
     "thcpl": null
    },
    "dblp": "ieeesec",
-   "url": "https://acm-ieee-sec.org/2026/",
+   "url": "https://www.acm-ieee-sec.org/2027/",
    "timezone": "AoE",
    "tz_known": true,
    "deadlines": [
@@ -28066,10 +27897,10 @@
    "date": "TBD",
    "event_start": null,
    "event_end": null,
-   "place": "TBD",
-   "city": "",
-   "country": "TBD",
-   "mode": "tbd",
+   "place": "Duke University, Durham, North Carolina, USA",
+   "city": "Durham",
+   "country": "USA",
+   "mode": "in-person",
    "status": "estimated",
    "estimated_from": 2026,
    "accept_rates": [
